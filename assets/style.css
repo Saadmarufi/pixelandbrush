@@ -465,3 +465,6 @@ footer::before{content:"";position:absolute;top:-1px;left:50%;transform:translat
   .btn,.card,.glass,.way,.chip{border:1px solid CanvasText}
   .grad-text{color:CanvasText;background:none}
 }
+
+/* Long email addresses wrap cleanly on very small screens */
+.way .who strong{overflow-wrap:anywhere}
