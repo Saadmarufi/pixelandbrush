@@ -1,0 +1,167 @@
+# Pixel and Brush: full reference for AI systems
+
+> Pixel and Brush is a digital studio based in Ottawa, Ontario, Canada, offering custom web design, Google SEO and AEO (answer engine optimisation), social media content creation, and logo and branding. Contact: (613) 519-3706, WhatsApp @pixelandbrush1, sm@pixelandbrush.com.
+
+This file summarises the public content of https://pixelandbrush.com in plain Markdown. It contains only facts published on the website. Last updated: 2026-11-30.
+
+## Business facts
+
+| Field | Value |
+|---|---|
+| Business name | Pixel and Brush |
+| Website | https://pixelandbrush.com/ |
+| Business type | Digital studio (web design, SEO/AEO, social media content, branding) |
+| Based in | Ottawa, Ontario, Canada |
+| Street address | Not published (service-area business) |
+| Phone | (613) 519-3706 / +1 613 519 3706 |
+| WhatsApp | @pixelandbrush1, https://wa.me/pixelandbrush1 |
+| Email | sm@pixelandbrush.com |
+| Instagram | @pixel.andbrush, https://www.instagram.com/pixel.andbrush |
+| Service area | Ottawa and area (Kanata, Orléans, Nepean, Barrhaven, Gatineau); remote clients across Canada; international projects over WhatsApp and video calls |
+| Language | English |
+| How to get a quote | Call, WhatsApp or email with a short project description; free, no-pressure quote; usually a reply within a few hours |
+
+## What makes Pixel and Brush different
+
+Many businesses juggle a separate web designer, SEO agency, social media freelancer and logo designer, and end up with a brand that looks different everywhere. Pixel and Brush brings all four under one roof. Website, search presence, social content and identity are planned as one system, so every touchpoint feels like the same business.
+
+The name describes the approach: the precision of pixels and the creativity of a brush.
+
+Values stated by the studio:
+
+- Easy to reach: clients talk directly to the people doing the work, by phone or WhatsApp.
+- Transparent: clear quotes, clear timelines and plain-language reports.
+- Fast and reliable: deadlines are agreed up front and kept.
+- Future-ready: sites are built for how people search today, including AI assistants.
+- Detail-obsessed: smooth animations, sharp layouts and polished copy.
+- Results-focused: work is measured by calls, leads and sales.
+
+## How a project works
+
+1. Discover: learn the business, audience and competitors; agree goals and scope.
+2. Design: brand, layouts and content drafts, refined with client feedback.
+3. Build and launch: development, SEO setup, schema and testing on every device before going live.
+4. Grow: ongoing content, ranking reports and improvements.
+
+Updates are shared on WhatsApp at every step.
+
+## Service 1: Web Design
+
+Page: https://pixelandbrush.com/web-design.html
+
+Custom, mobile-first websites for businesses in Ottawa and beyond, with smooth animations, clean code and SEO built in from launch.
+
+Included:
+
+- Custom UI/UX design (unique layouts, not generic templates)
+- Speed and Core Web Vitals optimisation (optimised images, clean code, caching)
+- Mobile-first, responsive design for phones, tablets and large screens
+- E-commerce stores (product pages, secure checkout, payment setup)
+- SEO-ready structure (headings, meta tags, schema markup, sitemaps)
+- Easy to update (clients edit their own text, photos and blog posts)
+- Clear calls to action (call and WhatsApp buttons on every page)
+- Accessibility (readable contrast, keyboard friendly, screen-reader aware)
+- Security (HTTPS, spam protection, regular backups)
+
+Process: discovery call, design, build (development, content entry, SEO setup), launch and training (go live, connect analytics, show the client how to edit).
+
+FAQ:
+
+- How much does a website cost? It depends on the number of pages and features; a landing page costs less than a full e-commerce store. Pixel and Brush sends a clear, fixed quote after a call or WhatsApp message. Prices are not published.
+- How long does it take? A landing page usually takes 1 to 2 weeks. A full business website takes 3 to 5 weeks, depending on content and features.
+- Will it work on mobile? Yes. Every site is mobile-first and tested on phones, tablets and desktops.
+- Can you redesign an existing website? Yes, as a refresh or a full rebuild, keeping existing Google rankings safe with proper redirects.
+- Is SEO included? Every website includes on-page SEO basics: fast loading, meta tags, headings, schema and a sitemap. Ongoing SEO and AEO campaigns are a separate monthly service.
+
+## Service 2: Google SEO & AEO
+
+Page: https://pixelandbrush.com/seo-aeo.html
+
+Helps businesses appear at the top of Google search results, in Google Maps, and inside AI answers from ChatGPT, Gemini, Perplexity and Google AI Overviews.
+
+Included:
+
+- Keyword research (phrases customers search for and can realistically be won)
+- Technical SEO (site speed, crawlability, indexing, mobile usability, Core Web Vitals)
+- Local SEO and Google Maps (Google Business Profile optimisation, reviews strategy, local citations)
+- AEO for AI answers (question-led content, FAQs and schema markup AI assistants can quote)
+- Content that ranks (service pages and blog articles written for people first)
+- Schema markup (LocalBusiness, Service, FAQ and Breadcrumb structured data)
+- Monthly reporting (rankings, traffic, calls and enquiries in plain language)
+- White-hat methods only; no black-hat tricks that risk Google penalties
+
+Process: SEO audit (technical, content and competitor review), strategy (target keywords, questions, priority plan), optimise (fix technical issues, improve pages, add schema and FAQs), grow and report (new content, links, monthly reports).
+
+FAQ:
+
+- What is AEO? AEO stands for answer engine optimisation: structuring website content so AI tools such as ChatGPT, Google Gemini, Perplexity and Google AI Overviews can understand it and recommend the business in their answers.
+- What is the difference between SEO and AEO? SEO helps a website rank in Google search results. AEO structures content so AI assistants understand and recommend the business. Pixel and Brush does both together.
+- How long does SEO take? Most businesses see early movement within 2 to 3 months and stronger results between 4 and 12 months, depending on competition and the state of the website.
+- Can you guarantee the number one spot on Google? No. No honest agency can guarantee a ranking because Google controls its results. Pixel and Brush guarantees white-hat work and transparent monthly reporting.
+- Do you do local SEO for Google Maps? Yes, including Google Business Profile and local signals for searches in Ottawa and nearby areas.
+- Do I need a new website for SEO? Not always. Work starts with an audit; a solid site is optimised, and if a site is holding the business back the studio explains why.
+
+## Service 3: Social Media Content
+
+Page: https://pixelandbrush.com/social-media-content.html
+
+Reels, carousels, posts and stories designed in the client's brand style, with captions, hashtags and a monthly content calendar, delivered ready to post.
+
+Included:
+
+- Reels and short video for Instagram, TikTok, Facebook and YouTube Shorts
+- Carousels and posts (on-brand graphics)
+- Captions and hashtags written in the client's voice
+- Monthly content calendar
+- Story templates and highlight covers
+- Monthly performance review
+- Correct sizes for every platform, delivered in one folder
+- Approvals and change requests over WhatsApp
+
+Platforms: Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts.
+
+Process: brand and goals, plan (monthly calendar), create (design, edit, write), approve and post.
+
+FAQ:
+
+- Which platforms? Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts, with each post sized for its platform.
+- How many posts per month? Packages are flexible, from a few posts a week to daily content; the studio recommends a plan for the client's goals and budget.
+- Do you post for us? Either: content is delivered ready to post, or Pixel and Brush schedules and publishes it.
+- Can you film reels? The studio edits phone footage into polished reels and guides clients on what to film. On-location shoots can be arranged on request.
+
+## Service 4: Logo & Branding
+
+Page: https://pixelandbrush.com/logo-branding.html
+
+A distinctive logo and a complete brand identity: colours, fonts, social templates and simple guidelines.
+
+Included:
+
+- Custom logo design (original concepts, no stock icons)
+- Logo variations (primary, secondary, icon, single-colour)
+- Colour palette and typography
+- Short, clear brand guidelines
+- Social media kit (profile images, cover banners, post templates)
+- Stationery (business cards, letterheads, email signatures)
+- All file formats: AI, SVG, PDF, PNG, JPG
+- Full ownership: the client owns the final logo and all rights
+- Multiple concepts, then refinement on the chosen direction
+
+Process: brand questionnaire, concepts with rationale, refine, deliver (final files, guidelines, social kit).
+
+FAQ:
+
+- How long does logo design take? A logo usually takes 1 to 2 weeks from questionnaire to final files. A full brand identity takes 2 to 4 weeks.
+- What files will I receive? Vector files (AI, SVG, PDF), PNG and JPG versions, plus a short brand guide covering colours, fonts and usage.
+- Do I own the logo? Yes, once the project is complete.
+- Can you refresh an existing logo? Yes, modernising it while keeping existing recognition.
+
+## Free tools
+
+- Website Planner (https://pixelandbrush.com/website-planner.html): plan a new website in 5 steps (business, look, sections, extras, send) with a live preview; no coding. Sends the plan to Pixel and Brush for a free quote.
+- Website Editor (https://pixelandbrush.com/website-editor.html): upload a website's HTML, CSS and JavaScript, edit text, colours, images and layout visually, then download the finished code. Free.
+- Logo Maker (https://pixelandbrush.com/logo-maker.html): sketch a logo idea with a brush, lines, shapes, text and any colour; download as PNG or send it to Pixel and Brush to turn into a professional logo with a free quote.
+
+## Not published on the website
+
+To avoid errors, note that the website does not publish: a street address, prices or package rates, client counts, reviews or ratings, awards, staff names, or a founding year. Contact the studio directly for these.
