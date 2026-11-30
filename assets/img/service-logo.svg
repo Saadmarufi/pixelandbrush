@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="sl-t">
+<title id="sl-t">Logo and branding</title>
+<defs>
+<linearGradient id="sl-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset=".5" stop-color="#7b3fe4"/><stop offset="1" stop-color="#e0338f"/></linearGradient>
+<linearGradient id="sl-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2254"/><stop offset="1" stop-color="#11132f"/></linearGradient>
+<radialGradient id="sl-r" cx=".3" cy=".25" r=".8"><stop offset="0" stop-color="#7b3fe4" stop-opacity=".35"/><stop offset="1" stop-color="#7b3fe4" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="4" y="4" width="232" height="232" rx="52" fill="url(#sl-b)"/>
+<rect x="4" y="4" width="232" height="232" rx="52" fill="url(#sl-r)"/>
+<rect x="4.5" y="4.5" width="231" height="231" rx="51.5" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<path d="M52 166V82c0-12 8-20 20-20h26c22 0 36 14 36 32s-14 32-36 32H80" fill="none" stroke="url(#sl-g)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M134 94h40" stroke="#eef0ff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M98 62H62" stroke="#eef0ff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="174" cy="94" r="5" fill="#eef0ff"/>
+<circle cx="62" cy="62" r="5" fill="#eef0ff"/>
+<g fill="#0b0d26" stroke="#eef0ff" stroke-width="2.5">
+<rect x="92" y="56" width="12" height="12" rx="2"/><rect x="128" y="88" width="12" height="12" rx="2"/><rect x="46" y="160" width="12" height="12" rx="2"/>
+</g>
+<g transform="translate(176 140) rotate(30)">
+<path d="M0-26l13 20v18h-26V-6z" fill="#eef0ff"/>
+<circle cy="-4" r="4" fill="#07081a"/>
+<path d="M0-26v18" stroke="#07081a" stroke-width="2"/>
+<rect x="-13" y="14" width="26" height="12" rx="3" fill="#7b3fe4"/>
+</g>
+<g transform="translate(84 184)">
+<circle r="13" fill="#2f6bff"/><circle cx="32" r="13" fill="#7b3fe4"/><circle cx="64" r="13" fill="#e0338f"/><circle cx="96" r="13" fill="#eef0ff"/>
+</g>
+</svg>
