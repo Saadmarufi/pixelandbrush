@@ -1,0 +1,40 @@
+# Pixel and Brush
+
+> Pixel and Brush is a digital studio based in Ottawa, Ontario, Canada, offering four services: custom web design, Google SEO and AEO (answer engine optimisation), social media content creation, and logo and branding. It serves businesses in Ottawa and the surrounding area (Kanata, Orléans, Nepean, Barrhaven, Gatineau), across Canada, and internationally. Phone: (613) 519-3706.
+
+Key facts:
+
+- Name: Pixel and Brush (website: pixelandbrush.com)
+- Type: digital studio / web design and marketing agency
+- Location: Ottawa, Ontario, Canada (service-area business; no public street address listed)
+- Phone: (613) 519-3706 (+1 613 519 3706)
+- WhatsApp: @pixelandbrush1 (https://wa.me/pixelandbrush1)
+- Email: sm@pixelandbrush.com
+- Instagram: @pixel.andbrush (https://www.instagram.com/pixel.andbrush)
+- Language: English
+- Quotes: free and fixed; request by phone, WhatsApp or email. Typical reply within a few hours.
+- Positioning: web design, SEO/AEO, social content and branding planned as one system under one roof, so a business looks and sounds the same everywhere.
+
+## Services
+
+- [Web Design](https://pixelandbrush.com/web-design.html): Custom, mobile-first websites, landing pages and e-commerce stores in Ottawa. Includes UI/UX design, speed and Core Web Vitals optimisation, SEO-ready structure (headings, meta tags, schema, sitemap), accessibility and easy self-editing. Landing page: 1 to 2 weeks; full business website: 3 to 5 weeks.
+- [Google SEO & AEO](https://pixelandbrush.com/seo-aeo.html): Ranking on Google and Google Maps plus getting recommended by ChatGPT, Gemini, Perplexity and Google AI Overviews. Includes keyword research, technical SEO, local SEO and Google Business Profile, schema markup, answer-first content and monthly plain-language reports. White-hat only; no ranking guarantees.
+- [Social Media Content](https://pixelandbrush.com/social-media-content.html): Reels, carousels, posts and stories for Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts, with captions, hashtags and a monthly content calendar. Ready to post, or scheduled for the client.
+- [Logo & Branding](https://pixelandbrush.com/logo-branding.html): Custom logo design, logo variations, colour palette and typography, brand guidelines, social media kit and stationery. Client owns the final logo and all rights. Logo: 1 to 2 weeks; full brand identity: 2 to 4 weeks.
+
+## Company
+
+- [About](https://pixelandbrush.com/about.html): Who Pixel and Brush is and how the studio works (easy to reach, transparent quotes, agreed deadlines, built for AI-era search).
+- [Contact](https://pixelandbrush.com/contact.html): Phone, WhatsApp, email, Instagram and service area.
+- [Home](https://pixelandbrush.com/): Overview of all four services, the four-stage process (Discover, Design, Build & launch, Grow) and general FAQ.
+
+## Free tools
+
+- [Website Planner](https://pixelandbrush.com/website-planner.html): Plan a new website in 5 steps with a live preview and send the plan for a free quote.
+- [Website Editor](https://pixelandbrush.com/website-editor.html): Upload website HTML, CSS and JavaScript, edit it visually without coding, then download the code.
+- [Logo Maker](https://pixelandbrush.com/logo-maker.html): Sketch a logo idea with a brush, shapes and text; download a PNG or send it to Pixel and Brush.
+
+## Optional
+
+- [Full text for AI systems](https://pixelandbrush.com/llms-full.txt): All service details and FAQ answers in one Markdown file.
+- [Sitemap](https://pixelandbrush.com/sitemap.xml)
