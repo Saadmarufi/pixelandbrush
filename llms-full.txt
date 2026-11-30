@@ -171,15 +171,16 @@ To avoid errors, note that the website does not publish: a street address, clien
 
 Published at https://pixelandbrush.com/pricing.html. All prices in Canadian dollars; any applicable sales tax is shown separately on invoices.
 
-- One-page website: from $399 one-time (optional hosting and care $10/month)
-- Static website (up to 3 pages): from $599 one-time (optional hosting and care $10/month)
-- WordPress website: $249/month + $199 setup, 12-month minimum; up to 7 pages, hosting, SSL, backups, updates, 1 hour of edits per month
-- WooCommerce store: $399/month + $750 setup, 12-month minimum; up to 25 products, payments, shipping and tax setup, 2 hours of edits per month
-- Shopify: customization from $495; new store from $1,990
-- Odoo setup: quote only
-- SEO + AEO: from $490/month, 3-month minimum
-- Extra work outside a plan: $95/hour
-- Ownership: domain registered in the client's name; WordPress sites can be bought outright for $1,490 after 12 months, $490 after 24 months, free after 36 months
+- One-page website: from $249 one-time (optional hosting and care $10/month)
+- Static website (up to 5 pages): from $449 one-time (optional hosting and care $10/month)
+- WordPress website: $119/month + $349 setup, 12-month minimum; up to 7 pages, hosting, SSL, backups, updates, 1 hour of edits per month
+- WooCommerce store: $229/month + $699 setup, 12-month minimum; up to 25 products, payments, shipping and tax setup, 2 hours of edits per month
+- Shopify: customization from $395; new store from $1,490
+- Odoo Starter: from $1,490; larger Odoo projects by quote
+- Local SEO Starter: $249/month, 3-month minimum
+- SEO + AEO: from $449/month, 3-month minimum
+- Extra work outside a plan: $85/hour, or $300 for a prepaid 4-hour block
+- Ownership: domain registered in the client's name; WordPress sites can be bought outright for $490 after 12 months, or free after 24 months
 
 ## Blog
 
