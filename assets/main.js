@@ -97,3 +97,25 @@ if (form) form.addEventListener("submit", e => {
   const a = document.createElement("a"); a.href = waURL(text); a.target = "_blank"; a.rel = "noopener"; document.body.appendChild(a); a.click(); a.remove();
   note.textContent = `WhatsApp should open with your message ready. If it doesn't, WhatsApp us at ${HANDLE} or call ${PHONE_DISPLAY}, or email sm@pixelandbrush.com.`;
 });
+
+// blog index: topic filter + search
+const blogItems = [...document.querySelectorAll(".blog-list [data-cat]")];
+if (blogItems.length) {
+  const chipsF = [...document.querySelectorAll(".chip-f")], q = $("#blogQ"), empty = $("#blogEmpty"), live = $("#blogCount");
+  let cat = "all";
+  const apply = () => {
+    const term = (q && q.value || "").trim().toLowerCase();
+    let shown = 0;
+    blogItems.forEach(el => {
+      const ok = (cat === "all" || el.dataset.cat === cat) && (!term || el.textContent.toLowerCase().includes(term));
+      el.hidden = !ok; if (ok) { shown++; el.classList.remove("pre"); el.classList.add("in"); }
+    });
+    if (empty) empty.hidden = shown > 0;
+    const g = document.querySelector(".post-grid-3"); if (g) g.classList.toggle("is-filtered", cat !== "all" || !!term);
+    if (live) live.textContent = shown + (shown === 1 ? " article" : " articles") + " shown";
+  };
+  chipsF.forEach(c => c.addEventListener("click", () => {
+    cat = c.dataset.filter; chipsF.forEach(x => x.setAttribute("aria-pressed", x === c)); apply();
+  }));
+  if (q) q.addEventListener("input", apply);
+}
