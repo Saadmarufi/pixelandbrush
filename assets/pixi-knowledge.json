@@ -1,0 +1,639 @@
+{
+ "facts": {
+  "name": "Pixel and Brush",
+  "phone": "(613) 519-3706",
+  "phone_link": "tel:+16135193706",
+  "whatsapp": "https://wa.me/pixelandbrush1",
+  "email": "sm@pixelandbrush.com",
+  "instagram": "https://www.instagram.com/pixel.andbrush/",
+  "location": "Ottawa, Ontario, Canada (service-area business; works with clients across Canada)",
+  "hours": "Monday to Friday, 8:00 am to 6:00 pm Eastern Time"
+ },
+ "entries": [
+  {
+   "q": "What are your business hours?",
+   "a": "Pixel and Brush is open Monday to Friday, 8:00 am to 6:00 pm Eastern Time. You can send a WhatsApp message any time and we'll reply during business hours.",
+   "k": [
+    "hours",
+    "open",
+    "opening",
+    "closed",
+    "time",
+    "weekend",
+    "saturday",
+    "sunday"
+   ],
+   "link": "contact.html"
+  },
+  {
+   "q": "How can I contact Pixel and Brush?",
+   "a": "Call (613) 519-3706, message us on WhatsApp (@pixelandbrush1), or email sm@pixelandbrush.com. Quotes are free and there's no pressure.",
+   "k": [
+    "contact",
+    "phone",
+    "call",
+    "email",
+    "whatsapp",
+    "reach",
+    "talk",
+    "number"
+   ],
+   "link": "contact.html"
+  },
+  {
+   "q": "Where are you located?",
+   "a": "Pixel and Brush is based in Ottawa, Ontario, and serves Ottawa, Kanata, Orléans, Nepean, Barrhaven and Gatineau. We also work remotely with clients across Canada.",
+   "k": [
+    "location",
+    "located",
+    "where",
+    "address",
+    "office",
+    "ottawa",
+    "kanata",
+    "orleans",
+    "nepean",
+    "barrhaven",
+    "gatineau"
+   ],
+   "link": "about.html"
+  },
+  {
+   "q": "What services do you offer?",
+   "a": "Pixel and Brush offers web design (static, WordPress, WooCommerce, Shopify and Odoo), Google SEO and AEO (getting found on Google and AI assistants), social media content, and logo and branding.",
+   "k": [
+    "services",
+    "offer",
+    "do",
+    "provide",
+    "help"
+   ],
+   "link": "index.html#services"
+  },
+  {
+   "q": "How much does a website cost?",
+   "a": "A one-page website starts at $249 one-time and a static website with up to 5 pages starts at $449. A WordPress website is $119/month plus $349 setup (12-month minimum), and a WooCommerce online store is $229/month plus $699 setup. All prices are in Canadian dollars.",
+   "k": [
+    "price",
+    "prices",
+    "pricing",
+    "cost",
+    "costs",
+    "much",
+    "cheap",
+    "budget",
+    "website",
+    "quote",
+    "rate",
+    "rates"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "How much is a one-page website?",
+   "a": "A one-page website starts at $249 one-time. It's mobile-friendly, includes call, WhatsApp and contact buttons, and SEO basics. Optional hosting and care is $10/month.",
+   "k": [
+    "one",
+    "page",
+    "landing",
+    "single",
+    "price",
+    "cost"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "How much is a static website?",
+   "a": "A static website with up to 5 pages starts at $449 one-time. It's fast, secure and mobile-friendly with SEO basics included. Optional hosting and care is $10/month.",
+   "k": [
+    "static",
+    "html",
+    "five",
+    "pages",
+    "small",
+    "price",
+    "cost"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "How much is a WordPress website?",
+   "a": "A WordPress website is $119/month plus a $349 setup fee, with a 12-month minimum. It includes up to 7 pages, hosting, SSL, backups, updates and 1 hour of edits every month.",
+   "k": [
+    "wordpress",
+    "wp",
+    "monthly",
+    "price",
+    "cost",
+    "plan"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "How much is an online store?",
+   "a": "A WooCommerce online store is $229/month plus a $699 setup fee, with a 12-month minimum. It includes up to 25 products, payments, shipping and tax setup, and 2 hours of edits every month. Shopify stores start from $1,490.",
+   "k": [
+    "store",
+    "shop",
+    "ecommerce",
+    "e-commerce",
+    "woocommerce",
+    "online",
+    "sell",
+    "products",
+    "price",
+    "cost"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "Do you work with Shopify?",
+   "a": "Yes. Shopify customization starts from $395 and a new Shopify store starts from $1,490. You always own your Shopify account.",
+   "k": [
+    "shopify",
+    "theme",
+    "store",
+    "price",
+    "cost"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "Do you set up Odoo?",
+   "a": "Yes. Odoo Starter setup starts from $1,490 for the Odoo website and core business apps, scoped to your workflow. Larger Odoo projects get a clear fixed quote before we start.",
+   "k": [
+    "odoo",
+    "erp",
+    "inventory",
+    "accounting",
+    "crm"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "How much does SEO cost?",
+   "a": "Local SEO Starter is $249/month (Google Business Profile optimisation, local citations, review strategy and a monthly report). Full SEO + AEO starts from $449/month and adds on-page SEO, FAQs, schema and AEO for ChatGPT, Gemini and AI Overviews. Both have a 3-month minimum.",
+   "k": [
+    "seo",
+    "aeo",
+    "price",
+    "cost",
+    "google",
+    "ranking",
+    "rank",
+    "monthly",
+    "local"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "What is your hourly rate?",
+   "a": "Extra work outside a plan is $85/hour, or $300 for a prepaid block of 4 hours. We always give you an estimate before starting.",
+   "k": [
+    "hourly",
+    "hour",
+    "rate",
+    "extra",
+    "changes",
+    "edits"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "Do I own my website?",
+   "a": "Yes. Your domain is registered in your name and you own your content. On monthly WordPress plans you can buy the site outright for $490 after 12 months, or for free after 24 months.",
+   "k": [
+    "own",
+    "ownership",
+    "buyout",
+    "buy",
+    "cancel",
+    "domain",
+    "mine"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "Do you design logos?",
+   "a": "Yes. Pixel and Brush designs logos and full brand identities. You can also sketch your idea with our free logo maker and send it to us.",
+   "k": [
+    "logo",
+    "logos",
+    "brand",
+    "branding",
+    "identity",
+    "design"
+   ],
+   "link": "logo-branding.html"
+  },
+  {
+   "q": "Do you create social media content?",
+   "a": "Yes. We plan and produce Reels, carousels, posts and stories for Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts, with captions, hashtags and a monthly content calendar.",
+   "k": [
+    "social",
+    "media",
+    "instagram",
+    "facebook",
+    "tiktok",
+    "reels",
+    "posts",
+    "content",
+    "linkedin"
+   ],
+   "link": "social-media-content.html"
+  },
+  {
+   "q": "What free tools do you have?",
+   "a": "We have three free tools: a Website Planner that sketches your site and gives you a quote, a Website Editor to edit an HTML site without coding, and a Logo Maker to sketch a logo idea.",
+   "k": [
+    "free",
+    "tools",
+    "planner",
+    "editor",
+    "maker",
+    "tool"
+   ],
+   "link": "website-planner.html"
+  },
+  {
+   "q": "Do you have a blog?",
+   "a": "Yes. Our blog has plain-English guides on web design, SEO, AEO, social media and branding for Ottawa small businesses.",
+   "k": [
+    "blog",
+    "articles",
+    "guides",
+    "tips",
+    "read"
+   ],
+   "link": "blog.html"
+  },
+  {
+   "q": "Are taxes included in the price?",
+   "a": "All prices are in Canadian dollars. Any applicable sales tax is shown separately on your invoice.",
+   "k": [
+    "tax",
+    "taxes",
+    "hst",
+    "gst",
+    "included"
+   ],
+   "link": "pricing.html"
+  },
+  {
+   "q": "What is Pixel and Brush?",
+   "a": "Pixel and Brush is a digital studio based in Ottawa, Ontario, Canada. It combines web design, Google SEO and AEO, social media content and logo and branding under one roof. The name reflects the approach: the precision of pixels and the creativity of a brush, combined to build brands that look great and perform.",
+   "k": [],
+   "link": "about.html"
+  },
+  {
+   "q": "Who will I work with at Pixel and Brush?",
+   "a": "You talk directly to the people doing the work, not an account manager or call centre. You can reach the studio by phone at (613) 519-3706 or on WhatsApp at @pixelandbrush1, and you get updates on WhatsApp at every stage of your project, from discovery through to launch.",
+   "k": [],
+   "link": "about.html"
+  },
+  {
+   "q": "How does Pixel and Brush work with clients?",
+   "a": "Pixel and Brush gives clear quotes, clear timelines and plain-language reports. Deadlines are agreed up front and kept. Every project follows four stages: discover your goals, design, build and launch, then grow with ongoing content and improvements. All work is measured by results such as calls, leads and sales.",
+   "k": [],
+   "link": "about.html"
+  },
+  {
+   "q": "Is a Google Business Profile free?",
+   "a": "Yes. Creating and managing a Google Business Profile is free. You only need a Google account and the ability to verify that you run the business.",
+   "k": [],
+   "link": "blog-google-business-profile-setup.html"
+  },
+  {
+   "q": "Can I hide my home address on Google Business Profile?",
+   "a": "Yes. If you serve customers at their location or online, you can set up a service-area business, hide your street address, and list the cities or areas you serve instead.",
+   "k": [],
+   "link": "blog-google-business-profile-setup.html"
+  },
+  {
+   "q": "Which Instagram format is best for reaching new customers?",
+   "a": "Reels are usually the best format for reaching people who don't follow you yet, because Instagram shows them widely to non-followers. Carousels and stories are better for teaching and for staying in touch with existing followers.",
+   "k": [],
+   "link": "blog-instagram-reels-carousels-stories.html"
+  },
+  {
+   "q": "How often should a local business post on Instagram?",
+   "a": "Consistency matters more than volume. A realistic starting point is one or two Reels, one carousel and one single post a week, plus stories on most days, adjusted to what your audience responds to.",
+   "k": [],
+   "link": "blog-instagram-reels-carousels-stories.html"
+  },
+  {
+   "q": "What is the most important part of local SEO?",
+   "a": "For most local businesses it is a complete, verified Google Business Profile with an accurate primary category, correct hours and service area, real photos and a steady flow of genuine reviews.",
+   "k": [],
+   "link": "blog-ottawa-local-seo-checklist.html"
+  },
+  {
+   "q": "Do I need a physical address to show on Google Maps?",
+   "a": "No. Businesses that serve customers at their location can set up a service-area business profile, list the areas they serve and hide their street address.",
+   "k": [],
+   "link": "blog-ottawa-local-seo-checklist.html"
+  },
+  {
+   "q": "How do I know if my website needs a redesign?",
+   "a": "Common signs include a poor mobile layout, slow loading, unclear messaging, no obvious way to contact you, low visibility on Google, a dated look, and being unable to make simple updates yourself.",
+   "k": [],
+   "link": "blog-signs-website-needs-redesign.html"
+  },
+  {
+   "q": "Should I redesign or just fix my current website?",
+   "a": "If the structure is sound, targeted fixes to speed, mobile layout and content may be enough. If several problems overlap, a redesign is usually faster and better value in the long run.",
+   "k": [],
+   "link": "blog-signs-website-needs-redesign.html"
+  },
+  {
+   "q": "What is AEO?",
+   "a": "AEO stands for answer engine optimisation. It is the practice of structuring your website and online presence so AI tools such as ChatGPT, Gemini, Perplexity and Google AI Overviews can understand your business and recommend it in their answers.",
+   "k": [],
+   "link": "blog-what-is-aeo.html"
+  },
+  {
+   "q": "Is AEO different from SEO?",
+   "a": "Yes, but they overlap. SEO aims to rank your pages in search results, while AEO aims to get your business named inside AI-generated answers. Most AEO work, such as clear content, structured data and a strong local presence, also helps SEO.",
+   "k": [],
+   "link": "blog-what-is-aeo.html"
+  },
+  {
+   "q": "What makes a logo good?",
+   "a": "A good logo is simple, memorable, readable at small sizes, works in a single colour, and is original to your business. It should look right everywhere it appears, from a social media profile picture to a large sign.",
+   "k": [],
+   "link": "blog-what-makes-a-good-logo.html"
+  },
+  {
+   "q": "What logo files should I get from a designer?",
+   "a": "You should receive vector files such as SVG and AI or EPS, transparent PNG files, colour, black and white versions, any icon or stacked layouts, and a simple brand guide listing your colours and fonts.",
+   "k": [],
+   "link": "blog-what-makes-a-good-logo.html"
+  },
+  {
+   "q": "How do I contact Pixel and Brush?",
+   "a": "Call Pixel and Brush at (613) 519-3706, send a WhatsApp message to @pixelandbrush1, or email sm@pixelandbrush.com. You can also see recent work on Instagram at @pixel.andbrush. Phone and WhatsApp are the fastest ways to get a quote for web design, SEO, social media content or branding.",
+   "k": [],
+   "link": "contact.html"
+  },
+  {
+   "q": "How quickly does Pixel and Brush reply?",
+   "a": "Pixel and Brush usually replies within a few hours. When you send a short description of your project by phone, WhatsApp or email, the studio responds with questions, a suggested plan and a clear quote. Quotes are free, and there is no pressure or commitment to go ahead.",
+   "k": [],
+   "link": "contact.html"
+  },
+  {
+   "q": "What areas does Pixel and Brush serve?",
+   "a": "Pixel and Brush is based in Ottawa and serves local businesses across Ottawa, Kanata, Orléans, Nepean, Barrhaven and Gatineau. The studio also works remotely with clients from coast to coast across Canada and takes on international projects, using WhatsApp and video calls to keep everything moving smoothly.",
+   "k": [],
+   "link": "contact.html"
+  },
+  {
+   "q": "What services does Pixel and Brush offer?",
+   "a": "Pixel and Brush is an Ottawa digital studio offering four services: custom web design, Google SEO and AEO (answer engine optimisation), social media content creation, and logo and branding. Most clients combine two or more, so their website, search presence, social feeds and brand identity look and sound like the same business everywhere.",
+   "k": [],
+   "link": "index.html"
+  },
+  {
+   "q": "Where is Pixel and Brush located?",
+   "a": "Pixel and Brush is based in Ottawa, Ontario, Canada. The studio serves local businesses across Ottawa, Kanata, Orléans, Nepean, Barrhaven and Gatineau, works remotely with clients across Canada, and takes on international projects over WhatsApp and video calls. Call (613) 519-3706 to talk about your project.",
+   "k": [],
+   "link": "index.html"
+  },
+  {
+   "q": "Do you work with businesses outside Ottawa?",
+   "a": "Yes. Pixel and Brush is based in Ottawa, Ontario, but works with clients across Canada and internationally. Projects run smoothly over phone, WhatsApp and video calls, with updates shared on WhatsApp at every stage, so you do not need to be local to get a website, SEO, social content or a new brand.",
+   "k": [],
+   "link": "index.html"
+  },
+  {
+   "q": "How long does a website take to build?",
+   "a": "A landing page usually takes 1 to 2 weeks to design and launch. A full multi-page business website takes 3 to 5 weeks, depending on how much content and how many features it needs. Pixel and Brush agrees the timeline with you up front, before work starts, and keeps you updated on WhatsApp.",
+   "k": [],
+   "link": "index.html"
+  },
+  {
+   "q": "What is the difference between SEO and AEO?",
+   "a": "SEO (search engine optimisation) helps your website rank in Google search results and Google Maps. AEO (answer engine optimisation) structures your content so AI tools like ChatGPT, Gemini, Perplexity and Google AI Overviews understand it and recommend your business in their answers. Pixel and Brush does both together, because customers now search in both places.",
+   "k": [],
+   "link": "index.html"
+  },
+  {
+   "q": "Why use one studio for web design, SEO, social media and branding?",
+   "a": "Using separate freelancers for your website, SEO, social media and logo often leaves a brand that looks different everywhere. Pixel and Brush plans all four as one system, so every touchpoint feels like the same business and each piece of work supports the others. You also deal with one team instead of four.",
+   "k": [],
+   "link": "index.html"
+  },
+  {
+   "q": "How do I get a quote from Pixel and Brush?",
+   "a": "Call (613) 519-3706, send a WhatsApp message to @pixelandbrush1, or email sm@pixelandbrush.com with a short description of your project. Pixel and Brush usually replies within a few hours with questions, a plan and a clear quote. Quotes are free and there is no pressure to commit.",
+   "k": [],
+   "link": "index.html"
+  },
+  {
+   "q": "How long does logo design take?",
+   "a": "A logo usually takes 1 to 2 weeks from the brand questionnaire to final files. A full brand identity, including colours, typography, guidelines and a social media kit, takes 2 to 4 weeks. The process moves through four stages: questionnaire, initial concepts with rationale, refinement of your chosen direction, and delivery.",
+   "k": [],
+   "link": "logo-branding.html"
+  },
+  {
+   "q": "What files will I receive with my logo?",
+   "a": "You receive vector files in AI, SVG and PDF format, plus PNG and JPG versions for web and social media. Files cover the primary logo and its variations, such as secondary, icon and single-colour versions, along with a short brand guide covering your colours, fonts and how to use the logo correctly.",
+   "k": [],
+   "link": "logo-branding.html"
+  },
+  {
+   "q": "Do I own the logo you design?",
+   "a": "Yes. Once the project is complete, you own the final logo and all rights to it. Every logo Pixel and Brush designs is an original concept built around your business, never a stock icon, so you can use it freely on your website, signage, packaging, social media and print.",
+   "k": [],
+   "link": "logo-branding.html"
+  },
+  {
+   "q": "Can you refresh my existing logo?",
+   "a": "Yes. Pixel and Brush can modernise your current logo while keeping the recognition you have already built with customers. A refresh can include cleaner shapes, updated colours and typography, and new variations that work at every size, from a small social media icon to a shop sign.",
+   "k": [],
+   "link": "logo-branding.html"
+  },
+  {
+   "q": "What is included in a brand identity package?",
+   "a": "A brand identity from Pixel and Brush can include a custom logo with variations, a colour palette and font pairing, short brand guidelines, a social media kit with profile images, cover banners and post templates, and stationery such as business cards, letterheads and email signatures. You see several concept directions before refining one.",
+   "k": [],
+   "link": "logo-branding.html"
+  },
+  {
+   "q": "Do I own my website?",
+   "a": "Yes. Your domain is registered in your name and you own your content. On monthly WordPress plans you can buy the site outright after the minimum term: $490 after 12 months, or free after 24 months. Ask us about buyout options for WooCommerce stores.",
+   "k": [],
+   "link": "pricing.html"
+  },
+  {
+   "q": "Why is there a 12-month minimum on monthly plans?",
+   "a": "Monthly plans spread the cost of designing and building your website over time instead of charging a large amount up front. The 12-month minimum covers that build work. After the minimum term, you can keep the plan month to month or buy the site outright.",
+   "k": [],
+   "link": "pricing.html"
+  },
+  {
+   "q": "What if I need more changes than my plan includes?",
+   "a": "Extra work outside a plan, such as new pages, features or larger redesigns, is billed at $85 per hour, or $300 for a prepaid block of 4 hours. Pixel and Brush always tells you the estimate before starting, so there are no surprises on your invoice.",
+   "k": [],
+   "link": "pricing.html"
+  },
+  {
+   "q": "Are taxes included in the price?",
+   "a": "All prices are in Canadian dollars. Any applicable sales tax is shown separately on your invoice.",
+   "k": [],
+   "link": "pricing.html"
+  },
+  {
+   "q": "Why do some prices say 'from'?",
+   "a": "Prices marked 'from' are starting prices for the most common setup. If you need more pages, copywriting, extra products or custom features, Pixel and Brush gives you a clear, fixed quote before any work begins.",
+   "k": [],
+   "link": "pricing.html"
+  },
+  {
+   "q": "What is AEO (answer engine optimisation)?",
+   "a": "AEO stands for answer engine optimisation. It is the practice of structuring website content so AI tools such as ChatGPT, Google Gemini, Perplexity and Google AI Overviews can understand it, trust it and recommend your business in their answers. It uses question-led content, direct answers, FAQs and schema markup alongside traditional SEO.",
+   "k": [],
+   "link": "seo-aeo.html"
+  },
+  {
+   "q": "How do I get my business recommended by ChatGPT and other AI assistants?",
+   "a": "AI assistants recommend businesses they can clearly understand and verify. That means allowing AI crawlers, publishing direct answers to customer questions, adding schema markup, keeping your name, phone and services consistent across the web, and earning mentions on trusted sites. Pixel and Brush handles these steps as part of its Google SEO and AEO service.",
+   "k": [],
+   "link": "seo-aeo.html"
+  },
+  {
+   "q": "How long does SEO take to work?",
+   "a": "Most businesses see early movement within 2 to 3 months and stronger results between 4 and 12 months. The timeline depends on how competitive your industry is in Ottawa and on the current state of your website. Pixel and Brush reports progress every month in plain language, covering rankings, traffic, calls and enquiries.",
+   "k": [],
+   "link": "seo-aeo.html"
+  },
+  {
+   "q": "Can you guarantee the number one spot on Google?",
+   "a": "No. No honest agency can guarantee a specific ranking, because Google controls its own results. What Pixel and Brush does guarantee is proven, white-hat work with no tricks that risk Google penalties, and transparent monthly reporting so you can see exactly what was done and how your rankings are moving.",
+   "k": [],
+   "link": "seo-aeo.html"
+  },
+  {
+   "q": "Do you do local SEO for Google Maps in Ottawa?",
+   "a": "Yes. Pixel and Brush optimises your Google Business Profile, including categories, services, photos and posts, and builds local signals such as citations and a reviews strategy. The goal is to get your business into the Google Maps pack for searches in Ottawa and nearby areas like Kanata, Orléans, Nepean and Barrhaven.",
+   "k": [],
+   "link": "seo-aeo.html"
+  },
+  {
+   "q": "Do I need a new website for SEO?",
+   "a": "Not always. Every SEO project starts with an audit of your site's technical health, content and competitors. If your current website has a solid foundation, Pixel and Brush optimises it. If it is holding you back, for example because it is slow or hard for Google to crawl, the studio explains why and what a fix involves.",
+   "k": [],
+   "link": "seo-aeo.html"
+  },
+  {
+   "q": "What schema markup do you add for SEO and AEO?",
+   "a": "Pixel and Brush adds structured data that helps Google and AI assistants understand your business, typically LocalBusiness, Service, FAQ and Breadcrumb schema. This markup tells search engines who you are, what you offer, where you work and which questions you answer, which supports rich results on Google and citations in AI answers.",
+   "k": [],
+   "link": "seo-aeo.html"
+  },
+  {
+   "q": "Which social media platforms do you create content for?",
+   "a": "Pixel and Brush creates content for Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts. Each post, reel and story is sized and adapted for the platform it is going to, and all files are delivered in one folder, ready to publish. Your fonts, colours and tone stay consistent across every platform.",
+   "k": [],
+   "link": "social-media-content.html"
+  },
+  {
+   "q": "How many social media posts do I get per month?",
+   "a": "Packages are flexible, ranging from a few posts a week to daily content. The right number depends on your goals, platforms and budget. Call (613) 519-3706 or WhatsApp Pixel and Brush and the studio will recommend a plan, then build a monthly content calendar of topics and formats around it.",
+   "k": [],
+   "link": "social-media-content.html"
+  },
+  {
+   "q": "Do you post the content for us?",
+   "a": "Either option works. Pixel and Brush can deliver finished content ready for you to post yourself, or schedule and publish it for you. In both cases you review each month's posts first and can request changes directly on WhatsApp, so content is finalised only after you have reviewed it.",
+   "k": [],
+   "link": "social-media-content.html"
+  },
+  {
+   "q": "Can you film videos for Instagram reels and TikTok?",
+   "a": "Pixel and Brush edits footage you record on your phone into polished vertical reels for Instagram, TikTok, Facebook and YouTube Shorts, and guides you on what to film. On-location shoots can be arranged on request. This keeps reels authentic to your business while still looking professional and on-brand.",
+   "k": [],
+   "link": "social-media-content.html"
+  },
+  {
+   "q": "What is included in a monthly social media content package?",
+   "a": "A monthly package can include reels and short videos, carousels and graphic posts, captions and hashtags written in your voice, story templates and highlight covers, a planned monthly content calendar, and a monthly performance review of what worked and what to make more of. The exact mix is tailored to your platforms and goals.",
+   "k": [],
+   "link": "social-media-content.html"
+  },
+  {
+   "q": "How much does a website cost in Ottawa?",
+   "a": "The cost of a website depends on the number of pages and features you need: a landing page costs less than a multi-page business site, and an e-commerce store costs more. Pixel and Brush does not use one-size price lists. Call (613) 519-3706 or WhatsApp us for a clear, fixed quote for your project.",
+   "k": [],
+   "link": "web-design.html"
+  },
+  {
+   "q": "How long does it take to build a website?",
+   "a": "A landing page usually takes 1 to 2 weeks. A full business website takes 3 to 5 weeks, depending on content and features. The process runs in four steps: a discovery call, design of the homepage and key pages, the build with SEO setup, then launch and training on how to edit your site.",
+   "k": [],
+   "link": "web-design.html"
+  },
+  {
+   "q": "Will my website work on mobile phones?",
+   "a": "Yes. Every website Pixel and Brush builds is designed mobile-first and tested on phones, tablets and desktops before launch. Layouts adapt to each screen size, images are optimised for fast loading, and call and WhatsApp buttons stay easy to tap, because many visitors arrive on a phone.",
+   "k": [],
+   "link": "web-design.html"
+  },
+  {
+   "q": "Can you redesign my existing website?",
+   "a": "Yes. Pixel and Brush can refresh your current website or rebuild it completely. When pages move or change, the studio sets up proper redirects so the Google rankings you have already earned are protected. A redesign is a good moment to fix speed, mobile layout, structure and calls to action at the same time.",
+   "k": [],
+   "link": "web-design.html"
+  },
+  {
+   "q": "Is SEO included with web design?",
+   "a": "Yes, the on-page SEO basics are included with every website: fast loading, meta tags, proper headings, schema markup and an XML sitemap. Ongoing SEO and AEO work, such as keyword strategy, new content, local SEO and monthly reporting, is available as a separate monthly service through the Google SEO and AEO package.",
+   "k": [],
+   "link": "web-design.html"
+  },
+  {
+   "q": "Do you build e-commerce websites and online stores?",
+   "a": "Yes. Pixel and Brush builds e-commerce stores with product pages, secure checkout and payment setup designed to make buying easy. Like every site the studio builds, online stores are mobile-first, optimised for speed and Core Web Vitals, and launched with SEO-ready structure so your products can be found on Google.",
+   "k": [],
+   "link": "web-design.html"
+  },
+  {
+   "q": "Can I update my website myself after launch?",
+   "a": "Yes. Websites are built so you can edit your own text, photos and blog posts without calling a developer. At launch, Pixel and Brush connects analytics and shows you how to make changes. For HTML sites, the free Pixel and Brush Website Editor also lets you edit pages visually without coding.",
+   "k": [],
+   "link": "web-design.html"
+  }
+ ],
+ "posts": [
+  {
+   "title": "How to Set Up Your Google Business Profile, Step by Step",
+   "summary": "A step-by-step guide to setting up and optimising your Google Business Profile so your Ottawa business shows up on Google Search and Google Maps.",
+   "link": "blog-google-business-profile-setup.html"
+  },
+  {
+   "title": "Reels, Carousels or Stories? What Local Businesses Should Post",
+   "summary": "Reels, carousels, posts or stories? A simple guide for local businesses on which Instagram format to use, what each is best for, and how to plan content.",
+   "link": "blog-instagram-reels-carousels-stories.html"
+  },
+  {
+   "title": "Local SEO Checklist for Ottawa Small Businesses",
+   "summary": "A practical local SEO checklist for Ottawa businesses: Google Business Profile, reviews, citations and website fixes that help you show up on Google Maps.",
+   "link": "blog-ottawa-local-seo-checklist.html"
+  },
+  {
+   "title": "7 Signs Your Small Business Website Needs a Redesign",
+   "summary": "Is your website costing you customers? Seven clear signs a small business website needs a redesign, from slow loading to a poor mobile layout.",
+   "link": "blog-signs-website-needs-redesign.html"
+  },
+  {
+   "title": "What Is AEO? How to Get Your Business Recommended by AI Search",
+   "summary": "AEO (answer engine optimisation) helps ChatGPT, Gemini, Perplexity and Google AI Overviews recommend your business. Here is what it is and how to start.",
+   "link": "blog-what-is-aeo.html"
+  },
+  {
+   "title": "What Makes a Good Logo? 6 Principles for Small Businesses",
+   "summary": "What makes a good logo? Six practical principles for small businesses, from simplicity and legibility to colour and the files to get from your designer.",
+   "link": "blog-what-makes-a-good-logo.html"
+  }
+ ]
+}
