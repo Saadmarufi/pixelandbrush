@@ -40,6 +40,20 @@ Key facts:
 - [Full text for AI systems](https://pixelandbrush.com/llms-full.txt): All service details and FAQ answers in one Markdown file.
 - [Sitemap](https://pixelandbrush.com/sitemap.xml)
 
+## Pricing
+
+Published at https://pixelandbrush.com/pricing.html. All prices in Canadian dollars; any applicable sales tax is shown separately on invoices.
+
+- One-page website: from $399 one-time (optional hosting and care $10/month)
+- Static website (up to 3 pages): from $599 one-time (optional hosting and care $10/month)
+- WordPress website: $249/month + $199 setup, 12-month minimum; up to 7 pages, hosting, SSL, backups, updates, 1 hour of edits per month
+- WooCommerce store: $399/month + $750 setup, 12-month minimum; up to 25 products, payments, shipping and tax setup, 2 hours of edits per month
+- Shopify: customization from $495; new store from $1,990
+- Odoo setup: quote only
+- SEO + AEO: from $490/month, 3-month minimum
+- Extra work outside a plan: $95/hour
+- Ownership: domain registered in the client's name; WordPress sites can be bought outright for $1,490 after 12 months, $490 after 24 months, free after 36 months
+
 ## Blog
 
 - [Blog](https://pixelandbrush.com/blog.html): Plain-English guides on web design, SEO, AEO, social media and branding for Ottawa small businesses.
