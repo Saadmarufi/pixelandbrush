@@ -308,6 +308,7 @@ function save(){
     const fd = new FormData(form); const o = {};
     for(const [k,v] of fd) (o[k] = o[k] || []).push(v);
     o.ownColor = [$("#ownColor").value]; o._step = reached;
+    delete o.cName; delete o.cReach; // don't keep customer contact details in the browser
     localStorage.setItem(STORE, JSON.stringify(o));
     $("#saved").textContent = "Progress saved";
   }catch(e){}
