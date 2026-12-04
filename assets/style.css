@@ -810,8 +810,8 @@ body.page-contact #quote{padding-top:clamp(16px,2.5vw,32px)}
   .links.open .dd.is-current > button{color:var(--violet-d)}
   .dd-menu{position:static;transform:none;min-width:0;padding:6px 0 10px;background:none;border:0;box-shadow:none;display:none;opacity:1;visibility:visible;border-radius:0}
   .dd-menu::before{display:none}
-  .dd:hover .dd-menu{transform:none}
-  .dd.open .dd-menu{display:grid;transform:none}
+  .links .dd-menu,.links .dd:hover:not(.dismissed) .dd-menu,.links .dd.open .dd-menu{transform:none}
+  .dd.open .dd-menu{display:grid}
   .dd-menu a{padding:10px 4px}
   .mega-side,.dd-menu.mega .mega-label{display:none}
   .mega-main{display:contents}

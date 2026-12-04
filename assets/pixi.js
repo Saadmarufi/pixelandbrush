@@ -18,7 +18,7 @@ const history = []; // {role:"user"|"assistant", content}
 
 /* ---------- styles ---------- */
 const css = document.createElement("link");
-css.rel = "stylesheet"; css.href = "assets/pixi.css?v=20261206";
+css.rel = "stylesheet"; css.href = "assets/pixi.css?v=20261207";
 document.head.appendChild(css);
 
 /* ---------- markup ---------- */
