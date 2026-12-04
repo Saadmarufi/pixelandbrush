@@ -158,6 +158,7 @@ function renderPreview(){
     ${body}${insta}${news}
     <footer class="s-foot"><span>© ${new Date().getFullYear()} ${esc(name)}</span><span>Website by Pixel and Brush</span></footer>
     ${d.features.includes("WhatsApp chat button") ? `<div class="s-wa">${WA_SVG}</div>` : ""}`;
+  site.setAttribute("aria-label", `Sketch of your website: ${name}, ${d.style} style, sections: ${SECTIONS.filter(s => has(s.v)).map(s => NAMES[s.v]).join(", ") || "none"}`);
 }
 document.querySelectorAll(".pv-dev button").forEach(b => b.addEventListener("click", () => {
   document.querySelectorAll(".pv-dev button").forEach(x => x.setAttribute("aria-pressed", x === b));
@@ -177,8 +178,9 @@ function show(n){
   $("#plNext").textContent = step === steps.length-2 ? "Review & send" : "Next";
   if(step === steps.length-1) renderSummary();
 }
+function invalid(sel){ const el = $(sel); el.setAttribute("aria-invalid", "true"); el.addEventListener("input", () => el.removeAttribute("aria-invalid"), {once:true}); el.focus(); }
 function check(n){
-  if(n === 0 && !$("#bName").value.trim()){ $("#plErr").textContent = "Please type your business name. A working name is fine."; $("#bName").focus(); return false; }
+  if(n === 0 && !$("#bName").value.trim()){ $("#plErr").textContent = "Please type your business name. A working name is fine."; invalid("#bName"); return false; }
   return true;
 }
 function go(n){
@@ -186,8 +188,9 @@ function go(n){
   if(n > step) for(let i = step; i < n; i++){ if(!check(i)){ show(i); return; } }
   show(n);
   form.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
-  const first = steps[step].querySelector("input:not([type=radio]):not([type=checkbox]),textarea");
-  if(first && n !== 0) first.focus({preventScroll:true});
+  // move focus to the new step's heading so the change is announced and Tab continues from there
+  const h = steps[step].querySelector("legend h2");
+  if(h){ h.setAttribute("tabindex", "-1"); h.focus({preventScroll:true}); }
 }
 $("#plNext").addEventListener("click", () => go(step+1));
 $("#plBack").addEventListener("click", () => go(step-1));
@@ -236,8 +239,8 @@ function message(d, bold){
 function ready(){
   const d = data();
   if(!d.name){ show(0); check(0); return null; }
-  if(!d.cName){ $("#plErr").textContent = "Please add your name."; $("#cName").focus(); return null; }
-  if(!d.cReach){ $("#plErr").textContent = "Please add a phone number or email so we can reply."; $("#cReach").focus(); return null; }
+  if(!d.cName){ $("#plErr").textContent = "Please add your name."; invalid("#cName"); return null; }
+  if(!d.cReach){ $("#plErr").textContent = "Please add a phone number or email so we can reply."; invalid("#cReach"); return null; }
   $("#plErr").textContent = ""; return d;
 }
 

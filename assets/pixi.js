@@ -18,14 +18,14 @@ const history = []; // {role:"user"|"assistant", content}
 
 /* ---------- styles ---------- */
 const css = document.createElement("link");
-css.rel = "stylesheet"; css.href = "assets/pixi.css?v=20261130";
+css.rel = "stylesheet"; css.href = "assets/pixi.css?v=20261206";
 document.head.appendChild(css);
 
 /* ---------- markup ---------- */
 const root = document.createElement("div");
 root.className = "pixi";
 root.innerHTML = `
-<button class="pixi-launch" type="button" aria-expanded="false" aria-controls="pixi-panel">
+<button class="pixi-launch" type="button" aria-expanded="false" aria-controls="pixi-panel" aria-label="Ask Pixi, chat assistant">
   <span class="pixi-face" aria-hidden="true"><i></i><i></i></span>
   <span class="pixi-launch-text">Ask Pixi</span>
 </button>
@@ -38,7 +38,7 @@ root.innerHTML = `
     </button>
   </div>
   <div class="pixi-log" role="log" aria-live="polite" aria-relevant="additions"></div>
-  <div class="pixi-chips" aria-label="Suggested questions"></div>
+  <div class="pixi-chips" role="group" aria-label="Suggested questions"></div>
   <form class="pixi-form" autocomplete="off">
     <label class="pixi-sr" for="pixi-input">Type your question</label>
     <input id="pixi-input" name="q" maxlength="500" placeholder="Ask about prices, services, hours…" required>
@@ -154,7 +154,9 @@ async function aiReply(){
 async function ask(q){
   q = q.trim().slice(0, 500);
   if(!q || busy) return;
-  busy = true; input.value = ""; chips.innerHTML = "";
+  busy = true; input.value = "";
+  if(chips.contains(document.activeElement)) input.focus();   // keep focus in the chat when a chip is removed
+  chips.innerHTML = "";
   addMsg("user", q);
   history.push({role:"user", content:q});
   typing(true);
@@ -180,11 +182,21 @@ async function loadKb(){
   catch(e){ kb = {entries:[]}; }
 }
 
-function toggle(force){
+// On phones the panel is a bottom sheet: make it a real modal (rest of the page inert) and
+// return focus to whatever opened it (the launcher, or the "Ask Pixi" button in the contact dock).
+const sheet = matchMedia("(max-width:560px)");
+let opener = null;
+const setInert = on => { for(const el of document.body.children) if(el !== root && !/^(SCRIPT|STYLE|LINK)$/.test(el.tagName)) el.inert = on; };
+function toggle(force, from){
+  const was = open;
   open = force === undefined ? !open : force;
+  if(open && !was) opener = from || (document.activeElement !== document.body ? document.activeElement : null);
   panel.hidden = !open;
   launch.setAttribute("aria-expanded", String(open));
   root.classList.toggle("is-open", open);
+  const modal = open && sheet.matches;
+  panel.setAttribute("aria-modal", String(modal));
+  setInert(modal);
   if(open){
     loadKb();
     if(!log.children.length){
@@ -192,12 +204,19 @@ function toggle(force){
       setChips(["How much is a website?", "What services do you offer?", "Your hours?", "Talk to a person"]);
     }
     setTimeout(() => input.focus(), 50);
-  } else launch.focus();
+  } else if(was){
+    const back = opener && opener.isConnected && opener.offsetParent !== null ? opener : launch;
+    (back.offsetParent !== null ? back : launch).focus();
+    opener = null;
+  }
 }
+window.PixiOpen = from => toggle(true, from);
+sheet.addEventListener?.("change", () => { if(open){ const m = sheet.matches; panel.setAttribute("aria-modal", String(m)); setInert(m); } });
 
 launch.addEventListener("click", () => toggle());
 $(".pixi-close").addEventListener("click", () => toggle(false));
-document.addEventListener("keydown", e => { if(e.key === "Escape" && open) toggle(false); });
+// Escape closes Pixi only when focus is inside it, so it does not also close the site menus
+document.addEventListener("keydown", e => { if(e.key === "Escape" && open && root.contains(document.activeElement)){ e.stopPropagation(); toggle(false); } }, true);
 form.addEventListener("submit", e => { e.preventDefault(); ask(input.value); });
 chips.addEventListener("click", e => {
   const b = e.target.closest("button"); if(!b) return;

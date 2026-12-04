@@ -12,25 +12,44 @@ const yr = $("#yr"); if (yr) yr.textContent = new Date().getFullYear();
 const hdr = $("#top");
 if (hdr) { const f = () => hdr.classList.toggle("scrolled", scrollY > 20); addEventListener("scroll", f, {passive:true}); f(); }
 
-// mobile menu
+// mobile menu (focus moves into the menu and Tab cycles between the button and the menu while open)
 const menuBtn = $("#menuBtn"), links = $("#links");
-const setMenu = open => {
+const menuItems = () => links ? [...links.querySelectorAll("a,button")].filter(el => el.offsetParent !== null) : [];
+const setMenu = (open, focusFirst) => {
   if (!menuBtn || !links) return;
   links.classList.toggle("open", open);
   menuBtn.setAttribute("aria-expanded", open);
   menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  if (open && focusFirst) menuItems()[0]?.focus();
 };
 if (menuBtn && links) {
-  menuBtn.addEventListener("click", () => setMenu(!links.classList.contains("open")));
+  // the menu ends in one clear action (shown only in the mobile menu)
+  if (!links.querySelector(".menu-cta")) {
+    const cta = document.createElement("a");
+    cta.className = "btn btn-grad menu-cta"; cta.href = "contact.html#quote"; cta.textContent = "Get a free quote";
+    links.appendChild(cta);
+  }
+  menuBtn.addEventListener("click", e => setMenu(!links.classList.contains("open"), e.detail === 0));
+  menuBtn.addEventListener("keydown", e => {
+    if (e.key === "Tab" && !e.shiftKey && links.classList.contains("open")) { e.preventDefault(); menuItems()[0]?.focus(); }
+  });
+  links.addEventListener("keydown", e => {
+    if (e.key !== "Tab" || !links.classList.contains("open")) return;
+    const f = menuItems(), first = f[0], last = f[f.length - 1];
+    if ((e.shiftKey && document.activeElement === first) || (!e.shiftKey && document.activeElement === last)) { e.preventDefault(); menuBtn.focus(); }
+  });
   links.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
   addEventListener("resize", () => { if (innerWidth > 960 && links.classList.contains("open")) setMenu(false); }, {passive:true});
 }
-// dropdowns (desktop: hover/focus/click; mobile: accordion)
+// dropdowns (desktop: disclosure button + hover; mobile: accordion)
 const dds = [...document.querySelectorAll(".dd")];
 const setDD = (d, open) => { d.classList.toggle("open", open); const b = d.querySelector(":scope > button"); if (b) b.setAttribute("aria-expanded", open); };
 dds.forEach(d => {
   const b = d.querySelector(":scope > button"); if (!b) return;
-  b.addEventListener("click", () => { const o = !d.classList.contains("open"); dds.forEach(x => x !== d && setDD(x, false)); setDD(d, o); });
+  b.addEventListener("click", () => { const o = !d.classList.contains("open"); dds.forEach(x => x !== d && setDD(x, false)); setDD(d, o); d.classList.remove("dismissed"); });
+  // close when keyboard focus leaves the menu (desktop only: on mobile it is an in-flow accordion)
+  d.addEventListener("focusout", e => { if (innerWidth > 960 && e.relatedTarget && !d.contains(e.relatedTarget)) setDD(d, false); });
+  d.addEventListener("mouseleave", () => d.classList.remove("dismissed"));
 });
 document.addEventListener("click", e => {
   dds.forEach(d => { if (d.classList.contains("open") && !d.contains(e.target)) setDD(d, false); });
@@ -38,6 +57,8 @@ document.addEventListener("click", e => {
 });
 document.addEventListener("keydown", e => {
   if (e.key !== "Escape") return;
+  // a menu shown only because the pointer rests on it can be dismissed too
+  dds.filter(d => d.matches(":hover")).forEach(d => d.classList.add("dismissed"));
   const openDD = dds.find(d => d.classList.contains("open"));
   if (openDD) { setDD(openDD, false); openDD.querySelector(":scope > button")?.focus(); return; }
   if (links && links.classList.contains("open")) { setMenu(false); menuBtn.focus(); }
@@ -89,7 +110,13 @@ if (form) form.addEventListener("submit", e => {
   e.preventDefault();
   const note = $("#note"), nameEl = $("#name");
   const name = nameEl.value.trim();
-  if (!name) { note.textContent = "Please add your name so we know who we're talking to."; nameEl.focus(); return; }
+  if (!name) {
+    note.textContent = "Please add your name so we know who we're talking to.";
+    nameEl.setAttribute("aria-invalid", "true");
+    nameEl.addEventListener("input", () => nameEl.removeAttribute("aria-invalid"), {once:true});
+    nameEl.focus(); return;
+  }
+  nameEl.removeAttribute("aria-invalid");
   const svcs = [...form.querySelectorAll(".svc-pick input:checked")].map(i => i.value);
   const biz = ($("#biz") || {}).value?.trim() || "";
   const msg = ($("#msg") || {}).value?.trim() || "";
@@ -130,9 +157,9 @@ if (blogItems.length) {
     '<button class="dock-btn" type="button" data-open-pixi><span class="pixi-face" aria-hidden="true"><i></i><i></i></span>Ask Pixi</button>';
   document.body.appendChild(dock);
   document.body.classList.add("has-dock");
-  dock.querySelector("[data-open-pixi]").addEventListener("click", () => {
-    const l = document.querySelector(".pixi-launch");
-    if (l) l.click(); else location.href = "contact.html";
+  dock.querySelector("[data-open-pixi]").addEventListener("click", e => {
+    if (window.PixiOpen) window.PixiOpen(e.currentTarget);
+    else { const l = document.querySelector(".pixi-launch"); if (l) l.click(); else location.href = "contact.html"; }
   });
   // a page without the #wa symbol still gets a WhatsApp glyph
   if (!document.getElementById("wa")) dock.querySelector(".wa-ic").outerHTML = "";
