@@ -123,7 +123,9 @@ const HUMAN = /\b(human|person|agent|real|someone|talk to|speak to|representativ
 function linkFor(e){
   if(!e || !e.link) return null;
   const labels = {"pricing.html":"See pricing","contact.html":"Contact us","web-design.html":"Web design","seo-aeo.html":"SEO & AEO","social-media-content.html":"Social media content","logo-branding.html":"Logo & branding","about.html":"About us","blog.html":"Read the blog","website-planner.html":"Plan your website","index.html#services":"Our services"};
-  return {href: e.link, label: labels[e.link] || "Learn more"};
+  // Point homepage links at "/" so the non-canonical /index.html gets no internal links.
+  const href = e.link.replace(/^index\.html(?=#|$)/, "/");
+  return {href, label: labels[e.link] || "Learn more"};
 }
 
 function localReply(q){

@@ -345,6 +345,8 @@ fieldset legend{font-size:.85rem;font-weight:500;color:var(--soft-fg)}
 .way.wa-way .ic{background:#1aa851}
 .way.ig-way .ic{background:linear-gradient(45deg,#a87a0a,#d01f6a 50%,#5a22c9);color:#fff}
 .way.mail-way .ic{background:#2456e6;color:#fff}
+.way.hours-way .ic{background:#5b45d6;color:#fff}
+.way.hours-way .who strong{user-select:text}
 
 /* instagram band */
 .socials{display:flex;gap:10px;margin-top:20px}
@@ -488,8 +490,8 @@ footer::before{content:"";position:absolute;top:-1px;left:50%;transform:translat
 .post-body li{margin-bottom:10px}
 .post-body li::marker{color:#9b7bff}
 .post-body strong{color:var(--fg)}
-.post-body a{color:var(--fg);text-decoration:underline;text-decoration-color:rgba(155,123,255,.7);text-underline-offset:3px}
-.post-body a:hover{text-decoration-color:currentColor}
+.post-body a,.prose p a:not(.btn){color:var(--fg);text-decoration:underline;text-decoration-color:rgba(155,123,255,.7);text-underline-offset:3px}
+.post-body a:hover,.prose p a:not(.btn):hover{text-decoration-color:currentColor}
 .post-body code{font-family:var(--f-mono);font-size:.9em;background:rgba(255,255,255,.07);padding:2px 6px;border-radius:6px}
 .post-faq{margin-top:8px}
 .post-cta{margin-top:48px;padding:clamp(24px,3vw,36px);display:grid;gap:20px}
