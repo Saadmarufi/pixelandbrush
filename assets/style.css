@@ -304,7 +304,7 @@ section.tight,section + section.tight{padding-top:0}
 .query .res p{color:var(--muted)!important}
 .ai-line{display:flex;gap:12px;align-items:flex-start;margin-top:12px;background:var(--ink);color:#fff;border-radius:var(--r-md) var(--r-md) var(--r-md) 4px;padding:12px 16px}
 .ai-dot{width:22px;height:22px;border-radius:50%;background:var(--grad);flex:none;margin-top:2px}
-.typing::after{content:"▍";animation:blink 1s steps(1) infinite;color:var(--lemon)}
+.typing::after{content:"▍";animation:blink 1s steps(1) 5;color:var(--lemon)}
 .typing:empty::after{content:""}
 @keyframes blink{50%{opacity:0}}
 .cite{display:inline-block;margin-top:8px;font-size:.8rem;font-weight:700;padding:3px 10px;border-radius:var(--r-pill);background:#fff;color:var(--ink)}
