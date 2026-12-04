@@ -252,9 +252,9 @@ body{-webkit-font-smoothing:antialiased;font-optical-sizing:auto}
     <main class="stage" id="main">
       <div>
         <div class="banner" id="sampleBanner" hidden>This is a sample page. Upload your own website files to edit them. Your files stay on your computer and are never uploaded to us.</div>
-        <div class="crumbs" id="crumbs">Click anything on the page to select it. Double-click text to type.</div>
+        <div class="crumbs" id="crumbs" role="region" aria-label="Selected element path" tabindex="0">Click anything on the page to select it. Double-click text to type.</div>
       </div>
-      <div class="canvas">
+      <div class="canvas" role="region" aria-label="Page canvas" tabindex="0">
         <div class="frame-wrap" id="frameWrap">
           <iframe id="editFrame" title="Editable page" sandbox="allow-same-origin"></iframe>
           <iframe id="previewFrame" title="Live preview" sandbox="allow-scripts allow-forms allow-modals allow-popups" hidden></iframe>

@@ -211,6 +211,14 @@ function toggle(force, from){
   }
 }
 window.PixiOpen = from => toggle(true, from);
+// keep Tab inside the bottom sheet while it is modal
+panel.addEventListener("keydown", e => {
+  if(e.key !== "Tab" || panel.getAttribute("aria-modal") !== "true") return;
+  const f = [...panel.querySelectorAll("button,input,a[href]")].filter(el => el.offsetParent !== null && !el.disabled);
+  const first = f[0], last = f[f.length - 1];
+  if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+  else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+});
 sheet.addEventListener?.("change", () => { if(open){ const m = sheet.matches; panel.setAttribute("aria-modal", String(m)); setInert(m); } });
 
 launch.addEventListener("click", () => toggle());

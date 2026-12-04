@@ -95,6 +95,12 @@ if (typed) {
   }).observe(typed);
 }
 
+// wide tables that scroll sideways can be scrolled from the keyboard
+const markScrollers = () => document.querySelectorAll(".post-body table").forEach(t => {
+  if (t.scrollWidth > t.clientWidth + 1) t.setAttribute("tabindex", "0"); else t.removeAttribute("tabindex");
+});
+markScrollers(); addEventListener("resize", markScrollers, {passive:true});
+
 // copy buttons
 document.querySelectorAll("[data-copy]").forEach(btn => btn.addEventListener("click", () => {
   const val = btn.dataset.copy, label = btn.textContent;
