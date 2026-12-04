@@ -1,8 +1,8 @@
 /* Pixel and Brush – shared site script */
 const PHONE = "+16135193706";               // Call now
 const PHONE_DISPLAY = "(613) 519-3706";
-const WHATSAPP_ID = "pixelandbrush1";      // WhatsApp username (no @). A phone number with country code also works here.
-const HANDLE = "@pixelandbrush1";
+const WHATSAPP_ID = "16137043026";        // WhatsApp number in international format, digits only (wa.me needs a phone number).
+const HANDLE = "(613) 704-3026";
 const waURL = t => "https://wa.me/" + WHATSAPP_ID + (t ? "?text=" + encodeURIComponent(t) : "");
 const $ = s => document.querySelector(s);
 

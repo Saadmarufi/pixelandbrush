@@ -113,7 +113,7 @@ Using separate freelancers for your website, SEO, social media and logo often le
 
 **How do I get a quote from Pixel and Brush?**
 
-Call (613) 519-3706, send a WhatsApp message to @pixelandbrush1, or email sm@pixelandbrush.com with a short description of your project. Pixel and Brush usually replies within a few hours with questions, a plan and a clear quote. Quotes are free and there is no pressure to commit.
+Call (613) 519-3706, send a WhatsApp message to (613) 704-3026, or email sm@pixelandbrush.com with a short description of your project. Pixel and Brush usually replies within a few hours with questions, a plan and a clear quote. Quotes are free and there is no pressure to commit.
 
 Visible markup, matching the page's existing `.faq` pattern (replace the contents of `<div class="faq">`; add the section if the page has none):
 
@@ -125,7 +125,7 @@ Visible markup, matching the page's existing `.faq` pattern (replace the content
 <details class="glass reveal"><summary>How long does a website take to build?</summary><p>A landing page usually takes 1 to 2 weeks to design and launch. A full multi-page business website takes 3 to 5 weeks, depending on how much content and how many features it needs. Pixel and Brush agrees the timeline with you up front, before work starts, and keeps you updated on WhatsApp.</p></details>
 <details class="glass reveal"><summary>What is the difference between SEO and AEO?</summary><p>SEO (search engine optimisation) helps your website rank in Google search results and Google Maps. AEO (answer engine optimisation) structures your content so AI tools like ChatGPT, Gemini, Perplexity and Google AI Overviews understand it and recommend your business in their answers. Pixel and Brush does both together, because customers now search in both places.</p></details>
 <details class="glass reveal"><summary>Why use one studio for web design, SEO, social media and branding?</summary><p>Using separate freelancers for your website, SEO, social media and logo often leaves a brand that looks different everywhere. Pixel and Brush plans all four as one system, so every touchpoint feels like the same business and each piece of work supports the others. You also deal with one team instead of four.</p></details>
-<details class="glass reveal"><summary>How do I get a quote from Pixel and Brush?</summary><p>Call (613) 519-3706, send a WhatsApp message to @pixelandbrush1, or email sm@pixelandbrush.com with a short description of your project. Pixel and Brush usually replies within a few hours with questions, a plan and a clear quote. Quotes are free and there is no pressure to commit.</p></details>
+<details class="glass reveal"><summary>How do I get a quote from Pixel and Brush?</summary><p>Call (613) 519-3706, send a WhatsApp message to (613) 704-3026, or email sm@pixelandbrush.com with a short description of your project. Pixel and Brush usually replies within a few hours with questions, a plan and a clear quote. Quotes are free and there is no pressure to commit.</p></details>
 </div>
 ```
 
@@ -192,7 +192,7 @@ FAQPage JSON-LD. Either replace the existing `{"@type": "FAQPage", ...}` node in
       "name": "How do I get a quote from Pixel and Brush?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call (613) 519-3706, send a WhatsApp message to @pixelandbrush1, or email sm@pixelandbrush.com with a short description of your project. Pixel and Brush usually replies within a few hours with questions, a plan and a clear quote. Quotes are free and there is no pressure to commit."
+        "text": "Call (613) 519-3706, send a WhatsApp message to (613) 704-3026, or email sm@pixelandbrush.com with a short description of your project. Pixel and Brush usually replies within a few hours with questions, a plan and a clear quote. Quotes are free and there is no pressure to commit."
       }
     }
   ]
@@ -668,7 +668,7 @@ Pixel and Brush is a digital studio based in Ottawa, Ontario, Canada. It combine
 
 **Who will I work with at Pixel and Brush?**
 
-You talk directly to the people doing the work, not an account manager or call centre. You can reach the studio by phone at (613) 519-3706 or on WhatsApp at @pixelandbrush1, and you get updates on WhatsApp at every stage of your project, from discovery through to launch.
+You talk directly to the people doing the work, not an account manager or call centre. You can reach the studio by phone at (613) 519-3706 or on WhatsApp at (613) 704-3026, and you get updates on WhatsApp at every stage of your project, from discovery through to launch.
 
 **How does Pixel and Brush work with clients?**
 
@@ -679,7 +679,7 @@ Visible markup, matching the page's existing `.faq` pattern (replace the content
 ```html
 <div class="faq">
 <details class="glass reveal"><summary>What is Pixel and Brush?</summary><p>Pixel and Brush is a digital studio based in Ottawa, Ontario, Canada. It combines web design, Google SEO and AEO, social media content and logo and branding under one roof. The name reflects the approach: the precision of pixels and the creativity of a brush, combined to build brands that look great and perform.</p></details>
-<details class="glass reveal"><summary>Who will I work with at Pixel and Brush?</summary><p>You talk directly to the people doing the work, not an account manager or call centre. You can reach the studio by phone at (613) 519-3706 or on WhatsApp at @pixelandbrush1, and you get updates on WhatsApp at every stage of your project, from discovery through to launch.</p></details>
+<details class="glass reveal"><summary>Who will I work with at Pixel and Brush?</summary><p>You talk directly to the people doing the work, not an account manager or call centre. You can reach the studio by phone at (613) 519-3706 or on WhatsApp at (613) 704-3026, and you get updates on WhatsApp at every stage of your project, from discovery through to launch.</p></details>
 <details class="glass reveal"><summary>How does Pixel and Brush work with clients?</summary><p>Pixel and Brush gives clear quotes, clear timelines and plain-language reports. Deadlines are agreed up front and kept. Every project follows four stages: discover your goals, design, build and launch, then grow with ongoing content and improvements. All work is measured by results such as calls, leads and sales.</p></details>
 </div>
 ```
@@ -707,7 +707,7 @@ FAQPage JSON-LD. Either replace the existing `{"@type": "FAQPage", ...}` node in
       "name": "Who will I work with at Pixel and Brush?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You talk directly to the people doing the work, not an account manager or call centre. You can reach the studio by phone at (613) 519-3706 or on WhatsApp at @pixelandbrush1, and you get updates on WhatsApp at every stage of your project, from discovery through to launch."
+        "text": "You talk directly to the people doing the work, not an account manager or call centre. You can reach the studio by phone at (613) 519-3706 or on WhatsApp at (613) 704-3026, and you get updates on WhatsApp at every stage of your project, from discovery through to launch."
       }
     },
     {
@@ -735,7 +735,7 @@ Visible Q&A copy (for the body/markup owner; must match the JSON-LD word for wor
 
 **How do I contact Pixel and Brush?**
 
-Call Pixel and Brush at (613) 519-3706, send a WhatsApp message to @pixelandbrush1, or email sm@pixelandbrush.com. You can also see recent work on Instagram at @pixel.andbrush. Phone and WhatsApp are the fastest ways to get a quote for web design, SEO, social media content or branding.
+Call Pixel and Brush at (613) 519-3706, send a WhatsApp message to (613) 704-3026, or email sm@pixelandbrush.com. You can also see recent work on Instagram at @pixel.andbrush. Phone and WhatsApp are the fastest ways to get a quote for web design, SEO, social media content or branding.
 
 **How quickly does Pixel and Brush reply?**
 
@@ -749,7 +749,7 @@ Visible markup, matching the page's existing `.faq` pattern (replace the content
 
 ```html
 <div class="faq">
-<details class="glass reveal"><summary>How do I contact Pixel and Brush?</summary><p>Call Pixel and Brush at (613) 519-3706, send a WhatsApp message to @pixelandbrush1, or email sm@pixelandbrush.com. You can also see recent work on Instagram at @pixel.andbrush. Phone and WhatsApp are the fastest ways to get a quote for web design, SEO, social media content or branding.</p></details>
+<details class="glass reveal"><summary>How do I contact Pixel and Brush?</summary><p>Call Pixel and Brush at (613) 519-3706, send a WhatsApp message to (613) 704-3026, or email sm@pixelandbrush.com. You can also see recent work on Instagram at @pixel.andbrush. Phone and WhatsApp are the fastest ways to get a quote for web design, SEO, social media content or branding.</p></details>
 <details class="glass reveal"><summary>How quickly does Pixel and Brush reply?</summary><p>Pixel and Brush usually replies within a few hours. When you send a short description of your project by phone, WhatsApp or email, the studio responds with questions, a suggested plan and a clear quote. Quotes are free, and there is no pressure or commitment to go ahead.</p></details>
 <details class="glass reveal"><summary>What areas does Pixel and Brush serve?</summary><p>Pixel and Brush is based in Ottawa and serves local businesses across Ottawa, Kanata, Orléans, Nepean, Barrhaven and Gatineau. The studio also works remotely with clients from coast to coast across Canada and takes on international projects, using WhatsApp and video calls to keep everything moving smoothly.</p></details>
 </div>
@@ -770,7 +770,7 @@ FAQPage JSON-LD. Either replace the existing `{"@type": "FAQPage", ...}` node in
       "name": "How do I contact Pixel and Brush?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call Pixel and Brush at (613) 519-3706, send a WhatsApp message to @pixelandbrush1, or email sm@pixelandbrush.com. You can also see recent work on Instagram at @pixel.andbrush. Phone and WhatsApp are the fastest ways to get a quote for web design, SEO, social media content or branding."
+        "text": "Call Pixel and Brush at (613) 519-3706, send a WhatsApp message to (613) 704-3026, or email sm@pixelandbrush.com. You can also see recent work on Instagram at @pixel.andbrush. Phone and WhatsApp are the fastest ways to get a quote for web design, SEO, social media content or branding."
       }
     },
     {
@@ -808,8 +808,8 @@ AI systems decide whether to recommend a business by matching the same facts acr
 | Phone | (613) 519-3706 | Schema: +16135193706. Never use a different tracking number in listings. |
 | Email | sm@pixelandbrush.com | |
 | Website | https://pixelandbrush.com/ | Always https, no www (the CNAME is the apex domain). |
-| WhatsApp | @pixelandbrush1 / https://wa.me/pixelandbrush1 | |
-| Instagram | @pixel.andbrush | The handle differs from the WhatsApp one (`pixel.andbrush` vs `pixelandbrush1`). When claiming new profiles, try `pixelandbrush` first and keep one handle where you can. |
+| WhatsApp | (613) 704-3026 / https://wa.me/16137043026 | |
+| Instagram | @pixel.andbrush | WhatsApp now uses the business number (613) 704-3026 (wa.me/16137043026), so there is no second handle to keep consistent. When claiming new profiles, try `pixelandbrush` first and keep one handle everywhere. |
 | Services (names) | Web Design; Google SEO & AEO; Social Media Content; Logo & Branding | Use these four names, in this order, everywhere. |
 | Logo | https://pixelandbrush.com/assets/logo.svg | Upload a square PNG export of the same logo to every profile. |
 | Hours | Not published | **[OWNER]** Decide hours and use the same ones on GBP, Bing, Apple and Yelp. Then add `openingHoursSpecification` to the schema. |

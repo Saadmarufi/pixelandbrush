@@ -2,7 +2,7 @@
    Customers pick options in 5 short steps, see a live sketch of their site,
    then send the plan to us on WhatsApp or by email. No backend needed. */
 (() => {
-const WA_ID = "pixelandbrush1";
+const WA_ID = "16137043026";
 const EMAIL = "sm@pixelandbrush.com";
 const CC = "marufi.saad@gmail.com";           // also gets every plan
 const FORM_URL = "https://formsubmit.co/ajax/" + EMAIL; // free email service: formsubmit.co

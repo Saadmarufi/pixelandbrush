@@ -10,7 +10,7 @@
 const PIXI_AI_ENDPOINT = "";
 
 const KB_URL = "assets/pixi-knowledge.json?v=20261130";
-const WA = "https://wa.me/pixelandbrush1";
+const WA = "https://wa.me/16137043026";
 const MAX_HISTORY = 12;
 
 let kb = null, open = false, busy = false;

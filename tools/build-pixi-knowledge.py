@@ -17,7 +17,7 @@ FACTS = {
     "name": "Pixel and Brush",
     "phone": "(613) 519-3706",
     "phone_link": "tel:+16135193706",
-    "whatsapp": "https://wa.me/pixelandbrush1",
+    "whatsapp": "https://wa.me/16137043026",
     "email": "sm@pixelandbrush.com",
     "instagram": "https://www.instagram.com/pixel.andbrush/",
     "location": "Ottawa, Ontario, Canada (service-area business; works with clients across Canada)",
@@ -28,7 +28,7 @@ FACTS = {
 # k = extra keywords that help the instant (offline) matcher.
 EXTRA = [
     {"q": "What are your business hours?", "a": "Pixel and Brush is open Monday to Friday, 8:00 am to 6:00 pm Eastern Time. You can send a WhatsApp message any time and we'll reply during business hours.", "k": ["hours", "open", "opening", "closed", "time", "weekend", "saturday", "sunday"], "link": "contact.html"},
-    {"q": "How can I contact Pixel and Brush?", "a": "Call (613) 519-3706, message us on WhatsApp (@pixelandbrush1), or email sm@pixelandbrush.com. Quotes are free and there's no pressure.", "k": ["contact", "phone", "call", "email", "whatsapp", "reach", "talk", "number"], "link": "contact.html"},
+    {"q": "How can I contact Pixel and Brush?", "a": "Call (613) 519-3706, message us on WhatsApp at (613) 704-3026, or email sm@pixelandbrush.com. Quotes are free and there's no pressure.", "k": ["contact", "phone", "call", "email", "whatsapp", "reach", "talk", "number"], "link": "contact.html"},
     {"q": "Where are you located?", "a": "Pixel and Brush is based in Ottawa, Ontario, and serves Ottawa, Kanata, Orléans, Nepean, Barrhaven and Gatineau. We also work remotely with clients across Canada.", "k": ["location", "located", "where", "address", "office", "ottawa", "kanata", "orleans", "nepean", "barrhaven", "gatineau"], "link": "about.html"},
     {"q": "What services do you offer?", "a": "Pixel and Brush offers web design (static, WordPress, WooCommerce, Shopify and Odoo), Google SEO and AEO (getting found on Google and AI assistants), social media content, and logo and branding.", "k": ["services", "offer", "do", "provide", "help"], "link": "index.html#services"},
     {"q": "How much does a website cost?", "a": "A one-page website starts at $249 one-time and a static website with up to 5 pages starts at $449. A WordPress website is $119/month plus $349 setup (12-month minimum), and a WooCommerce online store is $229/month plus $699 setup. All prices are in Canadian dollars.", "k": ["price", "prices", "pricing", "cost", "costs", "much", "cheap", "budget", "website", "quote", "rate", "rates"], "link": "pricing.html"},
