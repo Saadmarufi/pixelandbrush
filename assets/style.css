@@ -490,8 +490,14 @@ footer::before{content:"";position:absolute;top:-1px;left:50%;transform:translat
 .post-body li{margin-bottom:10px}
 .post-body li::marker{color:#9b7bff}
 .post-body strong{color:var(--fg)}
-.post-body a,.prose p a:not(.btn){color:var(--fg);text-decoration:underline;text-decoration-color:rgba(155,123,255,.7);text-underline-offset:3px}
-.post-body a:hover,.prose p a:not(.btn):hover{text-decoration-color:currentColor}
+.post-body a,.prose p a:not(.btn),.cta-band p a:not(.btn){color:var(--fg);text-decoration:underline;text-decoration-color:rgba(155,123,255,.7);text-underline-offset:3px}
+.post-body a:hover,.prose p a:not(.btn):hover,.cta-band p a:not(.btn):hover{text-decoration-color:currentColor}
+.post-body table{width:100%;border-collapse:collapse;margin-top:18px;font-size:.95rem}
+.post-body th,.post-body td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.post-body th{color:var(--fg);font-weight:600;border-bottom-color:rgba(155,123,255,.45)}
+.post-body td{color:var(--muted)}
+.post-body td:first-child{color:var(--fg);font-weight:500}
+@media (max-width:560px){.post-body table{font-size:.86rem}.post-body th,.post-body td{padding:10px 10px 10px 0}}
 .post-body code{font-family:var(--f-mono);font-size:.9em;background:rgba(255,255,255,.07);padding:2px 6px;border-radius:6px}
 .post-faq{margin-top:8px}
 .post-cta{margin-top:48px;padding:clamp(24px,3vw,36px);display:grid;gap:20px}

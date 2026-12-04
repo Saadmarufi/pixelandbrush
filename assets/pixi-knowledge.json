@@ -322,6 +322,24 @@
    "link": "blog-instagram-reels-carousels-stories.html"
   },
   {
+   "q": "How much does a logo cost for a small business?",
+   "a": "It depends on who designs it and what is included. Free tools cost little or nothing, freelancers vary widely with experience, and studios usually cost more but include several concepts, revisions, a full file set and a brand guide. Pixel and Brush quotes each logo per project after a short brief.",
+   "k": [],
+   "link": "blog-logo-design-cost.html"
+  },
+  {
+   "q": "What is included in a professional logo design?",
+   "a": "A professional logo usually includes research into your business, several concepts, revision rounds on your chosen direction, variations such as icon and single-colour versions, vector and web-ready files, a short brand guide covering colours and fonts, and full ownership of the final design.",
+   "k": [],
+   "link": "blog-logo-design-cost.html"
+  },
+  {
+   "q": "Is a free logo maker good enough?",
+   "a": "A free logo maker is fine for testing an idea or a very early start. For long-term use, a designed logo is usually better: it is original, works at every size and comes with proper vector files. You can sketch your idea in the Pixel and Brush logo maker first.",
+   "k": [],
+   "link": "blog-logo-design-cost.html"
+  },
+  {
    "q": "What is the most important part of local SEO?",
    "a": "For most local businesses it is a complete, verified Google Business Profile with an accurate primary category, correct hours and service area, real photos and a steady flow of genuine reviews.",
    "k": [],
@@ -344,6 +362,24 @@
    "a": "If the structure is sound, targeted fixes to speed, mobile layout and content may be enough. If several problems overlap, a redesign is usually faster and better value in the long run.",
    "k": [],
    "link": "blog-signs-website-needs-redesign.html"
+  },
+  {
+   "q": "How much does a small business website cost in Ottawa?",
+   "a": "At Pixel and Brush, a one-page website starts at $249 one-time and a static website of up to 5 pages starts at $449, with optional hosting and care at $10 a month. A managed WordPress website is $119 a month plus a $349 setup fee, with a 12-month minimum. Prices are in CAD, before tax.",
+   "k": [],
+   "link": "blog-website-cost-ottawa.html"
+  },
+  {
+   "q": "Is it cheaper to pay monthly or one-time for a website?",
+   "a": "A one-time website usually costs less overall if your content rarely changes. A monthly plan costs more over time but spreads out the build cost and includes hosting, backups, updates and edits. On Pixel and Brush WordPress plans, you can buy the site for $490 after 12 months, or free after 24.",
+   "k": [],
+   "link": "blog-website-cost-ottawa.html"
+  },
+  {
+   "q": "How much does an online store cost?",
+   "a": "A WooCommerce store with Pixel and Brush is $229 a month plus $699 setup, with a 12-month minimum, for up to 25 products including payments, shipping and tax setup. A new Shopify store starts at $1,490, and customizing an existing Shopify store starts at $395. Shopify's own subscription is extra.",
+   "k": [],
+   "link": "blog-website-cost-ottawa.html"
   },
   {
    "q": "What is AEO?",
@@ -563,7 +599,7 @@
   },
   {
    "q": "How much does a website cost in Ottawa?",
-   "a": "The cost of a website depends on the number of pages and features you need: a landing page costs less than a multi-page business site, and an e-commerce store costs more. Pixel and Brush does not use one-size price lists. Call (613) 519-3706 or WhatsApp us for a clear, fixed quote for your project.",
+   "a": "A website from Pixel and Brush starts at $249 for a one-page site or $449 for a static site of up to 5 pages. WordPress websites are $119/month plus $349 setup, and WooCommerce stores are $229/month plus $699 setup. These starting prices are published on the pricing page, and every project gets a fixed quote before work begins.",
    "k": [],
    "link": "web-design.html"
   },
@@ -616,6 +652,11 @@
    "link": "blog-instagram-reels-carousels-stories.html"
   },
   {
+   "title": "How Much Does a Logo Cost? What Small Businesses Should Expect",
+   "summary": "How much does a logo cost? What drives logo pricing, DIY vs freelancer vs studio, and the files every small business should receive.",
+   "link": "blog-logo-design-cost.html"
+  },
+  {
    "title": "Local SEO Checklist for Ottawa Small Businesses",
    "summary": "A practical local SEO checklist for Ottawa businesses: Google Business Profile, reviews, citations and website fixes that help you show up on Google Maps.",
    "link": "blog-ottawa-local-seo-checklist.html"
@@ -624,6 +665,11 @@
    "title": "7 Signs Your Small Business Website Needs a Redesign",
    "summary": "Is your website costing you customers? Seven clear signs a small business website needs a redesign, from slow loading to a poor mobile layout.",
    "link": "blog-signs-website-needs-redesign.html"
+  },
+  {
+   "title": "How Much Does a Website Cost in Ottawa? (2026 Guide)",
+   "summary": "What does a website cost in Ottawa in 2026? Real prices, what drives cost, one-time vs monthly plans, and hidden costs to watch for.",
+   "link": "blog-website-cost-ottawa.html"
   },
   {
    "title": "What Is AEO? How to Get Your Business Recommended by AI Search",
