@@ -119,3 +119,26 @@ if (blogItems.length) {
   }));
   if (q) q.addEventListener("input", apply);
 }
+
+// one consolidated contact dock on phones/tablets (replaces the floating Call, WhatsApp and Pixi buttons ≤960px)
+(() => {
+  const dock = document.createElement("nav");
+  dock.className = "dock"; dock.setAttribute("aria-label", "Quick contact");
+  dock.innerHTML =
+    '<a class="dock-btn" href="tel:' + PHONE + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>' +
+    '<a class="dock-btn dock-primary" href="' + waURL() + '" target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>' +
+    '<button class="dock-btn" type="button" data-open-pixi><span class="pixi-face" aria-hidden="true"><i></i><i></i></span>Ask Pixi</button>';
+  document.body.appendChild(dock);
+  document.body.classList.add("has-dock");
+  dock.querySelector("[data-open-pixi]").addEventListener("click", () => {
+    const l = document.querySelector(".pixi-launch");
+    if (l) l.click(); else location.href = "contact.html";
+  });
+  // a page without the #wa symbol still gets a WhatsApp glyph
+  if (!document.getElementById("wa")) dock.querySelector(".wa-ic").outerHTML = "";
+  const hero = document.querySelector(".hero, .phero, .post-head");
+  if (!hero || !("IntersectionObserver" in window)) { dock.classList.add("show"); return; }
+  new IntersectionObserver((es, o) => {
+    if (!es[0].isIntersecting) { dock.classList.add("show"); o.disconnect(); }
+  }).observe(hero);
+})();

@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Thimble &amp; Crumb Café — Glebe, Ottawa (Sample design)</title>
+<meta name="description" content="Sample website design by Pixel and Brush for a fictional neighbourhood café in the Glebe, Ottawa. Not a real business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Karla:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23A8461F'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23FBF4E6' font-family='Georgia'%3ET%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --cream:#FBF4E6;
+  --paper:#F4E9D4;
+  --oat:#EADBC0;
+  --espresso:#2E1F17;
+  --roast:#4A3226;
+  --muted:#6B5443;
+  --terra:#A8461F;
+  --terra-dark:#8A3816;
+  --sage:#56664A;
+  --sage-light:#DCE3CF;
+  --honey:#D99A3A;
+  --line:rgba(46,31,23,.14);
+  --radius:22px;
+  --shadow:0 1px 2px rgba(46,31,23,.06),0 12px 32px -12px rgba(46,31,23,.22);
+  --font-display:'Fraunces',Georgia,'Times New Roman',serif;
+  --font-body:'Karla',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-hand:'Caveat','Segoe Print',cursive;
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--espresso);font-family:var(--font-body);font-size:1.0625rem;line-height:1.6;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em;font-variation-settings:"opsz" 120}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--espresso);color:var(--cream);padding:10px 16px;border-radius:8px;z-index:100}
+.skip:focus{left:12px}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:6px}
+
+/* sample ribbon */
+.sample-ribbon{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:var(--espresso);color:var(--cream);font-size:.8125rem;font-weight:500;padding:7px 14px 7px 12px;border-radius:999px;box-shadow:0 6px 20px -6px rgba(0,0,0,.35);display:flex;align-items:center;gap:8px;white-space:nowrap;max-width:calc(100vw - 24px)}
+.sample-ribbon .dot{width:8px;height:8px;border-radius:50%;background:var(--honey);flex:none}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(251,244,230,.92);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-mark{width:40px;height:40px;flex:none}
+.brand-name{font-family:var(--font-display);font-weight:700;font-size:1.25rem;line-height:1;white-space:nowrap;letter-spacing:-.01em}
+.brand-name small{display:block;font-family:var(--font-body);font-weight:500;font-size:.6875rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav-links{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-weight:500;font-size:.9375rem;color:var(--roast);padding:6px 0;background:linear-gradient(var(--terra),var(--terra)) left bottom/0 2px no-repeat;transition:background-size .25s ease}
+.nav-links a:hover{background-size:100% 2px}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:12px;width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;color:var(--espresso)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-family:var(--font-body);font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,box-shadow .2s ease}
+.btn-primary{background:var(--terra);color:#FFF8EE;box-shadow:0 8px 20px -10px rgba(168,70,31,.8)}
+.btn-primary:hover{background:var(--terra-dark);transform:translateY(-1px)}
+.btn-ghost{border-color:var(--espresso);color:var(--espresso);background:transparent}
+.btn-ghost:hover{background:var(--espresso);color:var(--cream)}
+.btn-sm{min-height:42px;padding:0 18px;font-size:.9375rem}
+.btn svg{width:18px;height:18px}
+
+/* hero */
+.hero{position:relative;padding:64px 0 88px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 85% 40%,#F1DDBA 0%,rgba(241,221,186,0) 70%),radial-gradient(40% 50% at 10% 100%,#EFE3CB 0%,rgba(239,227,203,0) 70%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.8125rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.6rem);margin:20px 0 22px;font-weight:600}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--terra)}
+.hero .lede{font-size:1.1875rem;color:var(--roast);max-width:40ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:38px;font-size:.9375rem;color:var(--muted)}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px}
+.hero-meta svg{width:18px;height:18px;color:var(--sage)}
+.open-dot{width:9px;height:9px;border-radius:50%;background:#4E8A3E;box-shadow:0 0 0 4px rgba(78,138,62,.18)}
+.hero-art{position:relative;aspect-ratio:1/1;max-width:540px;justify-self:end;width:100%}
+.hero-art .plate{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#F8EEDB,#EAD5B1 70%);box-shadow:inset 0 -18px 40px rgba(120,74,40,.12)}
+.hero-art svg.cup{position:absolute;inset:0;width:100%;height:100%}
+.steam path{stroke-dasharray:6 10;animation:steam 3.6s linear infinite}
+.steam path:nth-child(2){animation-delay:-1.2s}
+.steam path:nth-child(3){animation-delay:-2.4s}
+@keyframes steam{to{stroke-dashoffset:-64}}
+.stamp{position:absolute;right:2%;top:4%;width:30%;aspect-ratio:1;animation:spin 28s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hand-note{position:absolute;left:-2%;bottom:10%;font-family:var(--font-hand);font-size:1.75rem;color:var(--terra-dark);transform:rotate(-6deg);line-height:1}
+.hand-note svg{width:70px;height:40px;margin:4px 0 0 60px;color:var(--terra-dark)}
+
+/* marquee band */
+.band{background:var(--espresso);color:var(--oat);overflow:hidden;border-block:1px solid #000}
+.band-track{display:flex;gap:40px;padding:16px 0;white-space:nowrap;font-family:var(--font-display);font-style:italic;font-size:1.375rem;width:max-content;animation:marquee 40s linear infinite}
+.band-track span{display:inline-flex;align-items:center;gap:40px}
+.band-track span::after{content:"✦";font-style:normal;color:var(--honey);font-size:1rem}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* sections */
+section{scroll-margin-top:80px}
+.section{padding:104px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:48px;flex-wrap:wrap}
+.section-head h2{font-size:clamp(2.125rem,4.2vw,3.375rem);margin-top:14px;max-width:16ch}
+.section-head p{max-width:42ch;color:var(--roast)}
+
+/* menu */
+.menu{background:var(--paper)}
+.menu-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.menu-tabs button{font:inherit;font-weight:700;font-size:.9375rem;padding:10px 18px;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--cream);color:var(--roast);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.menu-tabs button[aria-selected="true"]{background:var(--espresso);border-color:var(--espresso);color:var(--cream)}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dish{background:var(--cream);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .3s ease}
+.dish:hover{transform:translateY(-4px)}
+.dish-art{aspect-ratio:4/3;display:grid;place-items:center;position:relative}
+.dish-art svg{width:62%;height:auto}
+.dish-art .tag{position:absolute;top:14px;left:14px;background:var(--cream);color:var(--sage);font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.dish-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.dish-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.375rem}
+.price{font-family:var(--font-display);font-weight:600;font-size:1.25rem;color:var(--terra)}
+.dish p{color:var(--muted);font-size:.96875rem}
+.bg-honey{background:linear-gradient(160deg,#F5D9A6,#E9B970)}
+.bg-sage{background:linear-gradient(160deg,#DCE3CF,#B9C6A6)}
+.bg-rose{background:linear-gradient(160deg,#F3D3C2,#E3A98E)}
+.bg-oat{background:linear-gradient(160deg,#EFE2C9,#DCC49A)}
+.bg-cocoa{background:linear-gradient(160deg,#D7B8A0,#B48766)}
+.bg-sky{background:linear-gradient(160deg,#E6E2D3,#C9C3A9)}
+.menu-list{margin-top:40px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 64px;padding:32px 36px;background:var(--cream);border-radius:var(--radius);border:1px dashed rgba(46,31,23,.25)}
+.menu-list h3{grid-column:1/-1;font-size:1.25rem;margin-bottom:8px}
+.ml-item{display:flex;align-items:baseline;gap:10px;padding:8px 0}
+.ml-item .name{font-weight:500}
+.ml-item .dots{flex:1;border-bottom:2px dotted rgba(46,31,23,.28);transform:translateY(-4px)}
+.ml-item .p{font-weight:700;color:var(--roast)}
+.menu-note{margin-top:18px;font-size:.875rem;color:var(--muted)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.about-art{position:relative;border-radius:200px 200px var(--radius) var(--radius);background:linear-gradient(170deg,#E7C79A,#C98E5B);aspect-ratio:4/5;overflow:hidden;box-shadow:var(--shadow)}
+.about-art svg{position:absolute;inset:0;width:100%;height:100%}
+.about-copy h2{font-size:clamp(2.125rem,4vw,3.25rem);margin:14px 0 24px}
+.about-copy p+p{margin-top:16px}
+.about-copy p{color:var(--roast)}
+.signature{font-family:var(--font-hand);font-size:2rem;color:var(--terra-dark);margin-top:24px;line-height:1}
+.signature small{display:block;font-family:var(--font-body);font-size:.875rem;color:var(--muted);margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.stat strong{display:block;font-family:var(--font-display);font-size:2.25rem;font-weight:600;color:var(--espresso);line-height:1}
+.stat span{font-size:.875rem;color:var(--muted)}
+
+/* gallery */
+.gallery{background:var(--espresso);color:var(--cream)}
+.gallery .eyebrow{color:#C9D4B8}
+.gallery .section-head p{color:#E3D3BB}
+.g-grid{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px}
+.g-tile{border-radius:18px;overflow:hidden;position:relative;display:grid;place-items:center}
+.g-tile svg{width:70%;height:70%}
+.g-tile figcaption{position:absolute;left:14px;bottom:12px;font-size:.8125rem;font-weight:700;background:rgba(46,31,23,.78);color:var(--cream);padding:4px 10px;border-radius:999px}
+.g-tall{grid-row:span 2}
+.g-wide{grid-column:span 2}
+
+/* reviews */
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.review{background:var(--paper);border-radius:var(--radius);padding:30px;position:relative;display:flex;flex-direction:column;gap:18px}
+.review .label{align-self:flex-start;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--sage-light);color:#3C4A31;padding:4px 10px;border-radius:999px}
+.review blockquote{margin:0;font-family:var(--font-display);font-size:1.25rem;line-height:1.4;font-weight:400}
+.review cite{font-style:normal;font-size:.9375rem;color:var(--muted);margin-top:auto}
+
+/* visit */
+.visit{background:var(--paper)}
+.visit-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:stretch}
+.card{background:var(--cream);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow)}
+.hours{width:100%;border-collapse:collapse;margin-top:18px}
+.hours th,.hours td{padding:11px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:500}
+.hours td{text-align:right;color:var(--roast)}
+.hours tr.today th,.hours tr.today td{color:var(--terra-dark);font-weight:700}
+.addr{margin-top:28px;display:grid;gap:14px}
+.addr div{display:flex;gap:12px;align-items:flex-start}
+.addr svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--sage)}
+.addr a{font-weight:500}
+.sample-tag{display:inline-block;font-size:.75rem;font-weight:700;background:var(--oat);color:var(--roast);padding:2px 8px;border-radius:6px;margin-left:6px;vertical-align:2px}
+.map{position:relative;border-radius:var(--radius);overflow:hidden;min-height:440px;background:#E9E1CC;box-shadow:var(--shadow)}
+.map > svg{position:absolute;inset:0;width:100%;height:100%}
+.map-label{position:absolute;left:20px;bottom:20px;right:20px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:var(--cream);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow)}
+.map-label strong{display:block;font-family:var(--font-display);font-size:1.125rem}
+.map-label span{font-size:.875rem;color:var(--muted)}
+
+/* catering */
+.catering-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.offer-list{display:grid;gap:16px;margin-top:32px}
+.offer{display:grid;grid-template-columns:56px 1fr auto;gap:18px;align-items:center;padding:20px 22px;border:1.5px solid var(--line);border-radius:18px;background:var(--cream);transition:border-color .2s}
+.offer:hover{border-color:var(--terra)}
+.offer .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center}
+.offer .ic svg{width:30px;height:30px}
+.offer h3{font-size:1.1875rem}
+.offer p{font-size:.9375rem;color:var(--muted)}
+.offer .from{font-size:.8125rem;color:var(--muted);text-align:right}
+.offer .from b{display:block;font-family:var(--font-display);font-size:1.25rem;color:var(--terra)}
+.form-card{background:var(--sage);color:#F7F3E8;border-radius:var(--radius);padding:36px;position:relative;overflow:hidden}
+.form-card h3{font-size:1.75rem;margin-bottom:8px}
+.form-card > p{color:#E7EBDD;font-size:.96875rem}
+.form{display:grid;gap:14px;margin-top:22px}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:grid;gap:6px;font-size:.875rem;font-weight:700}
+.form input,.form select,.form textarea{font:inherit;font-size:1rem;color:var(--espresso);background:var(--cream);border:2px solid transparent;border-radius:12px;padding:11px 14px;min-height:48px;width:100%}
+.form textarea{min-height:96px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--honey);box-shadow:0 0 0 3px rgba(217,154,58,.35)}
+.form .btn-primary{background:var(--espresso);box-shadow:none;margin-top:6px}
+.form .btn-primary:hover{background:#000}
+.form-msg{font-size:.9375rem;min-height:1.5em;color:#FFF6DF;font-weight:500}
+.form-fine{font-size:.8125rem;color:#E1E7D5}
+
+/* footer */
+.cta-band{background:var(--terra);color:#FFF6EA;padding:72px 0;position:relative;overflow:hidden}
+.cta-band .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;position:relative}
+.cta-band h2{font-size:clamp(2rem,4vw,3rem);max-width:18ch}
+.cta-band .btn{background:var(--cream);color:var(--espresso)}
+.cta-band .btn:hover{background:#fff}
+.footer{background:var(--espresso);color:#E3D3BB;padding:72px 0 96px;font-size:.9375rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.footer h3{font-family:var(--font-body);font-size:.8125rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#C9D4B8;margin-bottom:14px}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.footer a{color:#F4E9D4;text-decoration:none}
+.footer a:hover{text-decoration:underline}
+.footer .brand-name{color:var(--cream)}
+.footer .brand-name small{color:#CDBBA2}
+.footer-about{margin-top:16px;max-width:34ch}
+.newsletter{display:flex;gap:8px;margin-top:16px}
+.newsletter input{flex:1;min-width:0;font:inherit;padding:10px 14px;min-height:44px;border-radius:999px;border:1.5px solid rgba(244,233,212,.35);background:transparent;color:var(--cream)}
+.newsletter input::placeholder{color:#BFAE96}
+.newsletter button{font:inherit;font-weight:700;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--honey);color:var(--espresso);cursor:pointer}
+.footer-bottom{margin-top:56px;padding-top:24px;border-top:1px solid rgba(244,233,212,.16);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#CDBBA2;font-size:.875rem}
+.footer-bottom strong{color:var(--cream)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .nav-links{gap:20px}
+  .menu-grid{grid-template-columns:repeat(2,1fr)}
+  .g-grid{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:880px){
+  .nav-links,.nav-cta .btn-ghost{display:none}
+  .menu-btn{display:inline-flex}
+  .nav-links.open{display:flex;flex-direction:column;position:absolute;top:72px;left:0;right:0;background:var(--cream);padding:12px 24px 24px;border-bottom:1px solid var(--line);gap:4px}
+  .nav-links.open a{display:block;padding:12px 0;font-size:1.0625rem}
+  .hero{padding:40px 0 64px}
+  .hero-grid,.about-grid,.visit-grid,.catering-grid{grid-template-columns:1fr}
+  .hero-art{justify-self:center;max-width:440px}
+  .about-grid{gap:44px}
+  .about-art{max-width:400px;aspect-ratio:4/5;border-radius:200px 200px var(--radius) var(--radius)}
+  .reviews-grid{grid-template-columns:1fr}
+  .section{padding:76px 0}
+  .menu-list{grid-template-columns:1fr;gap:0}
+}
+@media (max-width:600px){
+  body{font-size:1rem}
+  .wrap{padding:0 16px}
+  .nav{height:64px}
+  .nav-links.open{top:64px}
+  .nav-cta .btn-primary{padding:0 14px}
+  .hide-sm{display:none}
+  .brand-name small{letter-spacing:.12em}
+  .hero-art{max-width:340px;margin-top:8px}
+  .brand-name{font-size:1.0625rem}
+  .hero .lede{font-size:1.0625rem}
+  .hero-actions .btn{flex:1 1 100%}
+  .menu-grid{grid-template-columns:1fr}
+  .menu-list{padding:24px 20px}
+  .g-grid{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .g-wide{grid-column:span 2}
+  .stats{grid-template-columns:repeat(3,1fr);gap:10px}
+  .stat strong{font-size:1.75rem}
+  .card,.form-card{padding:26px 22px}
+  .form .row{grid-template-columns:1fr}
+  .offer{grid-template-columns:48px 1fr;padding:18px}
+  .offer .ic{width:48px;height:48px}
+  .offer .from{grid-column:2;text-align:left}
+  .offer .from b{display:inline;margin-left:4px}
+  .map{min-height:360px}
+  .footer-grid{grid-template-columns:1fr}
+  .hand-note{font-size:1.375rem;left:0}
+  .sample-ribbon{font-size:.75rem;bottom:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample-ribbon" role="note"><span class="dot" aria-hidden="true"></span>Sample design by Pixel and Brush — fictional business</div>
+
+<!-- Reusable SVG symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 19 13 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+
+    <!-- Food illustrations -->
+    <symbol id="f-latte" viewBox="0 0 200 160">
+      <ellipse cx="100" cy="140" rx="82" ry="14" fill="#2E1F17" opacity=".12"/>
+      <ellipse cx="100" cy="128" rx="80" ry="20" fill="#FBF4E6" stroke="#2E1F17" stroke-width="3"/>
+      <path d="M48 60h104l-8 58a14 14 0 0 1-14 12H70a14 14 0 0 1-14-12z" fill="#FBF4E6" stroke="#2E1F17" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M152 72c22 0 24 30 0 32" fill="none" stroke="#2E1F17" stroke-width="3"/>
+      <ellipse cx="100" cy="60" rx="52" ry="12" fill="#B77A4C" stroke="#2E1F17" stroke-width="3"/>
+      <path d="M100 52c-10 0-14 6-8 9 6 3 2 6 8 7 6-1 2-4 8-7 6-3 2-9-8-9z" fill="#FBF4E6"/>
+      <path d="M58 84c20 6 64 6 86 0" stroke="#A8461F" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="f-croissant" viewBox="0 0 200 160">
+      <ellipse cx="100" cy="132" rx="80" ry="12" fill="#2E1F17" opacity=".12"/>
+      <path d="M22 104c10-36 44-62 78-62s68 26 78 62c-14 6-26 4-34-4-10 14-28 22-44 22s-34-8-44-22c-8 8-20 10-34 4z" fill="#E3A24E" stroke="#2E1F17" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M62 52c6 18 8 38 4 58M100 42v74M138 52c-6 18-8 38-4 58" fill="none" stroke="#2E1F17" stroke-width="3" stroke-linecap="round"/>
+      <path d="M78 56c4 6 4 14 2 20M118 56c-4 6-4 14-2 20" stroke="#FBE3B4" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="f-bun" viewBox="0 0 200 160">
+      <ellipse cx="100" cy="134" rx="78" ry="12" fill="#2E1F17" opacity=".12"/>
+      <path d="M30 96c0-36 32-60 70-60s70 24 70 60v14a16 16 0 0 1-16 16H46a16 16 0 0 1-16-16z" fill="#D7964F" stroke="#2E1F17" stroke-width="3"/>
+      <path d="M100 82c-10 0-16-8-12-16s20-10 28-2 6 26-10 30-34-6-34-24 18-32 40-30" fill="none" stroke="#7A3E1C" stroke-width="5" stroke-linecap="round"/>
+      <path d="M46 70c10-8 22 0 30-6M126 56c10 4 20-2 30 10" stroke="#FBF4E6" stroke-width="7" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="f-sandwich" viewBox="0 0 200 160">
+      <ellipse cx="100" cy="136" rx="84" ry="12" fill="#2E1F17" opacity=".12"/>
+      <path d="M24 102h152l-8 22H32z" fill="#E2B57A" stroke="#2E1F17" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M20 96c14-6 20 6 32 0s18 6 30 0 18 6 30 0 18 6 30 0 18 6 28 0v10H20z" fill="#6E9150" stroke="#2E1F17" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="26" y="80" width="148" height="14" rx="6" fill="#D2553A" stroke="#2E1F17" stroke-width="3"/>
+      <rect x="30" y="70" width="140" height="12" rx="4" fill="#F2CF5B" stroke="#2E1F17" stroke-width="3"/>
+      <path d="M24 70c0-26 34-40 76-40s76 14 76 40z" fill="#E2B57A" stroke="#2E1F17" stroke-width="3"/>
+      <g fill="#FBF4E6"><ellipse cx="70" cy="48" rx="3" ry="2"/><ellipse cx="100" cy="42" rx="3" ry="2"/><ellipse cx="130" cy="50" rx="3" ry="2"/><ellipse cx="86" cy="58" rx="3" ry="2"/><ellipse cx="116" cy="60" rx="3" ry="2"/></g>
+    </symbol>
+    <symbol id="f-tea" viewBox="0 0 200 160">
+      <ellipse cx="100" cy="140" rx="70" ry="10" fill="#2E1F17" opacity=".12"/>
+      <path d="M58 44h84v74a18 18 0 0 1-18 18H76a18 18 0 0 1-18-18z" fill="#FBF4E6" stroke="#2E1F17" stroke-width="3"/>
+      <path d="M62 62h76v54a14 14 0 0 1-14 14H76a14 14 0 0 1-14-14z" fill="#7F9A5E"/>
+      <ellipse cx="100" cy="62" rx="38" ry="6" fill="#A6BD82"/>
+      <path d="M142 64c22 0 22 34 0 34" fill="none" stroke="#2E1F17" stroke-width="3"/>
+      <path d="M86 92c4-10 22-10 28 0-6 10-24 10-28 0z" fill="#FBF4E6" opacity=".8"/>
+      <path d="M118 44V20h22" fill="none" stroke="#2E1F17" stroke-width="2"/><rect x="138" y="12" width="18" height="16" rx="2" fill="#D99A3A" stroke="#2E1F17" stroke-width="2"/>
+    </symbol>
+    <symbol id="f-tart" viewBox="0 0 200 160">
+      <ellipse cx="100" cy="134" rx="80" ry="12" fill="#2E1F17" opacity=".12"/>
+      <path d="M26 92h148l-12 30a10 10 0 0 1-9 6H47a10 10 0 0 1-9-6z" fill="#D9A15C" stroke="#2E1F17" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M38 98l6 24M58 98l4 26M80 98l2 26M100 98v26M120 98l-2 26M142 98l-4 26M162 98l-6 24" stroke="#2E1F17" stroke-width="2" opacity=".5"/>
+      <ellipse cx="100" cy="92" rx="74" ry="14" fill="#F3E0B8" stroke="#2E1F17" stroke-width="3"/>
+      <g stroke="#2E1F17" stroke-width="2"><circle cx="70" cy="86" r="9" fill="#B0263A"/><circle cx="92" cy="80" r="9" fill="#4A3C8C"/><circle cx="112" cy="88" r="9" fill="#B0263A"/><circle cx="132" cy="82" r="9" fill="#4A3C8C"/><circle cx="84" cy="94" r="7" fill="#4A3C8C"/><circle cx="124" cy="96" r="7" fill="#B0263A"/></g>
+      <path d="M100 70c6-10 16-12 22-8-8 0-14 4-18 10z" fill="#6E9150" stroke="#2E1F17" stroke-width="2"/>
+    </symbol>
+    <symbol id="f-beans" viewBox="0 0 200 160">
+      <g stroke="#2E1F17" stroke-width="3">
+        <ellipse cx="70" cy="70" rx="26" ry="36" fill="#6B3B22" transform="rotate(-24 70 70)"/>
+        <ellipse cx="130" cy="88" rx="26" ry="36" fill="#7E4728" transform="rotate(30 130 88)"/>
+        <ellipse cx="96" cy="118" rx="20" ry="28" fill="#5A311C" transform="rotate(80 96 118)"/>
+      </g>
+      <g fill="none" stroke="#E7C79A" stroke-width="3" stroke-linecap="round">
+        <path d="M60 44c16 16 4 36 20 52"/><path d="M144 62c-18 12-10 38-28 52"/><path d="M72 112c16 6 34 6 50 0"/>
+      </g>
+    </symbol>
+    <symbol id="f-jar" viewBox="0 0 200 160">
+      <rect x="66" y="22" width="68" height="16" rx="4" fill="#A8461F" stroke="#2E1F17" stroke-width="3"/>
+      <path d="M62 40h76c6 0 10 6 10 12v74a12 12 0 0 1-12 12H64a12 12 0 0 1-12-12V52c0-6 4-12 10-12z" fill="#F2D7A6" stroke="#2E1F17" stroke-width="3"/>
+      <path d="M58 80h84v46a8 8 0 0 1-8 8H66a8 8 0 0 1-8-8z" fill="#D99A3A" opacity=".9"/>
+      <rect x="72" y="62" width="56" height="34" rx="6" fill="#FBF4E6" stroke="#2E1F17" stroke-width="2"/>
+      <path d="M84 80h32M90 88h20" stroke="#2E1F17" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Thimble and Crumb Café, home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#A8461F"/><path d="M12 17h16l-1.6 9.4A3 3 0 0 1 23.4 29h-6.8a3 3 0 0 1-3-2.6z" fill="#FBF4E6"/><path d="M28 19.5c3 0 3 5 0 5" stroke="#FBF4E6" stroke-width="1.8" fill="none"/><path d="M17 9c-1.5 2 1.5 3 0 5M21 8c-1.5 2 1.5 3 0 5" stroke="#F4D7A2" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+      <span class="brand-name">Thimble &amp; Crumb<small>Café · Bakehouse</small></span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#story">Our story</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#catering">Catering</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-sm" href="#visit">Find us</a>
+      <a class="btn btn-primary btn-sm" href="#order"><svg aria-hidden="true"><use href="#i-bag"/></svg><span>Order<span class="hide-sm"> pickup</span></span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Bank Street · The Glebe, Ottawa</span>
+      <h1>Slow coffee, <em>warm</em> crumbs &amp; a seat by the window.</h1>
+      <p class="lede">A neighbourhood café and bakehouse pulling small-batch espresso and baking everything from scratch before the sun's up.</p>
+      <div class="hero-actions" id="order">
+        <a class="btn btn-primary" href="#menu"><svg aria-hidden="true"><use href="#i-bag"/></svg>Order for pickup</a>
+        <a class="btn btn-ghost" href="#visit">Plan a visit <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="hero-meta">
+        <span><i class="open-dot" aria-hidden="true"></i><strong>Open today</strong>&nbsp;7am – 6pm</span>
+        <span><svg aria-hidden="true"><use href="#i-leaf"/></svg>Oat &amp; almond milk, no upcharge</span>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="plate"></div>
+      <svg class="cup" viewBox="0 0 500 500">
+        <!-- saucer -->
+        <ellipse cx="250" cy="390" rx="170" ry="40" fill="#2E1F17" opacity=".14"/>
+        <ellipse cx="250" cy="372" rx="160" ry="42" fill="#FBF4E6" stroke="#2E1F17" stroke-width="5"/>
+        <ellipse cx="250" cy="368" rx="96" ry="22" fill="none" stroke="#2E1F17" stroke-width="3" opacity=".35"/>
+        <!-- cup -->
+        <path d="M140 210h220l-18 128a36 36 0 0 1-36 30H194a36 36 0 0 1-36-30z" fill="#A8461F" stroke="#2E1F17" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M150 250c50 14 150 14 202 0" stroke="#F4D7A2" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M156 276c48 12 140 12 190 0" stroke="#F4D7A2" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="2 12"/>
+        <path d="M360 232c52-4 56 74 -8 76" fill="none" stroke="#2E1F17" stroke-width="5"/>
+        <path d="M360 232c52-4 56 74 -8 76" fill="none" stroke="#A8461F" stroke-width="12" opacity=".0"/>
+        <ellipse cx="250" cy="210" rx="110" ry="24" fill="#8A5634" stroke="#2E1F17" stroke-width="5"/>
+        <!-- latte art heart/rosetta -->
+        <path d="M250 194c-22 0-30 10-20 16 10 4 4 8 20 12 16-4 10-8 20-12 10-6 2-16-20-16z" fill="#FBF4E6"/>
+        <path d="M250 198c-6 6 6 10 0 16" stroke="#8A5634" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <!-- steam -->
+        <g class="steam" fill="none" stroke="#2E1F17" stroke-width="4" stroke-linecap="round" opacity=".55">
+          <path d="M215 170c-16-24 16-38 0-64s14-40 0-62"/>
+          <path d="M250 166c-16-24 16-38 0-64s14-40 0-62"/>
+          <path d="M285 170c-16-24 16-38 0-64s14-40 0-62"/>
+        </g>
+        <!-- croissant on saucer -->
+        <g transform="translate(330 330) rotate(-12) scale(.55)">
+          <use href="#f-croissant" width="200" height="160"/>
+        </g>
+        <!-- crumbs -->
+        <g fill="#C98A3F"><circle cx="120" cy="420" r="4"/><circle cx="140" cy="432" r="3"/><circle cx="420" cy="420" r="3"/><circle cx="96" cy="404" r="2.5"/></g>
+      </svg>
+      <svg class="stamp" viewBox="0 0 200 200">
+        <defs><path id="circ" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs>
+        <circle cx="100" cy="100" r="96" fill="#56664A"/>
+        <text font-family="Karla, sans-serif" font-weight="700" font-size="17" letter-spacing="4.2" fill="#FBF4E6"><textPath href="#circ">FRESH DAILY · BAKED AT 5AM · </textPath></text>
+        <text x="100" y="114" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="40" font-style="italic" fill="#F4D7A2">T&amp;C</text>
+      </svg>
+      <div class="hand-note">still warm!<svg viewBox="0 0 70 40"><path d="M4 6c18 2 38 10 56 28m0 0-12-2m12 2-2-12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true">
+  <div class="band-track">
+    <span>House-roasted espresso</span><span>Croissants from 7am</span><span>Maple cardamom buns</span><span>Dogs welcome on the patio</span><span>Free Wi-Fi, no time limits</span>
+    <span>House-roasted espresso</span><span>Croissants from 7am</span><span>Maple cardamom buns</span><span>Dogs welcome on the patio</span><span>Free Wi-Fi, no time limits</span>
+  </div>
+</div>
+
+<!-- MENU -->
+<section class="section menu" id="menu" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Menu highlights</span>
+        <h2 id="menu-h">What the regulars order.</h2>
+      </div>
+      <p>Everything is baked in-house each morning. When the case is empty, it's empty — come early for the buns.</p>
+    </div>
+
+    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+      <button role="tab" aria-selected="true" data-filter="all">All favourites</button>
+      <button role="tab" aria-selected="false" data-filter="drink">Coffee &amp; tea</button>
+      <button role="tab" aria-selected="false" data-filter="bake">Bakery</button>
+      <button role="tab" aria-selected="false" data-filter="lunch">Lunch</button>
+    </div>
+
+    <div class="menu-grid" id="menu-grid">
+      <article class="dish reveal" data-cat="drink">
+        <div class="dish-art bg-honey"><span class="tag">Signature</span><svg viewBox="0 0 200 160" role="img" aria-label="Illustration of a latte"><use href="#f-latte"/></svg></div>
+        <div class="dish-body"><div class="dish-row"><h3>Maple Oat Latte</h3><span class="price">$6.25</span></div><p>Double ristretto, steamed oat milk and a whisper of dark maple syrup.</p></div>
+      </article>
+      <article class="dish reveal" data-cat="bake">
+        <div class="dish-art bg-rose"><span class="tag">Baked 5am</span><svg viewBox="0 0 200 160" role="img" aria-label="Illustration of a croissant"><use href="#f-croissant"/></svg></div>
+        <div class="dish-body"><div class="dish-row"><h3>Butter Croissant</h3><span class="price">$4.50</span></div><p>Three-day laminated dough, cultured butter, shatteringly crisp.</p></div>
+      </article>
+      <article class="dish reveal" data-cat="bake">
+        <div class="dish-art bg-oat"><span class="tag">Fan favourite</span><svg viewBox="0 0 200 160" role="img" aria-label="Illustration of a cardamom bun"><use href="#f-bun"/></svg></div>
+        <div class="dish-body"><div class="dish-row"><h3>Maple Cardamom Bun</h3><span class="price">$5.25</span></div><p>Knotted brioche, fresh-ground cardamom, finished with a maple glaze.</p></div>
+      </article>
+      <article class="dish reveal" data-cat="lunch">
+        <div class="dish-art bg-sage"><span class="tag">Til 3pm</span><svg viewBox="0 0 200 160" role="img" aria-label="Illustration of a sandwich"><use href="#f-sandwich"/></svg></div>
+        <div class="dish-body"><div class="dish-row"><h3>Glebe Club</h3><span class="price">$14.00</span></div><p>Roast turkey, aged cheddar, heirloom tomato and herb mayo on sourdough.</p></div>
+      </article>
+      <article class="dish reveal" data-cat="drink">
+        <div class="dish-art bg-sky"><span class="tag">Ceremonial</span><svg viewBox="0 0 200 160" role="img" aria-label="Illustration of a matcha tea"><use href="#f-tea"/></svg></div>
+        <div class="dish-body"><div class="dish-row"><h3>Honey Matcha</h3><span class="price">$6.00</span></div><p>Stone-ground matcha whisked to order with local wildflower honey.</p></div>
+      </article>
+      <article class="dish reveal" data-cat="bake">
+        <div class="dish-art bg-cocoa"><span class="tag">Seasonal</span><svg viewBox="0 0 200 160" role="img" aria-label="Illustration of a berry tart"><use href="#f-tart"/></svg></div>
+        <div class="dish-body"><div class="dish-row"><h3>Wild Berry Tart</h3><span class="price">$7.50</span></div><p>Brown-butter crust, vanilla bean custard and whatever berries are best.</p></div>
+      </article>
+    </div>
+
+    <div class="menu-list reveal">
+      <h3>The espresso bar</h3>
+      <div class="ml-item"><span class="name">Espresso / Macchiato</span><span class="dots"></span><span class="p">$3.50</span></div>
+      <div class="ml-item"><span class="name">Cortado</span><span class="dots"></span><span class="p">$4.50</span></div>
+      <div class="ml-item"><span class="name">Flat white</span><span class="dots"></span><span class="p">$5.00</span></div>
+      <div class="ml-item"><span class="name">Cappuccino</span><span class="dots"></span><span class="p">$5.25</span></div>
+      <div class="ml-item"><span class="name">Batch brew, bottomless</span><span class="dots"></span><span class="p">$3.25</span></div>
+      <div class="ml-item"><span class="name">London fog</span><span class="dots"></span><span class="p">$5.50</span></div>
+    </div>
+    <p class="menu-note">Prices in CAD, shown as sample content. Gluten-friendly and vegan options marked in store.</p>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="section" id="story" aria-labelledby="story-h">
+  <div class="wrap about-grid">
+    <div class="about-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+        <!-- storefront illustration -->
+        <rect x="0" y="0" width="400" height="500" fill="url(#sky)"/>
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3D9AE"/><stop offset="1" stop-color="#D9A36B"/></linearGradient>
+        </defs>
+        <circle cx="300" cy="120" r="46" fill="#FBEBC8" opacity=".8"/>
+        <rect x="50" y="150" width="300" height="350" fill="#56664A" stroke="#2E1F17" stroke-width="4"/>
+        <rect x="40" y="134" width="320" height="26" fill="#2E1F17"/>
+        <text x="200" y="152.5" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="15" letter-spacing="3" fill="#F4D7A2">THIMBLE &amp; CRUMB</text>
+        <!-- awning -->
+        <g stroke="#2E1F17" stroke-width="3">
+          <path d="M50 190h300l-14 46H64z" fill="#FBF4E6"/>
+          <path d="M80 190 74 236M110 190l-4 46M140 190l-2 46M170 190v46M200 190v46M230 190v46M260 190l2 46M290 190l4 46M320 190l6 46" />
+        </g>
+        <g fill="#A8461F"><path d="M64 190h30l-4 46H70zM124 190h30l-1 46h-30zM184 190h32v46h-32zM246 190h30l2 46h-31zM306 190h30l6 46h-28z"/></g>
+        <path d="M64 236c8 10 18 10 26 0 8 10 18 10 26 0 8 10 18 10 26 0 8 10 18 10 26 0 8 10 18 10 26 0 8 10 18 10 26 0 8 10 18 10 26 0 8 10 18 10 26 0 8 10 18 10 26 0 8 10 18 10 26 0" fill="#FBF4E6" stroke="#2E1F17" stroke-width="3"/>
+        <!-- window -->
+        <rect x="74" y="262" width="160" height="130" rx="6" fill="#F7D68F" stroke="#2E1F17" stroke-width="4"/>
+        <path d="M154 262v130M74 326h160" stroke="#2E1F17" stroke-width="3"/>
+        <g opacity=".9"><circle cx="110" cy="360" r="12" fill="#C98A3F"/><circle cx="134" cy="364" r="10" fill="#A8461F"/><circle cx="190" cy="362" r="12" fill="#C98A3F"/></g>
+        <text x="114" y="306" font-family="Caveat, cursive" font-size="22" fill="#8A3816">fresh buns!</text>
+        <!-- door -->
+        <rect x="256" y="262" width="74" height="238" rx="4" fill="#8A3816" stroke="#2E1F17" stroke-width="4"/>
+        <rect x="268" y="276" width="50" height="80" rx="25" fill="#F7D68F" stroke="#2E1F17" stroke-width="3"/>
+        <circle cx="318" cy="390" r="5" fill="#F4D7A2"/>
+        <!-- planter -->
+        <rect x="70" y="440" width="70" height="40" rx="4" fill="#A8461F" stroke="#2E1F17" stroke-width="3"/>
+        <g fill="#7F9A5E" stroke="#2E1F17" stroke-width="2"><circle cx="86" cy="434" r="14"/><circle cx="106" cy="426" r="16"/><circle cx="126" cy="434" r="14"/></g>
+        <!-- bench sign -->
+        <rect x="170" y="420" width="64" height="60" rx="4" fill="#2E1F17"/>
+        <text x="202" y="444" text-anchor="middle" font-family="Caveat, cursive" font-size="16" fill="#FBF4E6">today:</text>
+        <text x="202" y="464" text-anchor="middle" font-family="Caveat, cursive" font-size="15" fill="#F4D7A2">berry tart</text>
+        <rect x="0" y="490" width="400" height="10" fill="#2E1F17" opacity=".4"/>
+      </svg>
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">Our story</span>
+      <h2 id="story-h">A tiny bakehouse that grew one regular at a time.</h2>
+      <p>Thimble &amp; Crumb started as a single oven and a borrowed espresso machine in a Glebe back kitchen. Our name comes from the brass thimble our founder's grandmother used to press the dimples into her cardamom buns — it still hangs above the bar.</p>
+      <p>Today we roast our beans in small batches, laminate every croissant by hand, and keep the menu short so everything on it is worth the walk. Pull up a chair, stay as long as you like.</p>
+      <p class="signature">Nora &amp; Theo<small>Founders (fictional)</small></p>
+      <div class="stats">
+        <div class="stat"><strong>5am</strong><span>Ovens on, daily</span></div>
+        <div class="stat"><strong>14</strong><span>Pastries, all from scratch</span></div>
+        <div class="stat"><strong>3</strong><span>Local farms we buy from</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery" id="gallery" aria-labelledby="gallery-h">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Gallery</span>
+        <h2 id="gallery-h">Fresh out of the oven.</h2>
+      </div>
+      <p>A peek at the pastry case, the bar and the corner table everyone wants. Illustrations stand in for photography in this sample.</p>
+    </div>
+    <div class="g-grid">
+      <figure class="g-tile g-tall bg-honey reveal" style="margin:0"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-bun"/></svg><figcaption>Cardamom buns</figcaption></figure>
+      <figure class="g-tile g-wide bg-cocoa reveal" style="margin:0"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-beans"/></svg><figcaption>House roast</figcaption></figure>
+      <figure class="g-tile bg-sage reveal" style="margin:0"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-tea"/></svg><figcaption>Matcha</figcaption></figure>
+      <figure class="g-tile bg-rose reveal" style="margin:0"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-tart"/></svg><figcaption>Berry tart</figcaption></figure>
+      <figure class="g-tile bg-oat reveal" style="margin:0"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-croissant"/></svg><figcaption>Croissants</figcaption></figure>
+      <figure class="g-tile g-wide bg-sky reveal" style="margin:0"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-latte"/></svg><figcaption>Latte art</figcaption></figure>
+      <figure class="g-tile g-wide bg-sage reveal" style="margin:0"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-sandwich"/></svg><figcaption>Lunch counter</figcaption></figure>
+      <figure class="g-tile bg-honey reveal" style="margin:0"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-jar"/></svg><figcaption>Maple butter</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS (sample) -->
+<section class="section" aria-labelledby="reviews-h">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Kind words</span>
+        <h2 id="reviews-h">Neighbours say it best.</h2>
+      </div>
+      <p>Placeholder testimonials written for this sample design — not real customer reviews.</p>
+    </div>
+    <div class="reviews-grid">
+      <figure class="review reveal" style="margin:0"><span class="label">Sample review</span><blockquote>“The cardamom bun ruined every other bun for me. Worth the walk down Bank Street in January.”</blockquote><cite>— Sample customer, Glebe</cite></figure>
+      <figure class="review reveal" style="margin:0"><span class="label">Sample review</span><blockquote>“My go-to spot to work for a few hours. Great flat white, friendly team, and nobody rushes you.”</blockquote><cite>— Sample customer, Old Ottawa South</cite></figure>
+      <figure class="review reveal" style="margin:0"><span class="label">Sample review</span><blockquote>“They catered our office breakfast — the pastry boxes disappeared in ten minutes.”</blockquote><cite>— Sample customer, Centretown</cite></figure>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="section visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Hours &amp; location</span>
+        <h2 id="visit-h">Come say hi.</h2>
+      </div>
+      <p>Steps from Lansdowne, with bike parking out front and a sunny back patio from May to October.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="card reveal">
+        <h3 style="font-size:1.5rem">Opening hours</h3>
+        <table class="hours" id="hours">
+          <caption class="sr" style="position:absolute;left:-9999px">Weekly opening hours</caption>
+          <tbody>
+            <tr data-day="1"><th scope="row">Monday</th><td>7:00am – 6:00pm</td></tr>
+            <tr data-day="2"><th scope="row">Tuesday</th><td>7:00am – 6:00pm</td></tr>
+            <tr data-day="3"><th scope="row">Wednesday</th><td>7:00am – 6:00pm</td></tr>
+            <tr data-day="4"><th scope="row">Thursday</th><td>7:00am – 8:00pm</td></tr>
+            <tr data-day="5"><th scope="row">Friday</th><td>7:00am – 8:00pm</td></tr>
+            <tr data-day="6"><th scope="row">Saturday</th><td>8:00am – 6:00pm</td></tr>
+            <tr data-day="0"><th scope="row">Sunday</th><td>8:00am – 4:00pm</td></tr>
+          </tbody>
+        </table>
+        <div class="addr">
+          <div><svg aria-hidden="true"><use href="#i-pin"/></svg><span>000 Sample Street, The Glebe<br>Ottawa, ON <span class="sample-tag">Sample address</span></span></div>
+          <div><svg aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+16135550142">(613) 555-0142</a></div>
+          <div><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:hello@example.com">hello@example.com</a></div>
+        </div>
+      </div>
+      <div class="map reveal" role="img" aria-label="Illustrated map placeholder showing the café's sample location in the Glebe">
+        <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="460" fill="#ECE3CD"/>
+          <!-- park & canal -->
+          <path d="M-20 400C120 360 200 420 320 380s220-10 320-60v160H-20z" fill="#A9C1C6"/>
+          <path d="M-20 392C120 352 200 412 320 372s220-10 320-60" fill="none" stroke="#FBF4E6" stroke-width="4"/>
+          <rect x="420" y="60" width="150" height="120" rx="14" fill="#C7D3B3"/>
+          <g fill="#9EB386"><circle cx="450" cy="100" r="12"/><circle cx="490" cy="130" r="16"/><circle cx="540" cy="96" r="12"/><circle cx="520" cy="150" r="10"/></g>
+          <!-- streets -->
+          <g stroke="#FBF4E6" stroke-linecap="round">
+            <path d="M0 120h600M0 250h600M-10 330 600 300" stroke-width="16"/>
+            <path d="M120 -10v400M260 -10v420M400 -10v400" stroke-width="14"/>
+            <path d="M330 -10 300 470" stroke-width="26"/>
+          </g>
+          <g stroke="#E3D7BB" stroke-width="2" stroke-dasharray="10 10"><path d="M330 -10 300 470"/></g>
+          <g font-family="Karla, sans-serif" font-size="13" font-weight="700" fill="#6B5443" letter-spacing="1">
+            <text x="340" y="40" transform="rotate(86 340 40)">BANK ST</text>
+            <text x="20" y="114">FIFTH AVE</text>
+            <text x="20" y="244">SAMPLE ST</text>
+            <text x="440" y="200">PARK</text>
+            <text x="40" y="430" fill="#4F6A70">CANAL</text>
+          </g>
+          <!-- pin -->
+          <g transform="translate(318 250)">
+            <ellipse cx="0" cy="6" rx="18" ry="6" fill="#2E1F17" opacity=".25"/>
+            <path d="M0 4c-6-10-26-26-26-46a26 26 0 0 1 52 0C26-22 6-6 0 4z" fill="#A8461F" stroke="#2E1F17" stroke-width="3"/>
+            <circle cx="0" cy="-42" r="10" fill="#FBF4E6"/>
+          </g>
+        </svg>
+        <div class="map-label">
+          <div><strong>Thimble &amp; Crumb</strong><span>Map placeholder — sample location</span></div>
+          <a class="btn btn-primary btn-sm" href="#visit"><svg aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATERING -->
+<section class="section" id="catering" aria-labelledby="catering-h">
+  <div class="wrap catering-grid">
+    <div class="reveal">
+      <span class="eyebrow">Catering &amp; events</span>
+      <h2 id="catering-h" style="font-size:clamp(2.125rem,4.2vw,3.375rem);margin-top:14px">Bring the bakehouse to your table.</h2>
+      <p style="margin-top:18px;color:var(--roast);max-width:46ch">Office breakfasts, baby showers, book clubs and after-hours private bookings for up to 30 guests. Order 48 hours ahead and we'll handle the rest.</p>
+      <div class="offer-list">
+        <div class="offer"><div class="ic bg-honey"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-croissant"/></svg></div><div><h3>Pastry boxes</h3><p>A dozen assorted, baked that morning.</p></div><div class="from">from<b>$48</b></div></div>
+        <div class="offer"><div class="ic bg-sage"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-sandwich"/></svg></div><div><h3>Lunch platters</h3><p>Sandwiches, salads and cookies for 10+.</p></div><div class="from">from<b>$16 pp</b></div></div>
+        <div class="offer"><div class="ic bg-cocoa"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-beans"/></svg></div><div><h3>Coffee to go</h3><p>96 oz carafes with cups &amp; fixings.</p></div><div class="from">from<b>$38</b></div></div>
+        <div class="offer"><div class="ic bg-rose"><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#f-latte"/></svg></div><div><h3>Private evenings</h3><p>The whole café, after 6pm, with a barista.</p></div><div class="from">from<b>$450</b></div></div>
+      </div>
+    </div>
+    <div class="form-card reveal">
+      <h3>Plan an order</h3>
+      <p>Tell us a little about your event and we'll reply within one business day.</p>
+      <form class="form" id="cater-form" novalidate>
+        <div class="row">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="row">
+          <label>Event type<select name="type"><option>Office breakfast</option><option>Lunch platters</option><option>Private evening</option><option>Something else</option></select></label>
+          <label>Guests<input name="guests" type="number" min="1" inputmode="numeric" placeholder="e.g. 20"></label>
+        </div>
+        <label>Details<textarea name="details" placeholder="Date, dietary needs, anything we should know"></textarea></label>
+        <button class="btn btn-primary" type="submit">Send request <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        <p class="form-fine">Demo form — nothing is sent from this sample site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" aria-labelledby="cta-h">
+  <div class="wrap">
+    <h2 id="cta-h">Skip the line — order ahead for pickup.</h2>
+    <a class="btn" href="#menu"><svg aria-hidden="true"><use href="#i-bag"/></svg>Start an order</a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#A8461F"/><path d="M12 17h16l-1.6 9.4A3 3 0 0 1 23.4 29h-6.8a3 3 0 0 1-3-2.6z" fill="#FBF4E6"/><path d="M28 19.5c3 0 3 5 0 5" stroke="#FBF4E6" stroke-width="1.8" fill="none"/></svg>
+          <span class="brand-name">Thimble &amp; Crumb<small>Café · Bakehouse</small></span>
+        </a>
+        <p class="footer-about">Small-batch coffee and scratch baking in the Glebe. Get the weekly bake list in your inbox.</p>
+        <form class="newsletter" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks!'">
+          <label for="nl" style="position:absolute;left:-9999px">Email address</label>
+          <input id="nl" type="email" placeholder="you@example.com" autocomplete="email">
+          <button type="submit">Join</button>
+        </form>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul><li>000 Sample Street (sample)</li><li>The Glebe, Ottawa, ON</li><li><a href="tel:+16135550142">(613) 555-0142</a></li><li><a href="mailto:hello@example.com">hello@example.com</a></li></ul>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul><li><a href="#menu">Menu</a></li><li><a href="#story">Our story</a></li><li><a href="#catering">Catering</a></li><li><a href="#visit">Hours</a></li></ul>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <ul><li>Mon–Wed 7am–6pm</li><li>Thu–Fri 7am–8pm</li><li>Sat 8am–6pm</li><li>Sun 8am–4pm</li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><strong>Sample design by Pixel and Brush — fictional business.</strong> Names, address, reviews and prices are placeholders.</span>
+      <span>© 2026 Thimble &amp; Crumb (fictional)</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // mobile nav
+  var btn=document.querySelector('.menu-btn'),links=document.getElementById('nav-links');
+  btn.addEventListener('click',function(){var o=links.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  links.addEventListener('click',function(e){if(e.target.tagName==='A'){links.classList.remove('open');btn.setAttribute('aria-expanded','false');}});
+
+  // menu filter tabs
+  var tabs=document.querySelectorAll('.menu-tabs button'),dishes=document.querySelectorAll('#menu-grid .dish');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected',x===t);});
+    var f=t.dataset.filter;dishes.forEach(function(d){d.hidden=!(f==='all'||d.dataset.cat===f);});
+  });});
+
+  // highlight today's hours
+  var row=document.querySelector('#hours tr[data-day="'+new Date().getDay()+'"]');if(row)row.classList.add('today');
+
+  // demo form
+  var form=document.getElementById('cater-form'),msg=document.getElementById('form-msg');
+  form.addEventListener('submit',function(e){e.preventDefault();
+    if(!form.name.value.trim()||!/\S+@\S+\.\S+/.test(form.email.value)){msg.textContent='Please add your name and a valid email.';return;}
+    msg.textContent='Thanks, '+form.name.value.trim()+'! (Demo only — no message was sent.)';form.reset();});
+
+  // reveal on scroll
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(el){el.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Rideau Flow Plumbing | Sample website by Pixel and Brush</title>
+  <meta name="description" content="Sample website design for a fictional Ottawa plumbing company, created by Pixel and Brush. Not a real business.">
+  <meta name="theme-color" content="#0a1f3d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a1f3d'/%3E%3Cpath d='M16 6c4 5 7 8.6 7 12a7 7 0 0 1-14 0c0-3.4 3-7 7-12z' fill='%23ffb020'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="sample-strip" role="note">
+      <svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 7v4.5M8 4.6v.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      Sample design by Pixel and Brush — fictional business
+    </div>
+    <div class="nav-wrap">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="#top" aria-label="Rideau Flow Plumbing, home">
+          <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+            <rect width="44" height="44" rx="11" fill="#1858c7"/>
+            <path d="M9 30h10a4 4 0 0 0 4-4V14" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/>
+            <rect x="19.5" y="9" width="7" height="5" rx="1.4" fill="#fff"/>
+            <path d="M31 21c2.6 3.3 4.4 5.6 4.4 7.8a4.4 4.4 0 0 1-8.8 0c0-2.2 1.8-4.5 4.4-7.8z" fill="#ffb020"/>
+          </svg>
+          <span class="brand-text"><strong>Rideau Flow</strong><span>Plumbing &amp; Drain</span></span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Menu</span>
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+        <div class="nav-menu" id="nav-menu">
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why">Why us</a></li>
+            <li><a href="#areas">Service areas</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+          <a class="nav-phone" href="tel:+16135550187">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6.6 3.5h2.8l1.5 4.2-2 1.4a11 11 0 0 0 6 6l1.4-2 4.2 1.5v2.8a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z" fill="currentColor"/></svg>
+            (613) 555-0187
+          </a>
+          <a class="btn btn-accent btn-sm" href="#book">Book a plumber</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="badge-emergency">
+            <span class="pulse" aria-hidden="true"></span>
+            24/7 emergency line <span class="badge-sample">Sample</span>
+          </p>
+          <h1 id="hero-title">Ottawa plumbing, fixed right the first&nbsp;time.</h1>
+          <p class="hero-lead">Burst pipe at 2&nbsp;a.m. or a slow drain that won’t quit — a licensed Rideau Flow plumber shows up on time, quotes a flat rate before any work starts, and leaves your home cleaner than we found it.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-accent btn-lg" href="tel:+16135550187">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.6 3.5h2.8l1.5 4.2-2 1.4a11 11 0 0 0 6 6l1.4-2 4.2 1.5v2.8a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z" fill="currentColor"/></svg>
+              Call now: (613) 555-0187
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#book">Book a plumber
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <ul class="hero-trust">
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Upfront flat-rate pricing</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Same-day appointments</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Licensed &amp; insured · Licence #SAMPLE</li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <svg class="hero-illustration" viewBox="0 0 520 460" role="img" aria-labelledby="hero-art-title">
+            <title id="hero-art-title">Illustration of a home plumbing system: water heater, copper pipes, a valve and a wrench</title>
+            <defs>
+              <linearGradient id="tank" x1="0" x2="1">
+                <stop offset="0" stop-color="#dfe8f5"/><stop offset=".55" stop-color="#ffffff"/><stop offset="1" stop-color="#c4d3ea"/>
+              </linearGradient>
+              <linearGradient id="copper" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#f3a466"/><stop offset="1" stop-color="#c96a2c"/>
+              </linearGradient>
+              <linearGradient id="copperH" x1="0" x2="1">
+                <stop offset="0" stop-color="#f3a466"/><stop offset="1" stop-color="#c96a2c"/>
+              </linearGradient>
+              <linearGradient id="water" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#5fb3ff"/><stop offset="1" stop-color="#1d6fe0"/>
+              </linearGradient>
+            </defs>
+            <!-- backdrop panel -->
+            <rect x="20" y="20" width="480" height="420" rx="28" fill="#12305c"/>
+            <g stroke="#1d4277" stroke-width="1">
+              <path d="M20 80h480M20 140h480M20 200h480M20 260h480M20 320h480M20 380h480"/>
+              <path d="M80 20v420M140 20v420M200 20v420M260 20v420M320 20v420M380 20v420M440 20v420"/>
+            </g>
+            <!-- floor -->
+            <rect x="20" y="384" width="480" height="56" rx="0" fill="#0d2649"/>
+            <path d="M20 384h480" stroke="#2b5793" stroke-width="3"/>
+
+            <!-- cold supply (blue) from left wall -->
+            <path d="M20 300h70a14 14 0 0 0 14-14V128a14 14 0 0 1 14-14h44" fill="none" stroke="#3d8bf2" stroke-width="16" stroke-linecap="round"/>
+            <path d="M20 300h70a14 14 0 0 0 14-14V128a14 14 0 0 1 14-14h44" fill="none" stroke="#8cc3ff" stroke-width="4" stroke-linecap="round" opacity=".55" transform="translate(-3 -3)"/>
+            <!-- valve on cold line -->
+            <g transform="translate(104 210)">
+              <rect x="-16" y="-20" width="32" height="40" rx="6" fill="#e6edf7" stroke="#0a1f3d" stroke-width="3"/>
+              <rect x="-4" y="-38" width="8" height="18" fill="#0a1f3d"/>
+              <rect x="-26" y="-46" width="52" height="12" rx="6" fill="#e5484d"/>
+            </g>
+
+            <!-- water heater -->
+            <g>
+              <rect x="160" y="92" width="150" height="292" rx="26" fill="url(#tank)" stroke="#0a1f3d" stroke-width="4"/>
+              <rect x="160" y="92" width="150" height="40" rx="20" fill="#c4d3ea" stroke="#0a1f3d" stroke-width="4"/>
+              <rect x="196" y="250" width="78" height="54" rx="8" fill="#0a1f3d"/>
+              <circle cx="219" cy="277" r="13" fill="#ffb020"/>
+              <path d="M219 277l7-6" stroke="#0a1f3d" stroke-width="3" stroke-linecap="round"/>
+              <rect x="240" y="266" width="24" height="6" rx="3" fill="#5fb3ff"/>
+              <rect x="240" y="281" width="16" height="6" rx="3" fill="#5fb3ff" opacity=".7"/>
+              <path d="M184 150v84" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+              <rect x="174" y="372" width="22" height="16" rx="3" fill="#0a1f3d"/>
+              <rect x="274" y="372" width="22" height="16" rx="3" fill="#0a1f3d"/>
+            </g>
+
+            <!-- hot outlet copper -->
+            <path d="M270 92V66a12 12 0 0 1 12-12h104a12 12 0 0 1 12 12v190" fill="none" stroke="#d9783a" stroke-width="16" stroke-linecap="round"/>
+            <path d="M266 90V68a16 16 0 0 1 16-16h102" fill="none" stroke="#f6b27d" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+            <!-- faucet -->
+            <g transform="translate(398 256)">
+              <rect x="-20" y="0" width="40" height="18" rx="6" fill="#e6edf7" stroke="#0a1f3d" stroke-width="3"/>
+              <path d="M0 18v14a10 10 0 0 1-10 10h-14" fill="none" stroke="#e6edf7" stroke-width="12" stroke-linecap="round"/>
+              <path d="M0 18v14a10 10 0 0 1-10 10h-14" fill="none" stroke="#0a1f3d" stroke-width="3" stroke-linecap="round" opacity=".25"/>
+            </g>
+            <!-- water drops -->
+            <g class="drops" fill="url(#water)">
+              <path class="drop d1" d="M374 316c5 6.4 8 10.6 8 14.3a8 8 0 0 1-16 0c0-3.7 3-7.9 8-14.3z"/>
+              <path class="drop d2" d="M374 316c5 6.4 8 10.6 8 14.3a8 8 0 0 1-16 0c0-3.7 3-7.9 8-14.3z"/>
+            </g>
+            <!-- bucket -->
+            <g transform="translate(350 344)">
+              <path d="M0 0h48l-6 40H6z" fill="#ffb020" stroke="#0a1f3d" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M-2 0h52" stroke="#0a1f3d" stroke-width="5" stroke-linecap="round"/>
+              <path d="M8 10h32" stroke="#0a1f3d" stroke-width="2" opacity=".25"/>
+            </g>
+
+            <!-- wrench -->
+            <g transform="translate(442 300) rotate(-38)">
+              <rect x="-7" y="0" width="14" height="96" rx="7" fill="#9fb3cf" stroke="#0a1f3d" stroke-width="3"/>
+              <path d="M-20 -4a20 20 0 1 1 40 0l-8 6v-18h-24v18z" fill="#9fb3cf" stroke="#0a1f3d" stroke-width="3" stroke-linejoin="round"/>
+              <rect x="-3" y="26" width="6" height="52" rx="3" fill="#0a1f3d" opacity=".25"/>
+            </g>
+          </svg>
+
+          <div class="eta-card" aria-hidden="true">
+            <div class="eta-avatar">
+              <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#e3ecfa"/><circle cx="20" cy="16" r="7" fill="#1858c7"/><path d="M7 35a13 13 0 0 1 26 0" fill="#1858c7"/><path d="M12 12a8 8 0 0 1 16 0z" fill="#ffb020"/></svg>
+            </div>
+            <div>
+              <p class="eta-label">Plumber en route</p>
+              <p class="eta-value">Arriving in ~45 min</p>
+            </div>
+            <span class="eta-dot"></span>
+          </div>
+          <div class="quote-card" aria-hidden="true">
+            <p class="quote-label">Flat-rate quote</p>
+            <p class="quote-value">Approved <span>before</span> work starts</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trustbar" aria-label="Our promises">
+      <ul class="container trust-list">
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l10 4v8c0 7-4.5 11.5-10 14-5.5-2.5-10-7-10-14V7z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 16l3.5 3.5L21 13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span><strong>Licensed &amp; insured</strong>Licence #SAMPLE</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="6" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10 13h12M10 18h8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span><strong>Flat-rate quotes</strong>No surprise invoices</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 10v6.5l4 2.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span><strong>On-time arrival</strong>2-hour booking windows</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 17l6 6L26 9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span><strong>2-year warranty</strong>On our workmanship</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What we fix</p>
+          <h2 id="services-title">Plumbing services for Ottawa homes</h2>
+          <p class="section-lead">From a dripping tap to a full bathroom rough-in, one call gets a licensed plumber with a fully stocked truck.</p>
+        </div>
+
+        <ul class="service-grid">
+          <li class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 14h22a8 8 0 0 1 8 8v4" fill="none" stroke="#1858c7" stroke-width="6" stroke-linecap="round"/><path d="M42 26v8" stroke="#1858c7" stroke-width="10" stroke-linecap="butt"/><path d="M42 38c0 0-2 4-2 8s2 6 0 10" fill="none" stroke="#ffb020" stroke-width="3.5" stroke-linecap="round"/><path d="M46 38c0 0 2 4 2 8s-2 6 0 10" fill="none" stroke="#ffb020" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="40" r="10" fill="none" stroke="#0a1f3d" stroke-width="4"/><path d="M20 30v-4M20 54v-4M10 40H6M34 40h-4" stroke="#0a1f3d" stroke-width="4" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Drain cleaning</h3>
+            <p>Slow sinks, backed-up floor drains and stubborn main-line clogs cleared with professional augers and hydro-jetting.</p>
+            <a class="service-link" href="#book" data-service="Drain cleaning">Book drain cleaning <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="8" width="32" height="48" rx="9" fill="none" stroke="#1858c7" stroke-width="5"/><path d="M16 18h32" stroke="#1858c7" stroke-width="4"/><rect x="24" y="34" width="16" height="12" rx="3" fill="#0a1f3d"/><path d="M32 38c2 2.4 3 3.9 3 5a3 3 0 0 1-6 0c0-1.1 1-2.6 3-5z" fill="#ffb020"/><path d="M22 60v-4M42 60v-4" stroke="#0a1f3d" stroke-width="4" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Water heaters</h3>
+            <p>Tank and tankless repair, flushing and same-week replacement — so you’re never stuck with a cold shower for long.</p>
+            <a class="service-link" href="#book" data-service="Water heater">Book water heater service <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 22h52" stroke="#1858c7" stroke-width="10" stroke-linecap="round"/><rect x="26" y="14" width="12" height="16" rx="2.5" fill="#0a1f3d"/><path d="M32 36c4.6 5.8 7 9.5 7 12.6a7 7 0 0 1-14 0c0-3.1 2.4-6.8 7-12.6z" fill="#ffb020"/><path d="M14 40l-4 6M50 40l4 6" stroke="#5fa0f5" stroke-width="3.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Leak repair</h3>
+            <p>Pinhole leaks, burst pipes and hidden drips found fast with moisture meters and thermal imaging, then repaired properly.</p>
+            <a class="service-link" href="#book" data-service="Leak repair">Book leak repair <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 26v26a4 4 0 0 0 4 4h40a4 4 0 0 0 4-4V26" fill="none" stroke="#0a1f3d" stroke-width="4" stroke-linecap="round"/><path d="M10 44c6 0 6-4 12-4s6 4 12 4 6-4 12-4 6 4 8 4" fill="none" stroke="#5fa0f5" stroke-width="3.5" stroke-linecap="round"/><rect x="24" y="26" width="16" height="18" rx="4" fill="#1858c7"/><path d="M32 26V10h16" fill="none" stroke="#1858c7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="35" r="3.5" fill="#ffb020"/></svg>
+            </div>
+            <h3>Sump pumps</h3>
+            <p>Installation, battery back-ups and spring inspections to keep Ottawa basements dry through snowmelt and storms.</p>
+            <a class="service-link" href="#book" data-service="Sump pump">Book sump pump service <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 36h48v6a12 12 0 0 1-12 12H20A12 12 0 0 1 8 42z" fill="none" stroke="#1858c7" stroke-width="5" stroke-linejoin="round"/><path d="M14 36V14a6 6 0 0 1 12 0" fill="none" stroke="#0a1f3d" stroke-width="4" stroke-linecap="round"/><path d="M22 18h8" stroke="#0a1f3d" stroke-width="4" stroke-linecap="round"/><path d="M18 58l-2 4M46 58l2 4" stroke="#0a1f3d" stroke-width="4" stroke-linecap="round"/><path d="M42 12l10 10M47 9l-8 8M55 17l-8 8" stroke="#ffb020" stroke-width="4" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Renovations</h3>
+            <p>Kitchen and bathroom rough-ins, fixture installs and basement plumbing — coordinated with your contractor and permits.</p>
+            <a class="service-link" href="#book" data-service="Renovation plumbing">Plan a renovation <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="service-card service-card--emergency">
+            <div class="service-icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24" fill="none" stroke="#ffb020" stroke-width="5"/><path d="M32 18v15l9 6" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 8l6 6M56 8l-6 6" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Emergency plumbing</h3>
+            <p>Burst pipe, flooding or no water? Our phones are answered around the clock, with priority dispatch across the city.</p>
+            <a class="service-link" href="tel:+16135550187">Call (613) 555-0187 <span aria-hidden="true">→</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EMERGENCY BAND -->
+    <section class="emergency" aria-labelledby="emergency-title">
+      <div class="container emergency-inner">
+        <div class="emergency-copy">
+          <p class="eyebrow eyebrow--light">Water where it shouldn’t be?</p>
+          <h2 id="emergency-title">Do these three things, then call&nbsp;us.</h2>
+        </div>
+        <ol class="emergency-steps">
+          <li><span class="step-num">1</span><div><strong>Shut off the main valve</strong><p>Usually in the basement where the water line enters the house.</p></div></li>
+          <li><span class="step-num">2</span><div><strong>Cut power to wet areas</strong><p>If water is near outlets or the panel, stay clear and switch off the breaker.</p></div></li>
+          <li><span class="step-num">3</span><div><strong>Call (613) 555-0187</strong><p>Tell us what you see — we’ll guide you while a plumber is dispatched.</p></div></li>
+        </ol>
+        <a class="btn btn-accent btn-lg emergency-cta" href="tel:+16135550187">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.6 3.5h2.8l1.5 4.2-2 1.4a11 11 0 0 0 6 6l1.4-2 4.2 1.5v2.8a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z" fill="currentColor"/></svg>
+          Emergency line
+        </a>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section why" id="why" aria-labelledby="why-title">
+      <div class="container why-inner">
+        <div class="why-copy">
+          <p class="eyebrow">Why Rideau Flow</p>
+          <h2 id="why-title">The plumber you’ll actually want to call back.</h2>
+          <p class="section-lead">We built our service around the things homeowners told us they hate about trades: vague arrival times, mystery invoices and muddy boot prints.</p>
+          <ul class="why-list">
+            <li>
+              <span class="why-icon"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="4" y="5" width="20" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M4 11h20M10 3v4M18 3v4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+              <div><h3>Arrival windows that mean something</h3><p>Two-hour windows and a text when your plumber is 30 minutes out.</p></div>
+            </li>
+            <li>
+              <span class="why-icon"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3v22M19 7.5c-1-1.6-2.8-2.5-5-2.5-3 0-5 1.6-5 4s2 3.4 5 4 5 1.8 5 4.3-2.2 4.2-5 4.2c-2.4 0-4.4-1-5.4-2.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+              <div><h3>Flat-rate pricing, approved first</h3><p>You see the full price and approve it before a single fitting comes off.</p></div>
+            </li>
+            <li>
+              <span class="why-icon"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 21c2-1 3-3 3-6V7h12v8c0 3 1 5 3 6z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M8 25h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+              <div><h3>Boot covers &amp; drop sheets, every visit</h3><p>Your floors are protected and the work area is cleaned before we leave.</p></div>
+            </li>
+            <li>
+              <span class="why-icon"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3l9 3.6v7C23 19.6 19 23.6 14 25.6 9 23.6 5 19.6 5 13.6v-7z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M10 14l3 3 5.5-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><h3>Work that’s guaranteed</h3><p>Two-year workmanship warranty, plus manufacturer warranties on parts.</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="why-panel">
+          <div class="process">
+            <h3 class="process-title">How a visit works</h3>
+            <ol>
+              <li><span>01</span><div><strong>Call or book online</strong><p>Tell us what’s happening. We confirm a time window right away.</p></div></li>
+              <li><span>02</span><div><strong>Diagnose &amp; quote</strong><p>Your plumber inspects, explains options and gives a flat price.</p></div></li>
+              <li><span>03</span><div><strong>Fix &amp; tidy up</strong><p>Work is done to code, tested in front of you and cleaned up.</p></div></li>
+              <li><span>04</span><div><strong>Follow-up</strong><p>We check in a week later to make sure everything’s still flowing.</p></div></li>
+            </ol>
+          </div>
+
+          <figure class="review">
+            <p class="review-tag">Sample review</p>
+            <blockquote>“They texted when they were 30 minutes out, showed me the price on a tablet, and replaced our water heater the same afternoon. Basement was spotless.”</blockquote>
+            <figcaption>— Homeowner in Barrhaven <span>(illustrative)</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">What customers say</p>
+          <h2 id="reviews-title">Neighbours who stopped worrying about their pipes</h2>
+          <p class="section-lead">Placeholder testimonials showing how real reviews would appear on the finished site.</p>
+        </div>
+        <ul class="review-grid">
+          <li class="review">
+            <p class="review-tag">Sample review</p>
+            <blockquote>“Our sump pump quit during the spring thaw. Someone answered at 11&nbsp;p.m. and a plumber was there before midnight.”</blockquote>
+            <p class="review-meta">— Kanata homeowner</p>
+          </li>
+          <li class="review">
+            <p class="review-tag">Sample review</p>
+            <blockquote>“Clear quote, no upsell, and they explained exactly why our kitchen drain kept backing up. Haven’t had a problem since.”</blockquote>
+            <p class="review-meta">— Westboro condo owner</p>
+          </li>
+          <li class="review">
+            <p class="review-tag">Sample review</p>
+            <blockquote>“They handled all the plumbing for our basement bathroom and worked around our contractor’s schedule without a fuss.”</blockquote>
+            <p class="review-meta">— Orléans family</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- AREAS -->
+    <section class="section areas" id="areas" aria-labelledby="areas-title">
+      <div class="container areas-inner">
+        <div class="areas-map">
+          <svg viewBox="0 0 460 380" role="img" aria-labelledby="map-title">
+            <title id="map-title">Stylised map of the Ottawa service area with the river and coverage zones</title>
+            <rect width="460" height="380" rx="24" fill="#eaf1fb"/>
+            <g stroke="#d3e0f2" stroke-width="1"><path d="M0 76h460M0 152h460M0 228h460M0 304h460M92 0v380M184 0v380M276 0v380M368 0v380"/></g>
+            <!-- coverage -->
+            <circle cx="236" cy="196" r="150" fill="#1858c7" opacity=".08"/>
+            <circle cx="236" cy="196" r="96" fill="#1858c7" opacity=".12"/>
+            <!-- river -->
+            <path d="M-10 92C60 70 110 120 170 104s100-70 160-56 90 40 140 24" fill="none" stroke="#7fb4f5" stroke-width="18" stroke-linecap="round"/>
+            <path d="M210 380c0-60 20-90 30-130s-10-70 10-110" fill="none" stroke="#7fb4f5" stroke-width="7" stroke-linecap="round"/>
+            <!-- roads -->
+            <path d="M20 240c90-10 180-30 260-30s120 10 170 20" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+            <path d="M20 240c90-10 180-30 260-30s120 10 170 20" fill="none" stroke="#c7d6ea" stroke-width="2" stroke-dasharray="8 8"/>
+            <!-- pins -->
+            <g font-family="Public Sans, sans-serif" font-size="13" font-weight="700" fill="#0a1f3d">
+              <g transform="translate(236 168)"><path d="M0 22c-9-11-14-17-14-24a14 14 0 0 1 28 0c0 7-5 13-14 24z" fill="#e5484d"/><circle cy="-2" r="5" fill="#fff"/></g>
+              <text x="252" y="164">Centretown</text>
+              <g transform="translate(90 214)"><circle r="7" fill="#1858c7"/><circle r="3" fill="#fff"/></g><text x="56" y="200">Kanata</text>
+              <g transform="translate(150 300)"><circle r="7" fill="#1858c7"/><circle r="3" fill="#fff"/></g><text x="102" y="326">Barrhaven</text>
+              <g transform="translate(372 172)"><circle r="7" fill="#1858c7"/><circle r="3" fill="#fff"/></g><text x="352" y="200">Orléans</text>
+              <g transform="translate(176 204)"><circle r="7" fill="#1858c7"/><circle r="3" fill="#fff"/></g><text x="140" y="232">Nepean</text>
+              <g transform="translate(300 262)"><circle r="7" fill="#1858c7"/><circle r="3" fill="#fff"/></g><text x="282" y="290">Gloucester</text>
+            </g>
+            <g transform="translate(24 336)">
+              <rect width="168" height="28" rx="14" fill="#ffffff"/>
+              <circle cx="16" cy="14" r="6" fill="#1858c7" opacity=".35"/>
+              <text x="30" y="19" font-family="Public Sans, sans-serif" font-size="12" font-weight="600" fill="#0a1f3d">No trip fee inside zone</text>
+            </g>
+          </svg>
+        </div>
+        <div class="areas-copy">
+          <p class="eyebrow">Service areas</p>
+          <h2 id="areas-title">Serving homes across Ottawa</h2>
+          <p class="section-lead">Trucks are stationed east, west and south of downtown, so help is never far away. Not sure if we cover your street? Just ask.</p>
+          <ul class="area-list">
+            <li>Centretown</li><li>The Glebe</li><li>Westboro</li><li>Kanata</li><li>Stittsville</li><li>Barrhaven</li>
+            <li>Nepean</li><li>Orléans</li><li>Gloucester</li><li>Alta Vista</li><li>Vanier</li><li>Manotick</li>
+          </ul>
+          <a class="btn btn-primary" href="#book">Check availability in your area</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section book" id="book" aria-labelledby="book-title">
+      <div class="container book-inner">
+        <div class="book-copy">
+          <p class="eyebrow eyebrow--light">Book a plumber</p>
+          <h2 id="book-title">Request a visit or a free quote</h2>
+          <p>Tell us a little about the job and we’ll confirm a time window — usually within 30 minutes during business hours.</p>
+          <ul class="book-points">
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>No obligation, no call-centre runaround</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Evening &amp; weekend appointments</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Emergency? Call instead for fastest dispatch</li>
+          </ul>
+          <div class="book-contact">
+            <a href="tel:+16135550187"><span>Phone</span>(613) 555-0187</a>
+            <a href="mailto:service@example.com"><span>Email</span>service@example.com</a>
+          </div>
+        </div>
+
+        <form class="book-form" id="book-form" novalidate>
+          <p class="form-note">Demo form — submissions are not sent anywhere.</p>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Full name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+              <p class="field-error" id="f-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(613) 555-0100" required>
+              <p class="field-error" id="f-phone-err"></p>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-email">Email <span class="opt">(optional)</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email">
+              <p class="field-error" id="f-email-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-postal">Postal code</label>
+              <input id="f-postal" name="postal" type="text" autocomplete="postal-code" placeholder="K1A 0A0" required>
+              <p class="field-error" id="f-postal-err"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-service">What do you need help with?</label>
+            <select id="f-service" name="service" required>
+              <option value="">Choose a service…</option>
+              <option>Drain cleaning</option>
+              <option>Water heater</option>
+              <option>Leak repair</option>
+              <option>Sump pump</option>
+              <option>Renovation plumbing</option>
+              <option>Something else</option>
+            </select>
+            <p class="field-error" id="f-service-err"></p>
+          </div>
+          <fieldset class="field urgency">
+            <legend>How urgent is it?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="urgency" value="today" checked><span>Today</span></label>
+              <label class="chip"><input type="radio" name="urgency" value="week"><span>This week</span></label>
+              <label class="chip"><input type="radio" name="urgency" value="quote"><span>Just a quote</span></label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="f-msg">Details <span class="opt">(optional)</span></label>
+            <textarea id="f-msg" name="message" rows="3" placeholder="e.g. Kitchen sink draining slowly for a week"></textarea>
+          </div>
+          <button class="btn btn-accent btn-lg btn-block" type="submit">Request my appointment</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-inner">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Questions we hear a lot</h2>
+          <p class="section-lead">Can’t find your answer? Call <a href="tel:+16135550187">(613) 555-0187</a> and talk to a real person.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>How much does a service call cost?</summary>
+            <p>We quote a flat price for the job after diagnosing the problem, and you approve it before work begins. There’s no trip fee inside our core Ottawa service zone.</p>
+          </details>
+          <details>
+            <summary>Do you really answer the phone at night?</summary>
+            <p>Yes — emergency calls are answered by our own on-call team, not an answering service. After-hours rates are shown up front before dispatch.</p>
+          </details>
+          <details>
+            <summary>How fast can you replace a water heater?</summary>
+            <p>Most standard tank replacements are done the same or next day. Tankless installs usually take a day once the unit is on site.</p>
+          </details>
+          <details>
+            <summary>Should I get a battery back-up for my sump pump?</summary>
+            <p>If your basement is finished or you’ve had water before, we recommend it. Spring storms often cause power outages exactly when your pump needs to run.</p>
+          </details>
+          <details>
+            <summary>Are your plumbers licensed?</summary>
+            <p>Every plumber on our team is licensed and insured, and all work is done to the Ontario Building Code. (Licence #SAMPLE — this is a fictional business.)</p>
+          </details>
+          <details>
+            <summary>Which payment methods do you accept?</summary>
+            <p>Debit, credit and e-transfer. Financing is available on larger jobs like water heaters and renovation rough-ins.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta" aria-labelledby="final-title">
+      <div class="container final-inner">
+        <h2 id="final-title">Leak, clog or no hot water? Let’s fix it today.</h2>
+        <div class="final-actions">
+          <a class="btn btn-accent btn-lg" href="tel:+16135550187">Call (613) 555-0187</a>
+          <a class="btn btn-ghost btn-lg" href="#book">Book online</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--light" href="#top" aria-label="Rideau Flow Plumbing, back to top">
+          <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+            <rect width="44" height="44" rx="11" fill="#1858c7"/>
+            <path d="M9 30h10a4 4 0 0 0 4-4V14" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/>
+            <rect x="19.5" y="9" width="7" height="5" rx="1.4" fill="#fff"/>
+            <path d="M31 21c2.6 3.3 4.4 5.6 4.4 7.8a4.4 4.4 0 0 1-8.8 0c0-2.2 1.8-4.5 4.4-7.8z" fill="#ffb020"/>
+          </svg>
+          <span class="brand-text"><strong>Rideau Flow</strong><span>Plumbing &amp; Drain</span></span>
+        </a>
+        <p>Residential plumbing, drain and water heater service for Ottawa homeowners.</p>
+        <p class="footer-licence">Licensed &amp; insured · Licence #SAMPLE</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+16135550187">(613) 555-0187</a></li>
+          <li><a href="mailto:service@example.com">service@example.com</a></li>
+          <li>Serving Ottawa, Ontario</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <ul>
+          <li>Mon–Fri: 7&nbsp;a.m.–8&nbsp;p.m.</li>
+          <li>Sat–Sun: 8&nbsp;a.m.–6&nbsp;p.m.</li>
+          <li>Emergency line: 24/7 <span class="muted">(sample)</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#services">Drain cleaning</a></li>
+          <li><a href="#services">Water heaters</a></li>
+          <li><a href="#services">Leak repair</a></li>
+          <li><a href="#services">Sump pumps</a></li>
+          <li><a href="#services">Renovations</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p><strong>Sample design by Pixel and Brush — fictional business.</strong> Rideau Flow Plumbing is not a real company; names, reviews, phone number and details are placeholders.</p>
+      <p>Website design: Pixel and Brush</p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Quick contact">
+    <a class="mobile-bar-call" href="tel:+16135550187">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.6 3.5h2.8l1.5 4.2-2 1.4a11 11 0 0 0 6 6l1.4-2 4.2 1.5v2.8a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z" fill="currentColor"/></svg>
+      Call now
+    </a>
+    <a class="mobile-bar-book" href="#book">Book a plumber</a>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
