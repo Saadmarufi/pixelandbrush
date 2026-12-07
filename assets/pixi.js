@@ -9,7 +9,7 @@
 // Leave empty to answer from the website knowledge base only.
 const PIXI_AI_ENDPOINT = "";
 
-const KB_URL = "assets/pixi-knowledge.json?v=20261130";
+const KB_URL = "/assets/pixi-knowledge.json?v=20261130";
 const WA = "https://wa.me/16137043026";
 const MAX_HISTORY = 12;
 
@@ -18,7 +18,7 @@ const history = []; // {role:"user"|"assistant", content}
 
 /* ---------- styles ---------- */
 const css = document.createElement("link");
-css.rel = "stylesheet"; css.href = "assets/pixi.css?v=20261207";
+css.rel = "stylesheet"; css.href = "/assets/pixi.css?v=20261207";
 document.head.appendChild(css);
 
 /* ---------- markup ---------- */
@@ -124,7 +124,7 @@ function linkFor(e){
   if(!e || !e.link) return null;
   const labels = {"pricing.html":"See pricing","contact.html":"Contact us","web-design.html":"Web design","seo-aeo.html":"SEO & AEO","social-media-content.html":"Social media content","logo-branding.html":"Logo & branding","about.html":"About us","blog.html":"Read the blog","website-planner.html":"Plan your website","index.html#services":"Our services"};
   // Point homepage links at "/" so the non-canonical /index.html gets no internal links.
-  const href = e.link.replace(/^index\.html(?=#|$)/, "/");
+  const href = "/" + e.link.replace(/^index\.html(?=#|$)/, "").replace(/^\//, "");
   return {href, label: labels[e.link] || "Learn more"};
 }
 
