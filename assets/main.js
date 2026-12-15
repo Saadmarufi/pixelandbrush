@@ -128,7 +128,7 @@ if (form) form.addEventListener("submit", e => {
   const msg = ($("#msg") || {}).value?.trim() || "";
   const text = `Hi Pixel and Brush! I'm ${name}${biz ? " from " + biz : ""}.\nInterested in: ${svcs.join(", ") || "not sure yet"}.${msg ? "\n\n" + msg : ""}`;
   const a = document.createElement("a"); a.href = waURL(text); a.target = "_blank"; a.rel = "noopener"; document.body.appendChild(a); a.click(); a.remove();
-  note.textContent = `WhatsApp should open with your message ready. If it doesn't, WhatsApp us at ${HANDLE} or call ${PHONE_DISPLAY}, or email sm@pixelandbrush.com.`;
+  note.textContent = `WhatsApp should open with your message ready. If it doesn't, WhatsApp or call us at ${PHONE_DISPLAY}, or email sm@pixelandbrush.com.`;
 });
 
 // blog index: topic filter + search
@@ -169,7 +169,7 @@ if (blogItems.length) {
   });
   // a page without the #wa symbol still gets a WhatsApp glyph
   if (!document.getElementById("wa")) dock.querySelector(".wa-ic").outerHTML = "";
-  const hero = document.querySelector(".hero, .phero, .post-head");
+  const hero = document.querySelector(".hero, .hm-hero, .phero, .post-head");
   if (!hero || !("IntersectionObserver" in window)) { dock.classList.add("show"); return; }
   new IntersectionObserver((es, o) => {
     if (!es[0].isIntersecting) { dock.classList.add("show"); o.disconnect(); }

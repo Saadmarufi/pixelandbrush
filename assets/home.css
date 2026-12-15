@@ -1,0 +1,70 @@
+/* Homepage, "cartoon" redesign (Dec 2026). Uses the tokens in style.css. */
+.hm h2{font-size:clamp(2.5rem,5.2vw,4.7rem);line-height:1;letter-spacing:-.04em}
+.hm section{padding-block:clamp(64px,8vw,112px)}
+.hm .hm-hero{padding-block:clamp(36px,4.5vw,64px) 0}
+.hm-hero h1{font-size:clamp(3.1rem,9.2vw,8.6rem);line-height:.94;letter-spacing:-.05em;text-wrap:wrap}
+.hm-hero h1 .b{color:var(--blue-d)}.hm-hero h1 .m{color:var(--magenta-d)}
+.hm-intro{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 56px;margin-top:28px}
+.hm-intro p{flex:1 1 440px;max-width:34em;font-size:clamp(1.15rem,1.6vw,1.4rem);line-height:1.45;color:var(--muted)}
+.hm-btns{display:flex;flex-wrap:wrap;gap:12px}
+.hm-btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 26px;border:2px solid var(--edge);border-radius:var(--r-pill);font:700 1.08rem/1.2 var(--f-display);cursor:pointer;background:transparent;color:var(--ink)}
+.hm-btn.blue{background:var(--blue-d);color:#fff}.hm-btn.ink{background:var(--ink);color:#fff}
+.hm-btn:hover{text-decoration:underline;text-underline-offset:4px}
+.hm-art{max-width:1440px;margin:16px auto 0;padding-inline:16px}
+.hm-art img{width:100%;mix-blend-mode:multiply}
+.hm .hm-facts{background:var(--ink);color:var(--on-ink);padding-block:24px}
+.hm-facts ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px;font-size:1.16rem;font-weight:700;line-height:1.35}
+.hm-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 56px;margin-bottom:clamp(28px,3.6vw,48px)}
+.hm-head p{max-width:30em;font-size:1.06rem;line-height:1.5;color:var(--muted)}
+.on-ink .hm-head p{color:var(--on-ink-muted)}
+.hm-grid{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.hm-panel{display:flex;flex-direction:column;border:3px solid var(--edge);border-radius:24px;overflow:hidden;color:#fff}
+.hm-panel figure{background:#fff;color:var(--ink);border-bottom:3px solid var(--edge);padding:24px 24px 20px;text-align:center}
+.hm-panel img{width:100%;height:clamp(260px,32vw,440px);object-fit:contain}
+.hm figcaption{margin-top:14px;font:italic 400 clamp(1.5rem,2.2vw,1.95rem)/1.15 var(--f-accent);text-align:center}
+.hm-panel > div{padding:clamp(24px,2.6vw,38px);display:flex;flex-direction:column;gap:14px;flex-grow:1}
+.hm-panel h3{font-size:clamp(2.1rem,3.7vw,3.4rem);line-height:1;letter-spacing:-.04em}
+.hm-panel p{font-size:1.1rem;line-height:1.5}.hm-panel .inc{font-size:1rem;font-weight:700}
+.hm-panel a{margin-top:auto;align-self:flex-start;padding:12px 0;font-size:1.06rem;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.hm-panel a:hover{text-decoration-thickness:4px}
+.hm-panel.web{background:var(--blue-d)}.hm-panel.brand{background:var(--lemon);color:var(--ink);font-size:inherit;display:flex;gap:0;align-items:stretch;letter-spacing:normal;line-height:inherit;font-weight:400}
+.hm-panel.seo{background:var(--magenta-d)}.hm-panel.soc{background:var(--violet-d)}
+.hm-panel:not(.brand) :focus-visible{outline-color:var(--focus-on-dark)}
+.hm-samples{list-style:none;margin:0;padding:0;display:grid;gap:28px 24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.hm-samples a{display:grid;gap:6px}
+.hm-samples img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border:3px solid var(--edge);border-radius:18px;margin-bottom:6px}
+.hm-samples strong{font-size:1.2rem;line-height:1.2}.hm-samples span{color:var(--muted);line-height:1.4}
+.hm-samples a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.hm-steps{list-style:none;margin:0;padding:0;display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.hm-steps li{border-top:3px solid var(--edge);padding-top:18px}
+.hm-steps h3{font-size:1.5rem;margin-bottom:8px}.hm-steps p{color:var(--muted);line-height:1.5}
+.hm-prices{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}
+.hm-price{background:var(--ink-soft);border-radius:24px;padding:clamp(26px,2.6vw,38px)}
+.hm-price.hot{background:var(--lemon);color:var(--ink)}
+.hm-price h3{font-size:1.4rem;font-weight:700;letter-spacing:-.01em}
+.hm-price .amt{margin-top:18px;font-size:clamp(3.4rem,6vw,5rem);font-weight:800;line-height:1;letter-spacing:-.05em}
+.hm-price .per{margin:8px 0 18px;color:var(--on-ink-muted)}.hm-price.hot .per{color:var(--ink)}
+.hm-price ul{margin:0;padding-left:20px;line-height:1.6}
+.hm-more{margin-top:32px;color:var(--on-ink-muted)}.hm-more a{color:var(--lemon);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.hm-faq{display:flex;flex-wrap:wrap;gap:32px 72px}.hm-faq h2{flex:1 1 280px}
+.hm-faq > div{flex:2 1 min(100%,560px);min-width:0;border-bottom:2px solid var(--edge)}
+.hm-faq details{border-top:2px solid var(--edge)}
+.hm-faq summary{cursor:pointer;font-size:1.2rem;font-weight:700;line-height:1.35;padding:20px 0}
+.hm-faq details p{max-width:64ch;margin-bottom:22px;color:var(--muted);line-height:1.55}
+.hm .hm-contact{background:var(--lemon);border-top:3px solid var(--edge)}
+.hm-contact .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:44px 64px}
+.hm-contact figure,.hm-contact .side{flex:1 1 min(100%,440px);min-width:0}
+.hm-contact figure{background:#fff;border:3px solid var(--edge);border-radius:24px;padding:22px}
+.hm-contact .side > p{margin:18px 0 22px;font-size:1.16rem;line-height:1.5}
+.hm-contact form{display:grid;gap:16px}
+.hm-contact form > label{display:grid;gap:6px;font-weight:700}
+.hm-contact input:not([type=checkbox]),.hm-contact textarea{width:100%;min-height:54px;padding:12px 16px;border:2px solid var(--edge);border-radius:12px;background:#fff;color:var(--ink);font:500 1.05rem/1.4 var(--f-body)}
+.hm-contact ::placeholder{color:#6a6584;opacity:1}
+.hm-contact textarea{min-height:104px;resize:vertical}
+.hm-contact fieldset{border:0;margin:0;padding:0}.hm-contact legend{font-weight:700;margin-bottom:6px;padding:0}
+.hm-contact .svc-pick{display:flex;flex-wrap:wrap;gap:2px 22px}
+.hm-contact .svc-pick label{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-weight:600}
+.hm-contact .svc-pick input{position:static;opacity:1;width:20px;height:20px;margin:0;accent-color:var(--ink);pointer-events:auto}
+.hm-contact .svc-pick span{all:unset}
+.hm-contact .note{min-height:1.4em;font-weight:600}
+.hm-contact .svc-pick span::before,.hm-contact .svc-pick span::after{content:none!important;display:none!important}
