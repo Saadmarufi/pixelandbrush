@@ -52,8 +52,8 @@ Published at https://pixelandbrush.com/pricing.html. All prices in Canadian doll
 - Odoo Starter: from $1,490; larger Odoo projects by quote
 - One-page and static websites are a one-time payment for the build; later changes and custom design are billed separately
 - Logo design and branding: custom quote, contact us
-- Local SEO Starter: $249/month, 3-month minimum
-- SEO + AEO: from $449/month, 3-month minimum
+- Local SEO Starter: $99/month, 3-month minimum
+- SEO + AEO: from $149/month, 3-month minimum
 - Extra work outside a plan: $85/hour, or $300 for a prepaid 4-hour block
 - Ownership: domain registered in the client's name; WordPress sites can be bought outright for $490 after 12 months, or free after 24 months
 
