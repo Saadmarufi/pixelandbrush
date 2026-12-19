@@ -44,8 +44,8 @@ Key facts:
 
 Published at https://pixelandbrush.com/pricing.html. All prices in Canadian dollars; any applicable sales tax is shown separately on invoices.
 
-- One-page website: $199 one-time, hand-coded in HTML, CSS and JavaScript (optional hosting and care $10/month)
-- Static website (up to 7 pages): $299 one-time, hand-coded in HTML, CSS and JavaScript (optional hosting and care $10/month)
+- One-page website: $199 one-time, hand-coded in HTML, CSS and JavaScript (optional hosting and care $99/month)
+- Static website (up to 7 pages): $299 one-time, hand-coded in HTML, CSS and JavaScript (optional hosting and care $99/month)
 - WordPress website: $150/month, no setup fee, 12-month minimum; up to 7 pages, hosting, SSL, backups, updates, 1 hour of edits per month
 - WooCommerce store: $199/month, no setup fee, 12-month minimum; up to 25 products, payments, shipping and tax setup, 2 hours of edits per month
 - Shopify: customization from $395; new store from $1,490
