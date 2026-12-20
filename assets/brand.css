@@ -378,3 +378,9 @@ body > footer > .wrap::after{background:none;color:#FFFFFF;-webkit-text-fill-col
 @media (max-width:960px){.tag-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:720px){.tag-sec .tag-line{font-size:2.25rem;line-height:2.5rem}}
 .tag-grid .tag-line br{display:none}
+
+/* ---------- free logo offer ---------- */
+.offer-strip{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-100) var(--sp-200);margin:0 0 var(--sp-300);padding:var(--sp-200) var(--sp-300);background:var(--amber);color:var(--navy);border-radius:var(--rd-2xl)}
+.offer-strip p{margin:0;font-size:1rem;line-height:1.5rem;color:inherit}
+.offer-strip a{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.offer-tag{display:inline-block;padding:var(--sp-25) var(--sp-100);border-radius:var(--rd-full);background:var(--navy);color:#fff;font-size:.75rem;line-height:1rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
