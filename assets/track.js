@@ -1,13 +1,13 @@
 /* Pixel and Brush site analytics.
    Records page visits, time on page, scroll depth, clicks, Pixi questions and form sends,
-   and sends them to the analytics worker (analytics-worker/). Results: /analytics.html.
+   and sends them to the analytics worker (analytics-worker/). Results: /admin
    It never records what people type into contact forms, and stores no IP address. */
 (function(){
 "use strict";
 // Address of the deployed worker, e.g. "https://pb-analytics.<you>.workers.dev". Empty = tracking off.
 var ENDPOINT = "https://pb-analytics.marufi-saad.workers.dev";
 if(!ENDPOINT || window.__pbTrack) return;
-if(/^\/analytics(\.html)?$/.test(location.pathname)) return;           // don't count the dashboard
+if(/^\/(admin|analytics)/.test(location.pathname)) return;           // don't count the dashboard
 try{ if(localStorage.getItem("pb_notrack") === "1") return; }catch(e){}  // the owner's own browser
 
 var IDLE = 30 * 60 * 1000;
