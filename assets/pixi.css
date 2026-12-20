@@ -1,31 +1,31 @@
 /* Pixi chat assistant – "Bold Creative" skin: paper panel, ink header, sticker edges.
    Uses the site tokens from style.css when present, with fallbacks for pages without it. */
-.pixi{--pixi-bg:var(--surface,#fff);--pixi-fg:var(--ink,#120f2a);--pixi-muted:#4a4566;--pixi-edge:var(--edge,#120f2a);--pixi-line:rgba(18,15,42,.16);--pixi-paper:var(--paper,#fbf6ee);--pixi-paper-2:var(--paper-2,#f3ebdf);--pixi-focus:var(--focus,#b8226f);font-family:var(--f-body,"Bricolage Grotesque",system-ui,sans-serif)}
+.pixi{--pixi-bg:var(--surface,#fff);--pixi-fg:var(--ink,#0E2533);--pixi-muted:#4B5B67;--pixi-edge:var(--edge,#0E2533);--pixi-line:rgba(18,15,42,.16);--pixi-paper:var(--paper,#fbf6ee);--pixi-paper-2:var(--paper-2,#f3ebdf);--pixi-focus:var(--focus,#B86E00);font-family:var(--f-body,"Bricolage Grotesque",system-ui,sans-serif)}
 .pixi-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .pixi-launch{position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(90px + env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:10px;padding:6px 18px 6px 6px;border-radius:999px;border:2px solid var(--pixi-edge);background:var(--pixi-bg);color:var(--pixi-fg);font:700 .95rem/1 var(--f-display,inherit);cursor:pointer;box-shadow:3px 3px 0 var(--pixi-edge);transition:transform .2s,box-shadow .2s}
 .pixi-launch:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--pixi-edge)}
 .pixi-launch:focus-visible,.pixi button:focus-visible,.pixi input:focus-visible,.pixi a:focus-visible{outline:3px solid var(--pixi-focus);outline-offset:2px}
 .pixi-head button:focus-visible{outline-color:var(--lemon,#ffe066)}
 .pixi.is-open .pixi-launch{display:none}
-.pixi-face{position:relative;width:34px;height:34px;flex:none;border-radius:11px;background:#fff;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:0 0 0 2px var(--violet,#7b3fe4)}
-.pixi-face i{width:6px;height:9px;border-radius:3px;background:#2456e6}
-.pixi-face i:last-child{background:#b8226f}
-.pixi-face::after{content:"";position:absolute;bottom:7px;left:50%;width:10px;height:4px;margin-left:-5px;border-bottom:2px solid #6a33d6;border-radius:0 0 6px 6px}
+.pixi-face{position:relative;width:34px;height:34px;flex:none;border-radius:11px;background:#fff;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:0 0 0 2px var(--violet,#1B3A4E)}
+.pixi-face i{width:6px;height:9px;border-radius:3px;background:#B86E00}
+.pixi-face i:last-child{background:#B86E00}
+.pixi-face::after{content:"";position:absolute;bottom:7px;left:50%;width:10px;height:4px;margin-left:-5px;border-bottom:2px solid #132E40;border-radius:0 0 6px 6px}
 .pixi-launch .pixi-face i{animation:pixi-blink 5s 3}
 @keyframes pixi-blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.15)}}
 .pixi-panel{margin:0;padding:0;position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:60;width:min(380px,calc(100vw - 40px));height:min(560px,calc(100dvh - 40px));display:flex;flex-direction:column;background:var(--pixi-bg);color:var(--pixi-fg);border:2px solid var(--pixi-edge);border-radius:var(--r-xl,28px);box-shadow:8px 8px 0 var(--pixi-edge);overflow:hidden}
 .pixi-panel[hidden]{display:none}
-.pixi-head{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;background:var(--ink,#120f2a);color:#f6f2ff;border-bottom:2px solid var(--pixi-edge)}
+.pixi-head{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;background:var(--ink,#0E2533);color:#FFFFFF;border-bottom:2px solid var(--pixi-edge)}
 .pixi-head .pixi-title{font:800 1.08rem/1.1 var(--f-display,inherit);margin:0;letter-spacing:-.02em}
-.pixi-head p:not(.pixi-title){margin:2px 0 0;font-size:.78rem;color:#c3bde3}
+.pixi-head p:not(.pixi-title){margin:2px 0 0;font-size:.78rem;color:#C9D2DA}
 .pixi-head div{flex:1}
 .pixi-close{width:44px;height:44px;border-radius:50%;border:2px solid rgba(255,255,255,.55);background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer}
 .pixi-close:hover{background:rgba(255,255,255,.12)}
 .pixi-log{flex:1 1 auto;min-height:0;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain;background:var(--pixi-paper)}
 .pixi-msg{max-width:86%;padding:10px 13px;border-radius:16px;font-size:.93rem;line-height:1.5;overflow-wrap:anywhere}
 .pixi-assistant{align-self:flex-start;background:var(--pixi-bg);border:2px solid var(--pixi-edge);border-bottom-left-radius:5px;color:var(--pixi-fg)}
-.pixi-user{align-self:flex-end;background:var(--ink,#120f2a);color:#fff;border:2px solid var(--pixi-edge);border-bottom-right-radius:5px}
-.pixi-msg a{color:#6a33d6;font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.pixi-user{align-self:flex-end;background:var(--ink,#0E2533);color:#fff;border:2px solid var(--pixi-edge);border-bottom-right-radius:5px}
+.pixi-msg a{color:#132E40;font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .pixi-user a{color:#fff}
 .pixi-msg strong{color:inherit}
 .pixi-more{display:block;width:fit-content;margin-top:8px;font-weight:700}
@@ -40,7 +40,7 @@
 .pixi-form{display:flex;gap:8px;padding:10px 12px;border-top:2px solid var(--pixi-edge);background:var(--pixi-bg)}
 .pixi-form input{flex:1;min-width:0;height:44px;padding:0 14px;border-radius:var(--r-md,14px);border:2px solid var(--pixi-edge);background:var(--pixi-paper);color:var(--pixi-fg);font:inherit;font-size:16px}
 .pixi-form input::placeholder{color:#6b6685}
-.pixi-form button{width:44px;height:44px;flex:none;border-radius:var(--r-md,14px);border:2px solid var(--pixi-edge);background:linear-gradient(115deg,#2456e6,#6a33d6 50%,#b8226f);color:#fff;display:grid;place-items:center;cursor:pointer}
+.pixi-form button{width:44px;height:44px;flex:none;border-radius:var(--r-md,14px);border:2px solid var(--pixi-edge);background:linear-gradient(115deg,#B86E00,#132E40 50%,#B86E00);color:#fff;display:grid;place-items:center;cursor:pointer}
 .pixi-note{margin:0;padding:0 14px 12px;font-size:.74rem;line-height:1.4;color:var(--pixi-muted);background:var(--pixi-bg)}
 .pixi-note a{color:inherit;text-decoration:underline}
 @media (max-width:560px){
