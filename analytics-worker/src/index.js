@@ -1,7 +1,7 @@
 // Pixel and Brush site analytics – Cloudflare Worker + D1.
 //
 //   POST /e            visits, clicks and questions sent by assets/track.js on every page
-//   GET  /api/stats    the report shown on pixelandbrush.com/analytics.html (needs the password)
+//   GET  /api/stats    the report shown on pixelandbrush.com/admin (needs the password)
 //   GET  /api/export   every event in the period as CSV (needs the password)
 //
 // No IP addresses are stored. Location comes from Cloudflare (country, region, city).

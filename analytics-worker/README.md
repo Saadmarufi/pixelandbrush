@@ -1,6 +1,6 @@
 # Site analytics
 
-A private report of every visit to pixelandbrush.com, at **pixelandbrush.com/analytics.html** (password protected).
+A private report of every visit to pixelandbrush.com, at **pixelandbrush.com/admin** (password protected).
 
 What it shows:
 
@@ -36,9 +36,9 @@ npx wrangler deploy
 Put that address into:
 
 1. `var ENDPOINT = "";` near the top of `assets/track.js`
-2. `var API = "";` near the top of the script in `analytics.html`
+2. `var API = "";` near the top of the script in `admin/index.html`
 
-Then publish the site. Open pixelandbrush.com/analytics.html, enter the password, and press
+Then publish the site. Open pixelandbrush.com/admin, enter the password, and press
 **Don't count my visits** on each of your own browsers and phones so your visits stay out of the numbers.
 
 Cloudflare's free plan allows 100,000 stored events a day, far more than this site needs.
