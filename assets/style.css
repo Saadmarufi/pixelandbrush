@@ -10,30 +10,30 @@
   --paper:#fbf6ee;            /* page */
   --paper-2:#f3ebdf;          /* alternate band */
   --surface:#ffffff;          /* cards */
-  --ink:#120f2a;              /* text, borders, dark blocks */
-  --ink-soft:#1f1a45;         /* raised surface on ink */
+  --ink:#0E2533;              /* text, borders, dark blocks */
+  --ink-soft:#132E40;         /* raised surface on ink */
   /* ---- colour: text ---- */
-  --fg:#120f2a;               /* 17.6:1 on paper */
-  --soft-fg:#2c2747;          /* 13:1 on paper */
-  --muted:#4a4566;            /* 8.4:1 on paper, 7.9:1 on paper-2 */
-  --on-ink:#f6f2ff;           /* 17:1 on ink */
-  --on-ink-muted:#c3bde3;     /* 10:1 on ink */
+  --fg:#0E2533;               /* 17.6:1 on paper */
+  --soft-fg:#2B4252;          /* 13:1 on paper */
+  --muted:#4B5B67;            /* 8.4:1 on paper, 7.9:1 on paper-2 */
+  --on-ink:#FFFFFF;           /* 17:1 on ink */
+  --on-ink-muted:#C9D2DA;     /* 10:1 on ink */
   --line:rgba(18,15,42,.16);  /* hairlines */
   --line-2:rgba(18,15,42,.32);
-  --edge:#120f2a;             /* hard sticker border */
+  --edge:#0E2533;             /* hard sticker border */
   /* ---- colour: brand ---- */
-  --blue:#2f6bff; --violet:#7b3fe4; --magenta:#e0338f;
-  --blue-d:#2456e6; --violet-d:#6a33d6; --magenta-d:#b8226f;   /* white text >= 4.9:1 */
+  --blue:#F49B0C; --violet:#1B3A4E; --magenta:#F49B0C;
+  --blue-d:#B86E00; --violet-d:#132E40; --magenta-d:#B86E00;   /* white text >= 4.9:1 */
   --lemon:#ffe066;            /* ink text 14:1 */
   --wa:#25d366; --wa-d:#128c4a;
   --grad:linear-gradient(115deg,var(--blue) 0%,var(--violet) 50%,var(--magenta) 100%);
   --grad-safe:linear-gradient(115deg,var(--blue-d) 0%,var(--violet-d) 50%,var(--magenta-d) 100%);
-  --focus:#b8226f;            /* focus ring on light */
+  --focus:#B86E00;            /* focus ring on light */
   --focus-on-dark:#ffe066;
   /* legacy aliases (planner.css, pixi.css, inline styles) */
   --grad-btn:var(--grad-safe); --pink-hi:var(--focus);
   --glass:var(--surface); --glass-strong:var(--paper-2);
-  --ink-2:#efe9ff; --surface-2:var(--paper-2);
+  --ink-2:#E2E8EE; --surface-2:var(--paper-2);
 
   /* ---- type ---- */
   --f-display:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -108,7 +108,7 @@ figure{margin:0}
 .eyebrow{font-family:var(--f-display);font-size:var(--fs-xs);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft-fg);display:inline-flex;align-items:flex-start;gap:0;line-height:1.35}
 .eyebrow::before{content:"";flex:none;width:9px;height:9px;margin:.2em 34px 0 0;background:var(--blue);box-shadow:12px 0 0 var(--violet),24px 0 0 var(--magenta)}
 .on-ink .eyebrow,.cta-band .eyebrow,.contact .eyebrow{color:var(--on-ink-muted)}
-.on-ink .eyebrow::before,.cta-band .eyebrow::before,.contact .eyebrow::before{background:#8fb0ff;box-shadow:12px 0 0 #c4a6ff,24px 0 0 #ff8fc8}
+.on-ink .eyebrow::before,.cta-band .eyebrow::before,.contact .eyebrow::before{background:#FFC46B;box-shadow:12px 0 0 #FFFFFF,24px 0 0 #F49B0C}
 @media (max-width:720px){.eyebrow{letter-spacing:.1em}}
 
 /* =========================================================== surfaces */
@@ -260,7 +260,7 @@ section.tight,section + section.tight{padding-top:0}
 .tick-band ul{display:flex;list-style:none;margin:0;padding:18px 0;width:max-content}
 .tick-band li{display:flex;align-items:center;font-size:clamp(1.3rem,2.3vw,2rem);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 .tick-band li::after{content:"";width:14px;height:14px;margin:0 28px;background:var(--grad);border-radius:3px;transform:rotate(45deg)}
-.tick-band li:nth-child(even){font-family:var(--f-accent);font-style:italic;font-weight:400;color:#ffc2e2}
+.tick-band li:nth-child(even){font-family:var(--f-accent);font-style:italic;font-weight:400;color:#FFC46B}
 
 /* services (homepage broken grid) */
 .svc-sec{margin-top:-28px;padding-top:calc(var(--sec-y) + 28px)}
@@ -511,7 +511,7 @@ section > .two,section .wrap.two{padding-block:0}
 /* =========================================================== footer */
 body > footer{position:relative;padding-block:clamp(56px,7vw,96px) calc(40px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--on-ink);margin-top:0;overflow:hidden}
 body > footer > .wrap{display:flex;flex-direction:column}
-body > footer > .wrap::after{content:"Pixel & Brush" / "";order:1;display:block;margin-top:clamp(40px,5vw,72px);font-size:min(calc(var(--fs-display) * 1.6),15vw);font-weight:800;letter-spacing:-.06em;line-height:.82;white-space:nowrap;background:linear-gradient(90deg,#fff 0%,#fff 40%,#c4a6ff 70%,#ff8fc8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;pointer-events:none}
+body > footer > .wrap::after{content:"Pixel & Brush" / "";order:1;display:block;margin-top:clamp(40px,5vw,72px);font-size:min(calc(var(--fs-display) * 1.6),15vw);font-weight:800;letter-spacing:-.06em;line-height:.82;white-space:nowrap;background:linear-gradient(90deg,#fff 0%,#fff 40%,#FFFFFF 70%,#F49B0C 100%);-webkit-background-clip:text;background-clip:text;color:transparent;pointer-events:none}
 .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.25fr;gap:40px}
 .foot-grid > *{min-width:0}
 .foot-grid .brand{color:#fff}
@@ -604,7 +604,7 @@ body > footer > .wrap::after{content:"Pixel & Brush" / "";order:1;display:block;
 .price strong{font-size:clamp(2.6rem,4.4vw,3.8rem);font-weight:800;letter-spacing:-.055em;line-height:.95;color:var(--violet-d)}
 .price-grid > .price-card:nth-child(3n+1) .price strong{color:var(--blue-d)}
 .price-grid > .price-card:nth-child(3n+3) .price strong{color:var(--magenta-d)}
-.price-card.featured .price strong{background:linear-gradient(115deg,#8fb0ff,#c4a6ff 50%,#ff8fc8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.price-card.featured .price strong{background:linear-gradient(115deg,#FFC46B,#FFFFFF 50%,#F49B0C);-webkit-background-clip:text;background-clip:text;color:transparent}
 .price-from{font-size:var(--fs-sm);font-weight:600;color:var(--muted)}
 .price-unit{color:var(--muted);font-size:var(--fs-sm);font-weight:600}
 .price-card.featured .price-from,.price-card.featured .price-unit{color:var(--on-ink-muted)}
