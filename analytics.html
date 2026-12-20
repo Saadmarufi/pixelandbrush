@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Site analytics | Pixel and Brush</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{--paper:#fbf6ee;--paper-2:#f3ebdf;--surface:#fff;--ink:#0E2533;--soft:#2B4252;--muted:#4B5B67;--line:rgba(14,37,51,.14);
+  --accent:#B86E00;--bar:#F49B0C;--bar-2:#FBD9A0;--good:#12804a;--bad:#b3261e;--r:14px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button,select,input{font:inherit}
+a{color:var(--accent)}
+.wrap{max-width:1280px;margin:0 auto;padding:20px}
+h1{font-size:1.5rem;margin:0}
+h2{font-size:1.05rem;margin:0 0 10px}
+.muted{color:var(--muted)}
+.small{font-size:.85rem}
+/* login */
+#login{min-height:100vh;display:grid;place-items:center;padding:20px}
+#login form{background:var(--surface);border:2px solid var(--ink);border-radius:20px;padding:28px;width:min(400px,100%);box-shadow:6px 6px 0 var(--ink)}
+#login label{display:block;font-weight:600;margin:16px 0 6px}
+#login input{width:100%;padding:12px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:10px;border:2px solid var(--ink);background:var(--ink);color:#fff;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#login .btn{width:100%;justify-content:center;margin-top:16px}
+.err{color:var(--bad);min-height:1.5em;margin:10px 0 0;font-weight:500}
+/* dashboard */
+header.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.controls select{padding:9px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;border-bottom:2px solid var(--line);padding-bottom:10px}
+.tabs button{border:0;background:transparent;padding:8px 14px;border-radius:999px;cursor:pointer;font-weight:600;color:var(--soft)}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.kpi b{display:block;font-size:1.6rem;line-height:1.2}
+.kpi span{color:var(--muted);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;min-width:0}
+.card.full{grid-column:1/-1}
+.scroll{max-height:440px;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{position:sticky;top:0;background:var(--surface);font-weight:600;color:var(--soft);font-size:.8rem;text-transform:uppercase;letter-spacing:.03em}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td .barcell{position:relative}
+.meter{height:6px;border-radius:3px;background:var(--bar);margin-top:4px;min-width:2px}
+.wrapword{word-break:break-word}
+.empty{color:var(--muted);padding:12px 0}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;background:var(--paper-2);font-size:.78rem;font-weight:600;color:var(--soft);white-space:nowrap}
+.note{background:#fff8e6;border:1px solid #f0d9a8;border-radius:10px;padding:12px 14px;font-size:.9rem}
+/* chart */
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart .tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;padding:6px 10px;border-radius:8px;font-size:.82rem;white-space:nowrap;transform:translate(-50%,-110%);opacity:0;transition:opacity .1s}
+.heat{display:grid;grid-template-columns:40px repeat(24,1fr);gap:2px;font-size:.7rem}
+.heat div{aspect-ratio:1;border-radius:3px;min-height:12px}
+.heat .lbl{aspect-ratio:auto;display:flex;align-items:center;color:var(--muted)}
+/* visit log */
+.visit{border:1px solid var(--line);border-radius:12px;margin-bottom:8px;background:#fff}
+.visit summary{cursor:pointer;padding:10px 14px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;list-style:none}
+.visit summary::-webkit-details-marker{display:none}
+.visit summary::before{content:"▸";color:var(--muted)}
+.visit[open] summary::before{content:"▾"}
+.visit ol{margin:0;padding:4px 14px 12px 40px;font-size:.88rem}
+.visit li{padding:3px 0}
+.visit time{color:var(--muted);font-variant-numeric:tabular-nums;margin-right:8px}
+.filter{padding:9px 12px;border:2px solid var(--ink);border-radius:10px;min-width:240px}
+[hidden]{display:none!important}
+@media (max-width:600px){.grid{grid-template-columns:1fr}.wrap{padding:14px}}
+</style>
+</head>
+<body>
+
+<section id="login">
+  <form id="loginForm">
+    <h1>Site analytics</h1>
+    <p class="muted small">Pixel and Brush · private</p>
+    <label for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <button class="btn" type="submit">Show results</button>
+    <p class="err" id="loginErr" role="alert"></p>
+  </form>
+</section>
+
+<main id="app" class="wrap" hidden>
+  <header class="top">
+    <div><h1>Site analytics</h1><p class="muted small" id="rangeText"></p></div>
+    <div class="controls">
+      <label class="small" for="days">Period</label>
+      <select id="days">
+        <option value="1">Last 24 hours</option><option value="7">Last 7 days</option>
+        <option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option>
+        <option value="365">Last 12 months</option>
+      </select>
+      <button class="btn ghost" id="refresh" type="button">Refresh</button>
+      <button class="btn ghost" id="csv" type="button">Download CSV</button>
+      <button class="btn ghost" id="notrack" type="button"></button>
+      <button class="btn ghost" id="logout" type="button">Lock</button>
+    </div>
+  </header>
+  <p class="err" id="appErr" role="alert"></p>
+
+  <nav class="tabs" role="tablist" aria-label="Report sections">
+    <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button role="tab" data-tab="visits" aria-selected="false">Every visit</button>
+    <button role="tab" data-tab="seo" aria-selected="false">Keywords &amp; SEO</button>
+    <button role="tab" data-tab="pages" aria-selected="false">Pages</button>
+    <button role="tab" data-tab="clicks" aria-selected="false">Clicks &amp; leads</button>
+    <button role="tab" data-tab="audience" aria-selected="false">Audience</button>
+  </nav>
+
+  <div data-panel="overview">
+    <div class="kpis" id="kpis"></div>
+    <div class="grid">
+      <div class="card full"><h2>Visitors per day</h2><div class="chart" id="dailyChart"></div></div>
+      <div class="card"><h2>Where visitors came from</h2><div class="scroll" id="sourcesTbl"></div></div>
+      <div class="card"><h2>Top pages</h2><div class="scroll" id="topPagesTbl"></div></div>
+      <div class="card"><h2>Leads: calls, WhatsApp, email, forms</h2><div id="contactTbl"></div></div>
+      <div class="card"><h2>What people asked Pixi</h2><div class="scroll" id="typedTblShort"></div></div>
+    </div>
+  </div>
+
+  <div data-panel="visits" hidden>
+    <div class="controls" style="margin-bottom:12px">
+      <input class="filter" id="visitFilter" type="search" placeholder="Filter by page, city, source, click…" aria-label="Filter visits">
+      <span class="muted small" id="visitCount"></span>
+    </div>
+    <div id="visitLog"></div>
+  </div>
+
+  <div data-panel="seo" hidden>
+    <div class="grid">
+      <div class="card full" id="gscBox"></div>
+      <div class="card"><h2>Keywords seen on arrival</h2><p class="muted small">From utm_term tags and search engines that still pass the search (Google hides most; see Search Console above).</p><div class="scroll" id="kwTbl"></div></div>
+      <div class="card"><h2>Typed on the site</h2><p class="muted small">Questions asked in the Pixi chat and site searches.</p><div class="scroll" id="typedTbl"></div></div>
+      <div class="card"><h2>Referring websites</h2><div class="scroll" id="refTbl"></div></div>
+      <div class="card"><h2>Campaigns (utm tags)</h2><div class="scroll" id="campTbl"></div></div>
+      <div class="card"><h2>Broken links (404)</h2><p class="muted small">Addresses people tried that don't exist. Redirect or fix them.</p><div class="scroll" id="nfTbl"></div></div>
+    </div>
+  </div>
+
+  <div data-panel="pages" hidden>
+    <div class="grid">
+      <div class="card full"><h2>All pages</h2><div class="scroll" id="pagesTbl"></div></div>
+      <div class="card"><h2>Landing pages (first page of a visit)</h2><div class="scroll" id="entryTbl"></div></div>
+      <div class="card"><h2>Exit pages (last page of a visit)</h2><div class="scroll" id="exitTbl"></div></div>
+    </div>
+  </div>
+
+  <div data-panel="clicks" hidden>
+    <div class="grid">
+      <div class="card"><h2>Leads</h2><div id="contactTbl2"></div></div>
+      <div class="card"><h2>Forms sent</h2><div class="scroll" id="formsTbl"></div></div>
+      <div class="card full"><h2>Everything clicked</h2><div class="scroll" id="clicksTbl"></div></div>
+    </div>
+  </div>
+
+  <div data-panel="audience" hidden>
+    <div class="grid">
+      <div class="card full"><h2>When people visit (page views by hour, your time)</h2><div id="heat"></div></div>
+      <div class="card"><h2>Locations</h2><div class="scroll" id="placesTbl"></div></div>
+      <div class="card"><h2>Devices</h2><div id="devTbl"></div></div>
+      <div class="card"><h2>Browsers</h2><div id="brTbl"></div></div>
+      <div class="card"><h2>Operating systems</h2><div id="osTbl"></div></div>
+      <div class="card"><h2>Screen sizes</h2><div class="scroll" id="scrTbl"></div></div>
+      <div class="card"><h2>Languages</h2><div class="scroll" id="langTbl"></div></div>
+    </div>
+  </div>
+  <p class="muted small" style="margin-top:24px">No IP addresses are stored. Visits from bots and from browsers marked “Don't count my visits” are left out. Data is kept for 13 months.</p>
+</main>
+
+<script>
+(function(){
+"use strict";
+// Address of the deployed analytics worker (the same one as in assets/track.js).
+var API = "https://pb-analytics.marufi-saad.workers.dev";
+
+var $ = function(s){ return document.querySelector(s); };
+var pw = sessionStorage.getItem("pb_an_pw") || "";
+var data = null;
+var tz = -new Date().getTimezoneOffset();
+
+function esc(v){ return v == null ? "" : String(v).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function num(n){ return (n || 0).toLocaleString(); }
+function dur(s){ s = Math.round(s || 0); if(s < 60) return s + "s"; var m = Math.floor(s / 60); return m < 60 ? m + "m " + (s % 60) + "s" : Math.floor(m / 60) + "h " + (m % 60) + "m"; }
+function when(ts){ return new Date(ts).toLocaleString([], {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}); }
+function clock(ts){ return new Date(ts).toLocaleTimeString([], {hour:"numeric", minute:"2-digit", second:"2-digit"}); }
+var COUNTRY = (function(){ try{ var d = new Intl.DisplayNames(["en"], {type:"region"}); return function(c){ try{ return c ? d.of(c) : ""; }catch(e){ return c; } }; }catch(e){ return function(c){ return c || ""; }; } })();
+function place(r){ return [r.city, r.region, COUNTRY(r.country)].filter(Boolean).join(", ") || "Unknown"; }
+
+/* table with an inline meter on the main number column */
+function table(el, rows, cols, opts){
+  opts = opts || {};
+  if(!rows || !rows.length){ $(el).innerHTML = '<p class="empty">Nothing yet for this period.</p>'; return; }
+  var meterKey = opts.meter, max = 0;
+  if(meterKey) rows.forEach(function(r){ max = Math.max(max, r[meterKey] || 0); });
+  var h = "<table><thead><tr>" + cols.map(function(c){ return '<th class="' + (c.n ? "n" : "") + '" scope="col">' + esc(c.h) + "</th>"; }).join("") + "</tr></thead><tbody>";
+  rows.forEach(function(r){
+    h += "<tr>" + cols.map(function(c, i){
+      var v = c.f ? c.f(r) : esc(r[c.k]);
+      if(c.n) return '<td class="n">' + (c.f ? v : num(r[c.k])) + "</td>";
+      if(i === 0 && meterKey) v = '<div class="wrapword">' + v + '</div><div class="meter" style="width:' + (max ? Math.max(1, (r[meterKey] || 0) / max * 100) : 0) + '%"></div>';
+      return '<td class="wrapword">' + v + "</td>";
+    }).join("") + "</tr>";
+  });
+  $(el).innerHTML = h + "</tbody></table>";
+}
+function pageLink(p){ if(!p) return "—"; if(!/^\/(?!\/)/.test(p)) return esc(p); return '<a href="' + esc(p) + '" target="_blank" rel="noopener">' + esc(p) + "</a>"; }
+
+/* ---------- daily bar chart (one series) ---------- */
+function dailyChart(rows){
+  var el = $("#dailyChart");
+  if(!rows.length){ el.innerHTML = '<p class="empty">No visits yet for this period.</p>'; return; }
+  var W = 1000, H = 260, L = 40, B = 28, T = 10, max = Math.max.apply(null, rows.map(function(r){ return r.visitors; })) || 1;
+  var step = Math.pow(10, Math.floor(Math.log10(max))), top = Math.ceil(max / step) * step; if(top / step < 3) { step /= 2; }
+  var bw = (W - L) / rows.length, s = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Visitors per day">';
+  for(var g = 0; g <= top; g += step){ var y = H - B - (g / top) * (H - B - T);
+    s += '<line x1="' + L + '" x2="' + W + '" y1="' + y + '" y2="' + y + '" stroke="rgba(14,37,51,.1)"/><text x="' + (L - 6) + '" y="' + (y + 4) + '" text-anchor="end" font-size="12" fill="#4B5B67">' + g + "</text>"; }
+  var every = Math.ceil(rows.length / 10);
+  rows.forEach(function(r, i){
+    var w = Math.max(1, Math.min(48, bw - Math.min(4, bw * .2))), h = (r.visitors / top) * (H - B - T), x = L + i * bw + (bw - w) / 2;
+    var rad = Math.min(4, w / 2, h);
+    s += '<path d="M' + x + "," + (H - B) + "v" + -(h - rad) + "q0," + -rad + " " + rad + "," + -rad + "h" + (w - 2 * rad) + "q" + rad + ",0 " + rad + "," + rad + "v" + (h - rad) + 'z" fill="#F49B0C"/>';
+    s += '<rect x="' + (L + i * bw) + '" y="' + T + '" width="' + bw + '" height="' + (H - B - T) + '" fill="transparent" data-i="' + i + '"/>';
+    if(i % every === 0) s += '<text x="' + (L + i * bw + bw / 2) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="12" fill="#4B5B67">' + esc(r.d.slice(5)) + "</text>";
+  });
+  el.innerHTML = s + '</svg><div class="tip" role="status"></div>';
+  var tip = el.querySelector(".tip"), svg = el.querySelector("svg");
+  svg.addEventListener("mousemove", function(e){
+    var i = e.target.getAttribute && e.target.getAttribute("data-i"); if(i == null){ tip.style.opacity = 0; return; }
+    var r = rows[+i], box = el.getBoundingClientRect();
+    tip.innerHTML = "<b>" + esc(r.d) + "</b><br>" + num(r.visitors) + " visitors · " + num(r.visits) + " visits · " + num(r.pageviews) + " page views";
+    tip.style.left = (e.clientX - box.left) + "px"; tip.style.top = (e.clientY - box.top) + "px"; tip.style.opacity = 1;
+  });
+  svg.addEventListener("mouseleave", function(){ tip.style.opacity = 0; });
+}
+
+/* ---------- hour x weekday heatmap ---------- */
+function heat(rows){
+  var m = {}, max = 0, days = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  rows.forEach(function(r){ m[r.wd + "-" + r.h] = r.n; max = Math.max(max, r.n); });
+  var h = '<div class="heat"><div class="lbl"></div>';
+  for(var x = 0; x < 24; x++) h += '<div class="lbl" style="justify-content:center">' + (x % 3 ? "" : x) + "</div>";
+  [1,2,3,4,5,6,0].forEach(function(d){
+    h += '<div class="lbl">' + days[d] + "</div>";
+    for(var x = 0; x < 24; x++){ var n = m[d + "-" + x] || 0, a = max ? n / max : 0;
+      h += '<div title="' + days[d] + " " + x + ":00 · " + n + ' page views" style="background:' + (n ? "rgba(184,110,0," + (0.12 + a * 0.88).toFixed(2) + ")" : "#f3ebdf") + '"></div>'; }
+  });
+  $("#heat").innerHTML = h + "</div>";
+}
+
+/* ---------- visit log ---------- */
+var STEP = {pageview:"Viewed", notfound:"Broken link", leave:"Left", click:"Clicked", pixi:"Asked Pixi", search:"Searched", form:"Sent form"};
+function stepText(s){
+  if(s.type === "pageview" || s.type === "notfound") return "<b>" + STEP[s.type] + "</b> " + pageLink(s.path) + (s.title ? ' <span class="muted">· ' + esc(s.title) + "</span>" : "");
+  if(s.type === "leave") return '<span class="muted">Spent ' + dur(s.secs) + " on " + esc(s.path) + ", scrolled " + (s.scroll || 0) + "%</span>";
+  if(s.type === "click") return "<b>Clicked</b> “" + esc(s.label) + "”" + (s.target ? ' <span class="muted">→ ' + esc(s.target) + "</span>" : "");
+  return "<b>" + STEP[s.type] + "</b> “" + esc(s.label) + "”";
+}
+function renderVisits(){
+  var f = $("#visitFilter").value.trim().toLowerCase(), shown = 0, h = "";
+  (data.visits || []).forEach(function(v){
+    var hay = JSON.stringify(v).toLowerCase();
+    if(f && hay.indexOf(f) === -1) return;
+    shown++;
+    var pages = v.steps.filter(function(s){ return s.type === "pageview"; }).length;
+    var clicks = v.steps.filter(function(s){ return s.type === "click"; }).length;
+    var secs = v.steps.reduce(function(a, s){ return a + (s.secs || 0); }, 0);
+    var src = esc(v.source || "unknown") + (v.medium && v.medium !== v.source ? " / " + esc(v.medium) : "") + (v.term ? " · “" + esc(v.term) + "”" : "") + (v.campaign ? " · " + esc(v.campaign) : "");
+    h += '<details class="visit"><summary><b>' + esc(when(v.start)) + "</b><span>" + esc(place(v)) + '</span><span class="pill">' + esc(v.device || "") + " · " + esc(v.browser || "") + " · " + esc(v.os || "") + '</span><span class="pill">' + src + '</span><span class="muted small">' + pages + " pages · " + clicks + " clicks · " + dur(secs) + (v.visit_no > 1 ? " · visit #" + v.visit_no + " for this person" : " · first visit") + "</span></summary><ol>";
+    v.steps.forEach(function(s){ h += "<li><time>" + esc(clock(s.ts)) + "</time>" + stepText(s) + "</li>"; });
+    h += "</ol></details>";
+  });
+  $("#visitLog").innerHTML = h || '<p class="empty">No visits match.</p>';
+  $("#visitCount").textContent = shown + " of the latest " + (data.visits || []).length + " visits";
+}
+
+/* ---------- Search Console ---------- */
+function renderGsc(g){
+  var box = $("#gscBox");
+  if(!g || !g.connected){
+    box.innerHTML = "<h2>Google keywords (Search Console)</h2>" + (g && g.error ? '<p class="err">' + esc(g.error) + "</p>" : "") +
+      '<div class="note">Google doesn\'t tell websites which words people searched. Those keywords, with impressions, clicks and ranking position, come from Google Search Console. Connect it once (steps in <code>analytics-worker/README.md</code>) and they appear here.</div>';
+    return;
+  }
+  var t = g.totals || {};
+  box.innerHTML = "<h2>Google keywords (Search Console)</h2><p class=\"muted small\">" + esc(g.startDate) + " to " + esc(g.endDate) + " · Google's data runs 2 to 3 days behind.</p>" +
+    '<div class="kpis"><div class="kpi"><b>' + num(t.clicks) + '</b><span>Clicks from Google</span></div><div class="kpi"><b>' + num(t.impressions) + '</b><span>Times shown in Google</span></div><div class="kpi"><b>' + (t.ctr || 0) + '%</b><span>Click-through rate</span></div><div class="kpi"><b>' + (t.position || "–") + '</b><span>Average position</span></div></div>' +
+    '<div class="grid"><div><h2>Search keywords</h2><div class="scroll" id="gscQ"></div></div><div><h2>Pages in Google</h2><div class="scroll" id="gscP"></div></div>' +
+    '<div><h2>Keyword → page</h2><div class="scroll" id="gscQP"></div></div><div><h2>Countries and devices</h2><div class="scroll" id="gscC"></div></div></div>';
+  var kcols = [{h:"Keyword", f:function(r){ return esc(r.keys[0]); }}, {h:"Clicks", k:"clicks", n:1}, {h:"Shown", k:"impressions", n:1}, {h:"CTR", n:1, f:function(r){ return r.ctr + "%"; }}, {h:"Position", n:1, f:function(r){ return r.position; }}];
+  table("#gscQ", g.queries.map(function(r){ r.k0 = r.impressions; return r; }), kcols, {meter:"impressions"});
+  table("#gscP", g.pages, [{h:"Page", f:function(r){ return pageLink(r.keys[0].replace(/^https?:\/\/[^/]+/, "")); }}].concat(kcols.slice(1)), {meter:"impressions"});
+  table("#gscQP", g.queryPages, [{h:"Keyword", f:function(r){ return esc(r.keys[0]); }}, {h:"Page", f:function(r){ return esc(r.keys[1].replace(/^https?:\/\/[^/]+/, "")); }}].concat(kcols.slice(1, 3)).concat([kcols[4]]));
+  table("#gscC", g.countries.map(function(r){ return {name: COUNTRY((r.keys[0] || "").toUpperCase().slice(0, 2)) || r.keys[0], clicks:r.clicks, impressions:r.impressions}; })
+    .concat(g.devices.map(function(r){ return {name: "Device: " + r.keys[0].toLowerCase(), clicks:r.clicks, impressions:r.impressions}; })),
+    [{h:"Where", k:"name"}, {h:"Clicks", k:"clicks", n:1}, {h:"Shown", k:"impressions", n:1}]);
+}
+
+/* ---------- render everything ---------- */
+function render(){
+  var d = data, s = d.summary || {};
+  $("#rangeText").textContent = new Date(d.range.from).toLocaleString() + " to " + new Date(d.range.to).toLocaleString();
+  var k = [["visitors","People"],["visits","Visits"],["pageviews","Page views"],["avg_visit_secs","Average visit",dur],["pages_per_visit","Pages per visit"],["bounce_rate","Left without doing anything",function(v){ return v + "%"; }],["new_people","New people"],["returning_people","Came back"],["clicks","Clicks"],["questions","Pixi questions"]];
+  $("#kpis").innerHTML = k.map(function(x){ return '<div class="kpi"><b>' + (x[2] ? x[2](s[x[0]] || 0) : num(s[x[0]])) + "</b><span>" + x[1] + "</span></div>"; }).join("");
+  dailyChart(d.daily || []);
+
+  var srcCols = [{h:"Source", f:function(r){ return esc(r.source) + ' <span class="pill">' + esc(r.medium || "") + "</span>"; }}, {h:"Visits", k:"visits", n:1}, {h:"People", k:"people", n:1}];
+  table("#sourcesTbl", d.sources, srcCols, {meter:"visits"});
+  var pageCols = [{h:"Page", f:function(r){ return pageLink(r.path) + (r.title ? '<br><span class="muted small">' + esc(r.title) + "</span>" : ""); }}, {h:"Views", k:"views", n:1}, {h:"People", k:"people", n:1}, {h:"Avg time", n:1, f:function(r){ return r.avg_secs == null ? "–" : dur(r.avg_secs); }}, {h:"Scrolled", n:1, f:function(r){ return r.avg_scroll == null ? "–" : r.avg_scroll + "%"; }}];
+  table("#topPagesTbl", (d.pages || []).slice(0, 10), pageCols.slice(0, 4), {meter:"views"});
+  table("#pagesTbl", d.pages, pageCols, {meter:"views"});
+  table("#entryTbl", d.entry, [{h:"Page", f:function(r){ return pageLink(r.path); }}, {h:"Visits", k:"n", n:1}], {meter:"n"});
+  table("#exitTbl", d.exit, [{h:"Page", f:function(r){ return pageLink(r.path); }}, {h:"Visits", k:"n", n:1}], {meter:"n"});
+
+  var names = {phone:"Phone number tapped", whatsapp:"WhatsApp opened", email:"Email link clicked", form:"Form sent", instagram:"Instagram opened"};
+  var contact = (d.contact || []).filter(function(r){ return r.kind; }).map(function(r){ return {kind: names[r.kind] || r.kind, n: r.n, visits: r.visits}; });
+  [["#contactTbl"],["#contactTbl2"]].forEach(function(x){ table(x[0], contact, [{h:"Action", k:"kind"}, {h:"Times", k:"n", n:1}, {h:"Visits", k:"visits", n:1}], {meter:"n"}); });
+
+  var typedCols = [{h:"Typed", f:function(r){ return esc(r.label) + (r.type === "search" ? ' <span class="pill">site search</span>' : ""); }}, {h:"Times", k:"n", n:1}, {h:"Last", n:1, f:function(r){ return esc(when(r.last)); }}];
+  table("#typedTblShort", (d.typed || []).slice(0, 12), typedCols.slice(0, 2), {meter:"n"});
+  table("#typedTbl", d.typed, typedCols, {meter:"n"});
+  table("#kwTbl", d.keywords, [{h:"Keyword", k:"term"}, {h:"Source", k:"source"}, {h:"Visits", k:"visits", n:1}], {meter:"visits"});
+  table("#refTbl", d.referrers, [{h:"Website", f:function(r){ return esc(r.host); }}, {h:"Visits", k:"visits", n:1}], {meter:"visits"});
+  table("#campTbl", d.campaigns, [{h:"Campaign", k:"campaign"}, {h:"Source", k:"source"}, {h:"Medium", k:"medium"}, {h:"Visits", k:"visits", n:1}], {meter:"visits"});
+  table("#nfTbl", d.notfound, [{h:"Address", k:"path"}, {h:"Times", k:"n", n:1}, {h:"Last", n:1, f:function(r){ return esc(when(r.last)); }}], {meter:"n"});
+  table("#clicksTbl", d.clicks, [{h:"Clicked", k:"label"}, {h:"Goes to", k:"target"}, {h:"Clicks", k:"n", n:1}, {h:"Visits", k:"visits", n:1}], {meter:"n"});
+  table("#formsTbl", d.forms, [{h:"Form", k:"label"}, {h:"Page", f:function(r){ return pageLink(r.path); }}, {h:"Sent", k:"n", n:1}], {meter:"n"});
+  table("#placesTbl", (d.places || []).map(function(r){ r.where = place(r); return r; }), [{h:"Location", k:"where"}, {h:"Visits", k:"visits", n:1}, {h:"People", k:"people", n:1}], {meter:"visits"});
+  var tech = function(key){ return (d.tech || []).filter(function(r){ return r.k === key; }).sort(function(a, b){ return b.n - a.n; }); };
+  [["#devTbl","device"],["#brTbl","browser"],["#osTbl","os"],["#scrTbl","screen"],["#langTbl","lang"]].forEach(function(x){ table(x[0], tech(x[1]), [{h:"", k:"v"}, {h:"Visits", k:"n", n:1}], {meter:"n"}); });
+  heat(d.hours || []);
+  renderGsc(d.search_console);
+  renderVisits();
+}
+
+/* ---------- data ---------- */
+function load(){
+  $("#appErr").textContent = "";
+  if(!API){ $("#loginErr").textContent = "The analytics server isn't set up yet. See analytics-worker/README.md."; showLogin(); return Promise.resolve(); }
+  $("#refresh").disabled = true;
+  return fetch(API.replace(/\/$/, "") + "/api/stats?days=" + $("#days").value + "&tz=" + tz, {headers: {Authorization: "Bearer " + pw}, cache: "no-store"})
+    .then(function(r){ return r.json().then(function(j){ return {ok: r.ok, j: j}; }); })
+    .then(function(res){
+      if(!res.ok){ if(res.j && /password/i.test(res.j.error || "")){ sessionStorage.removeItem("pb_an_pw"); showLogin(res.j.error); } else $("#appErr").textContent = (res.j && res.j.error) || "Couldn't load the report."; return; }
+      sessionStorage.setItem("pb_an_pw", pw);
+      data = res.j; $("#login").hidden = true; $("#app").hidden = false; render();
+    })
+    .catch(function(){ $("#appErr").textContent = "Couldn't reach the analytics server. Check your connection and try again."; if($("#app").hidden) showLogin("Couldn't reach the analytics server."); })
+    .then(function(){ $("#refresh").disabled = false; });
+}
+function showLogin(msg){ $("#app").hidden = true; $("#login").hidden = false; $("#loginErr").textContent = msg || $("#loginErr").textContent; $("#pw").focus(); }
+
+$("#loginForm").addEventListener("submit", function(e){ e.preventDefault(); pw = $("#pw").value; $("#loginErr").textContent = ""; load(); });
+$("#days").addEventListener("change", load);
+$("#refresh").addEventListener("click", load);
+$("#logout").addEventListener("click", function(){ sessionStorage.removeItem("pb_an_pw"); pw = ""; data = null; $("#pw").value = ""; showLogin(""); });
+$("#visitFilter").addEventListener("input", renderVisits);
+$("#csv").addEventListener("click", function(){
+  fetch(API.replace(/\/$/, "") + "/api/export?days=" + $("#days").value, {headers: {Authorization: "Bearer " + pw}})
+    .then(function(r){ if(!r.ok) throw 0; return r.blob(); })
+    .then(function(b){ var a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "pixelandbrush-visits-" + $("#days").value + "d.csv"; a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); }, 5000); })
+    .catch(function(){ $("#appErr").textContent = "Couldn't download the CSV."; });
+});
+function notrackLabel(){ $("#notrack").textContent = localStorage.getItem("pb_notrack") === "1" ? "Count my visits again" : "Don't count my visits"; }
+$("#notrack").addEventListener("click", function(){ if(localStorage.getItem("pb_notrack") === "1") localStorage.removeItem("pb_notrack"); else localStorage.setItem("pb_notrack", "1"); notrackLabel(); });
+notrackLabel();
+document.querySelectorAll(".tabs button").forEach(function(b){
+  b.addEventListener("click", function(){
+    document.querySelectorAll(".tabs button").forEach(function(x){ x.setAttribute("aria-selected", x === b ? "true" : "false"); });
+    document.querySelectorAll("[data-panel]").forEach(function(p){ p.hidden = p.getAttribute("data-panel") !== b.getAttribute("data-tab"); });
+  });
+});
+
+if(pw) load(); else $("#pw").focus();
+})();
+</script>
+</body></html>

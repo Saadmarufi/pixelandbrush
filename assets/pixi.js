@@ -158,6 +158,7 @@ async function ask(q){
   if(chips.contains(document.activeElement)) input.focus();   // keep focus in the chat when a chip is removed
   chips.innerHTML = "";
   addMsg("user", q);
+  if(window.pbTrack) window.pbTrack("pixi", q);
   history.push({role:"user", content:q});
   typing(true);
   let reply;
