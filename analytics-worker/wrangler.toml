@@ -1,0 +1,22 @@
+name = "pb-analytics"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Visits are stored in a free Cloudflare D1 database. Create it once with:
+#   npx wrangler d1 create pb-analytics
+# then paste the database_id it prints below.
+[[d1_databases]]
+binding = "DB"
+database_name = "pb-analytics"
+database_id = "PASTE-DATABASE-ID-HERE"
+
+# Deletes visits older than 13 months, once a day.
+[triggers]
+crons = ["17 4 * * *"]
+
+# Secrets (never put them in this file or in the website code):
+#   npx wrangler secret put ADMIN_PASSWORD        the password for pixelandbrush.com/analytics.html
+#   npx wrangler secret put GSC_SERVICE_ACCOUNT   optional: Google service account JSON for Search Console keywords
+# Optional plain variable, for Search Console:
+[vars]
+GSC_SITE = "sc-domain:pixelandbrush.com"
