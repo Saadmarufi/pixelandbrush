@@ -377,3 +377,4 @@ body > footer > .wrap::after{background:none;color:#FFFFFF;-webkit-text-fill-col
 .tag-art img{display:block;width:100%;height:auto}
 @media (max-width:960px){.tag-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:720px){.tag-sec .tag-line{font-size:2.25rem;line-height:2.5rem}}
+.tag-grid .tag-line br{display:none}
