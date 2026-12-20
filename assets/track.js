@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 // Address of the deployed worker, e.g. "https://pb-analytics.<you>.workers.dev". Empty = tracking off.
-var ENDPOINT = "";
+var ENDPOINT = "https://pb-analytics.marufi-saad.workers.dev";
 if(!ENDPOINT || window.__pbTrack) return;
 if(/^\/analytics(\.html)?$/.test(location.pathname)) return;           // don't count the dashboard
 try{ if(localStorage.getItem("pb_notrack") === "1") return; }catch(e){}  // the owner's own browser
