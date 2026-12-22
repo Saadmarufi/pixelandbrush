@@ -1,6 +1,6 @@
 /* Pixel and Brush – homepage package builder.
-   Customers pick a website, care and Google options, watch their
-   "visibility score" grow, keep notes in a notepad, then download the
+   Customers pick a website, maintenance and artwork, watch their
+   "website readiness" grow, keep notes in a notepad, then download the
    notes or send them to us (emailed through formsubmit.co, like the planner). */
 (() => {
 const root = document.getElementById("pcBuilder"); if(!root) return;
@@ -13,52 +13,51 @@ const $ = s => root.querySelector(s);
 const $$ = s => [...root.querySelectorAll(s)];
 const money = n => "$" + n.toLocaleString("en-CA");
 
-/* every option: once = one-time CAD, month = monthly CAD, pts = visibility points */
+/* every option: once = one-time CAD, month = monthly CAD, pts = readiness points */
 const OPT = {
   site: {
-    none:   {label:"No website yet", once:0, month:0, pts:0},
-    one:    {label:"One-page website", once:199, month:0, pts:20, note:"hand-coded HTML, CSS & JavaScript"},
-    static: {label:"Static website, up to 7 pages", once:299, month:0, pts:30, note:"hand-coded HTML, CSS & JavaScript"},
-    wp:     {label:"WordPress website", once:0, month:150, pts:35, note:"no setup fee, 12-month minimum"},
-    woo:    {label:"WooCommerce store", once:0, month:199, pts:35, note:"no setup fee, 12-month minimum"}
+    none:   {label:"Existing website", once:0, month:0, pts:0},
+    one:    {label:"One-page website", once:199, month:0, pts:35, note:"hand-coded HTML, CSS & JavaScript"},
+    static: {label:"Static website, up to 7 pages", once:299, month:0, pts:35, note:"hand-coded HTML, CSS & JavaScript"},
+    wp:     {label:"WordPress website", once:0, month:150, pts:60, note:"no setup fee, 12-month minimum"},
+    woo:    {label:"WooCommerce store", once:0, month:199, pts:60, note:"no setup fee, 12-month minimum"}
   },
-  care: {label:"Hosting & care", once:0, month:99, pts:10},
-  seo: {
-    none:  {label:"No SEO for now", once:0, month:0, pts:0},
-    local: {label:"Local SEO Starter", once:0, month:99, pts:30, note:"3-month minimum"},
-    aeo:   {label:"SEO + AEO", once:0, month:149, pts:45, note:"from, 3-month minimum"}
+  care: {
+    none:  {label:"No maintenance for now", once:0, month:0, pts:0},
+    care:  {label:"Hosting & care", once:0, month:99, pts:25},
+    quote: {label:"Maintenance for my current website", once:0, month:0, pts:25}
   },
   extra: {
-    logo:   {label:"Logo & branding", pts:10},
-    social: {label:"Social media content", pts:10},
-    gbp:    {label:"Google Business Profile setup", pts:10}
+    mascot: {label:"Mascot or character", pts:10},
+    icons:  {label:"Icon set", pts:10},
+    scene:  {label:"Scene, diagram or pattern", pts:10},
+    logo:   {label:"Logo & branding", pts:10}
   }
 };
 const LEVELS = [
-  [0,  "Invisible", "Customers can't find you yet. Pick a website to start."],
-  [20, "On the map", "You have a home online. Now help Google find it."],
-  [45, "Getting found", "Nice. Google can see you. Add SEO to climb the results."],
-  [70, "Local favourite", "You'll show up when Ottawa searches for what you do."],
-  [90, "Search superstar", "Google, Maps and AI assistants all know your name."]
+  [0,  "Blank canvas", "Pick a website, or choose a plan for the one you have."],
+  [10, "First strokes", "Good start. Maintenance keeps a website safe and current."],
+  [35, "Taking shape", "Add maintenance or artwork to finish the picture."],
+  [60, "Looking good", "A website that is looked after. Artwork makes it yours."],
+  [90, "Masterpiece", "A cared-for website with artwork nobody else has."]
 ];
 
 function state(){
   const site = ($('input[name="pcSite"]:checked') || {}).value || "none";
-  const seo = ($('input[name="pcSeo"]:checked') || {}).value || "none";
-  const oneTime = site === "one" || site === "static";
-  const careBox = $("#pcCare");
-  careBox.disabled = !oneTime;
-  if(!oneTime) careBox.checked = false;
-  $("#pcCareWrap").classList.toggle("is-off", !oneTime);
-  const care = careBox.checked;
+  const managed = site === "wp" || site === "woo";
+  const off = {none: managed, care: managed || site === "none", quote: site !== "none"};
+  $$('input[name="pcCare"]').forEach(i => { i.disabled = off[i.value]; });
+  if($('input[name="pcCare"]:checked').disabled || managed) $('input[name="pcCare"][value="none"]').checked = true;
+  $("#pcCareNote").hidden = !managed;
+  const care = ($('input[name="pcCare"]:checked') || {}).value || "none";
   const extras = $$('input[name="pcExtra"]:checked').map(i => i.value);
-  return {site, seo, care, extras};
+  return {site, care, extras};
 }
 function totals(s){
-  const site = OPT.site[s.site], seo = OPT.seo[s.seo];
+  const site = OPT.site[s.site], care = OPT.care[s.care];
   const once = site.once;
-  const month = site.month + seo.month + (s.care ? OPT.care.month : 0);
-  let pts = site.pts + seo.pts + (s.care ? OPT.care.pts : 0) + s.extras.length * 10;
+  const month = site.month + care.month;
+  let pts = site.pts + care.pts + s.extras.length * 10;
   pts = Math.min(100, pts);
   return {once, month, year: once + month * 12, pts};
 }
@@ -66,9 +65,8 @@ function lines(s, t){
   const out = [];
   const site = OPT.site[s.site];
   if(s.site !== "none") out.push(`${site.label}: ${site.once ? money(site.once) + " one-time" : money(site.month) + "/month"}${site.note ? " (" + site.note + ")" : ""}`);
-  if(s.care) out.push(`${OPT.care.label}: ${money(OPT.care.month)}/month`);
-  if(s.seo !== "none"){ const o = OPT.seo[s.seo]; out.push(`${o.label}: ${money(o.month)}/month (${o.note})`); }
-  s.extras.forEach(e => out.push(`${OPT.extra[e].label}: custom quote`));
+  if(s.care !== "none") out.push(`${OPT.care[s.care].label}: ${s.care === "quote" ? "custom quote" : money(OPT.care[s.care].month) + "/month"}`);
+  s.extras.forEach(e => out.push(`${OPT.extra[e].label}: ${e === "logo" && s.site !== "none" ? "logo free with your website" : "custom quote"}`));
   return out;
 }
 let lastLevel = -1;
@@ -105,7 +103,7 @@ function noteText(){
     `Pay today: ${money(t.once)}`,
     `Monthly: ${money(t.month)}`,
     `First-year total: ${money(t.year)}`,
-    `Visibility score: ${t.pts}/100`,
+    `Website readiness: ${t.pts}/100`,
     "", "MY NOTES", ($("#pcNotes").value.trim() || "(no notes)"), "",
     "Prices in CAD, before tax. Custom design and later changes are quoted separately.",
     "Pixel and Brush · (613) 519-3706 · sm@pixelandbrush.com · pixelandbrush.com"
