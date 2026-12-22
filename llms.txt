@@ -50,6 +50,7 @@ Published at https://pixelandbrush.com/pricing. All prices in Canadian dollars; 
 
 - [Home](https://pixelandbrush.com/): Overview, package builder and general FAQ.
 - [About](https://pixelandbrush.com/about): Who Pixel and Brush is and how the studio works.
+- [Privacy](https://pixelandbrush.com/privacy): What the website collects and how to opt out.
 - [Contact](https://pixelandbrush.com/contact): Phone, WhatsApp, email and Instagram.
 
 ## Free tools

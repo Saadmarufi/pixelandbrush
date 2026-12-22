@@ -449,3 +449,13 @@ body > footer > .wrap::after{background:none;color:#FFFFFF;-webkit-text-fill-col
 .price-list a,.price-note a,.check a{text-decoration:underline;text-underline-offset:3px}
 .mega-side a.mega-more{color:#fff!important;text-decoration:underline;text-decoration-color:var(--amber);text-underline-offset:5px}
 .price-grid + .price-note{margin-top:var(--sp-300)}
+
+/* ---------- privacy page ---------- */
+.legal{max-width:720px;font-size:1.0625rem;line-height:1.75rem;color:var(--tx-2)}
+.legal h2{font-size:1.5rem;line-height:2rem;font-weight:600;color:var(--tx);margin:var(--sp-600) 0 var(--sp-100);scroll-margin-top:120px}
+.legal h2:first-child{margin-top:0}
+.legal p{margin:0 0 var(--sp-200)}
+.legal ul{margin:0 0 var(--sp-200);padding-left:1.25rem;list-style:disc;display:grid;gap:var(--sp-100)}
+.legal strong{color:var(--tx);font-weight:600}
+.legal a{color:var(--tx);text-decoration:underline;text-decoration-color:var(--amber);text-underline-offset:4px}
+.foot a{text-decoration:underline;text-underline-offset:3px}
