@@ -56,12 +56,14 @@ const launch = $(".pixi-launch"), panel = $(".pixi-panel"), log = $(".pixi-log")
 
 /* ---------- helpers ---------- */
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Our page links never show ".html": "pricing.html" and "https://pixelandbrush.com/pricing.html" become clean URLs.
+const cleanUrl = u => u.replace(/^(https:\/\/pixelandbrush\.com\/|\/)?([a-z0-9-]+)\.html(?=[#?]|$)/i, (m, base, page) => (base || "/") + (page === "index" ? "" : page));
 // Minimal, safe formatting: escape everything, then allow **bold**, links to our own site/WhatsApp/tel/mailto, and line breaks.
 function format(text){
   let h = esc(text);
   h = h.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
-  h = h.replace(/\[([^\]]+)\]\(((?:https:\/\/(?:pixelandbrush\.com|wa\.me)\/|tel:|mailto:|[a-z0-9-]+\.html)[^)\s]*)\)/gi,
-    (m, label, url) => `<a href="${url}"${/^https:\/\/wa\.me/.test(url) ? ' target="_blank" rel="noopener"' : ""}>${label}</a>`);
+  h = h.replace(/\[([^\]]+)\]\(((?:https:\/\/(?:pixelandbrush\.com|wa\.me)\/|tel:|mailto:|\/(?!\/)|[a-z0-9-]+\.html)[^)\s]*)\)/gi,
+    (m, label, url) => `<a href="${cleanUrl(url)}"${/^https:\/\/wa\.me/.test(url) ? ' target="_blank" rel="noopener"' : ""}>${label}</a>`);
   return h.replace(/\n/g, "<br>");
 }
 
@@ -122,9 +124,9 @@ const HUMAN = /\b(human|person|agent|real|someone|talk to|speak to|representativ
 
 function linkFor(e){
   if(!e || !e.link) return null;
-  const labels = {"pricing.html":"See pricing","contact.html":"Contact us","web-design.html":"Web design","seo-aeo.html":"SEO & AEO","social-media-content.html":"Social media content","logo-branding.html":"Logo & branding","about.html":"About us","blog.html":"Read the blog","website-planner.html":"Plan your website","index.html#services":"Our services"};
-  // Point homepage links at "/" so the non-canonical /index.html gets no internal links.
-  const href = e.link.replace(/^index\.html(?=#|$)/, "/");
+  const labels = {"pricing":"See pricing","contact":"Contact us","web-design":"Web design","seo-aeo":"SEO & AEO","social-media-content":"Social media content","logo-branding":"Logo & branding","about":"About us","blog":"Read the blog","website-planner":"Plan your website","#services":"Our services"};
+  // Links in the knowledge base are page names without ".html" ("pricing", "#services").
+  const href = "/" + e.link;
   return {href, label: labels[e.link] || "Learn more"};
 }
 
