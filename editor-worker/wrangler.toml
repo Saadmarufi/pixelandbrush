@@ -1,0 +1,7 @@
+name = "pb-editor"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Secrets (never put them in this file or in the website code):
+#   ADMIN_PASSWORD   the editor password, 14 characters or more
+#   GITHUB_TOKEN     fine-grained token, this repository only, Contents: Read and write
