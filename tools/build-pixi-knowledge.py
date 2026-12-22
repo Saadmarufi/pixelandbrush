@@ -27,30 +27,35 @@ FACTS = {
 # Hand-written entries for questions that no page FAQ covers directly.
 # k = extra keywords that help the instant (offline) matcher.
 EXTRA = [
-    {"q": "What are your business hours?", "a": "Pixel and Brush is open Monday to Friday, 8:00 am to 6:00 pm Eastern Time. You can send a WhatsApp message any time and we'll reply during business hours.", "k": ["hours", "open", "opening", "closed", "time", "weekend", "saturday", "sunday"], "link": "contact.html"},
-    {"q": "How can I contact Pixel and Brush?", "a": "Call (613) 519-3706, message us on WhatsApp at (613) 519-3706, or email sm@pixelandbrush.com. Quotes are free and there's no pressure.", "k": ["contact", "phone", "call", "email", "whatsapp", "reach", "talk", "number"], "link": "contact.html"},
-    {"q": "Where are you located?", "a": "Pixel and Brush is based in Ottawa, Ontario, and serves Ottawa, Kanata, Orléans, Nepean, Barrhaven and Gatineau. We also work remotely with clients across Canada.", "k": ["location", "located", "where", "address", "office", "ottawa", "kanata", "orleans", "nepean", "barrhaven", "gatineau"], "link": "about.html"},
-    {"q": "What services do you offer?", "a": "Pixel and Brush offers web design (static, WordPress, WooCommerce, Shopify and Odoo), Google SEO and AEO (getting found on Google and AI assistants), social media content, and logo and branding.", "k": ["services", "offer", "do", "provide", "help"], "link": "index.html#services"},
-    {"q": "How much does a website cost?", "a": "A one-page website starts at $249 one-time and a static website with up to 5 pages starts at $449. A WordPress website is $119/month plus $349 setup (12-month minimum), and a WooCommerce online store is $229/month plus $699 setup. All prices are in Canadian dollars.", "k": ["price", "prices", "pricing", "cost", "costs", "much", "cheap", "budget", "website", "quote", "rate", "rates"], "link": "pricing.html"},
-    {"q": "How much is a one-page website?", "a": "A one-page website starts at $249 one-time. It's mobile-friendly, includes call, WhatsApp and contact buttons, and SEO basics. Optional hosting and care is $10/month.", "k": ["one", "page", "landing", "single", "price", "cost"], "link": "pricing.html"},
-    {"q": "How much is a static website?", "a": "A static website with up to 5 pages starts at $449 one-time. It's fast, secure and mobile-friendly with SEO basics included. Optional hosting and care is $10/month.", "k": ["static", "html", "five", "pages", "small", "price", "cost"], "link": "pricing.html"},
-    {"q": "How much is a WordPress website?", "a": "A WordPress website is $119/month plus a $349 setup fee, with a 12-month minimum. It includes up to 7 pages, hosting, SSL, backups, updates and 1 hour of edits every month.", "k": ["wordpress", "wp", "monthly", "price", "cost", "plan"], "link": "pricing.html"},
-    {"q": "How much is an online store?", "a": "A WooCommerce online store is $229/month plus a $699 setup fee, with a 12-month minimum. It includes up to 25 products, payments, shipping and tax setup, and 2 hours of edits every month. Shopify stores start from $1,490.", "k": ["store", "shop", "ecommerce", "e-commerce", "woocommerce", "online", "sell", "products", "price", "cost"], "link": "pricing.html"},
-    {"q": "Do you work with Shopify?", "a": "Yes. Shopify customization starts from $395 and a new Shopify store starts from $1,490. You always own your Shopify account.", "k": ["shopify", "theme", "store", "price", "cost"], "link": "pricing.html"},
-    {"q": "Do you set up Odoo?", "a": "Yes. Odoo Starter setup starts from $1,490 for the Odoo website and core business apps, scoped to your workflow. Larger Odoo projects get a clear fixed quote before we start.", "k": ["odoo", "erp", "inventory", "accounting", "crm"], "link": "pricing.html"},
-    {"q": "How much does SEO cost?", "a": "Local SEO Starter is $249/month (Google Business Profile optimisation, local citations, review strategy and a monthly report). Full SEO + AEO starts from $449/month and adds on-page SEO, FAQs, schema and AEO for ChatGPT, Gemini and AI Overviews. Both have a 3-month minimum.", "k": ["seo", "aeo", "price", "cost", "google", "ranking", "rank", "monthly", "local"], "link": "pricing.html"},
-    {"q": "What is your hourly rate?", "a": "Extra work outside a plan is $85/hour, or $300 for a prepaid block of 4 hours. We always give you an estimate before starting.", "k": ["hourly", "hour", "rate", "extra", "changes", "edits"], "link": "pricing.html"},
-    {"q": "Do I own my website?", "a": "Yes. Your domain is registered in your name and you own your content. On monthly WordPress plans you can buy the site outright for $490 after 12 months, or for free after 24 months.", "k": ["own", "ownership", "buyout", "buy", "cancel", "domain", "mine"], "link": "pricing.html"},
-    {"q": "Do you design logos?", "a": "Yes. Pixel and Brush designs logos and full brand identities. You can also sketch your idea with our free logo maker and send it to us.", "k": ["logo", "logos", "brand", "branding", "identity", "design"], "link": "logo-branding.html"},
-    {"q": "Do you create social media content?", "a": "Yes. We plan and produce Reels, carousels, posts and stories for Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts, with captions, hashtags and a monthly content calendar.", "k": ["social", "media", "instagram", "facebook", "tiktok", "reels", "posts", "content", "linkedin"], "link": "social-media-content.html"},
-    {"q": "What free tools do you have?", "a": "We have three free tools: a Website Planner that sketches your site and gives you a quote, a Website Editor to edit an HTML site without coding, and a Logo Maker to sketch a logo idea.", "k": ["free", "tools", "planner", "editor", "maker", "tool"], "link": "website-planner.html"},
-    {"q": "Do you have a blog?", "a": "Yes. Our blog has plain-English guides on web design, SEO, AEO, social media and branding for Ottawa small businesses.", "k": ["blog", "articles", "guides", "tips", "read"], "link": "blog.html"},
-    {"q": "Are taxes included in the price?", "a": "All prices are in Canadian dollars. Any applicable sales tax is shown separately on your invoice.", "k": ["tax", "taxes", "hst", "gst", "included"], "link": "pricing.html"},
+    {"q": "What are your business hours?", "a": "Pixel and Brush is open Monday to Friday, 8:00 am to 6:00 pm Eastern Time. You can send a WhatsApp message any time and we'll reply during business hours.", "k": ["hours", "open", "opening", "closed", "time", "weekend", "saturday", "sunday"], "link": "contact"},
+    {"q": "How can I contact Pixel and Brush?", "a": "Call (613) 519-3706, message us on WhatsApp at (613) 519-3706, or email sm@pixelandbrush.com. Quotes are free and there's no pressure.", "k": ["contact", "phone", "call", "email", "whatsapp", "reach", "talk", "number"], "link": "contact"},
+    {"q": "Where are you located?", "a": "Pixel and Brush is based in Ottawa, Ontario, and serves Ottawa, Kanata, Orléans, Nepean, Barrhaven and Gatineau. We also work remotely with clients across Canada.", "k": ["location", "located", "where", "address", "office", "ottawa", "kanata", "orleans", "nepean", "barrhaven", "gatineau"], "link": "about"},
+    {"q": "What services do you offer?", "a": "Pixel and Brush offers web design (static, WordPress, WooCommerce, Shopify and Odoo), Google SEO and AEO (getting found on Google and AI assistants), social media content, and logo and branding.", "k": ["services", "offer", "do", "provide", "help"], "link": "#services"},
+    {"q": "How much does a website cost?", "a": "A one-page website starts at $249 one-time and a static website with up to 5 pages starts at $449. A WordPress website is $119/month plus $349 setup (12-month minimum), and a WooCommerce online store is $229/month plus $699 setup. All prices are in Canadian dollars.", "k": ["price", "prices", "pricing", "cost", "costs", "much", "cheap", "budget", "website", "quote", "rate", "rates"], "link": "pricing"},
+    {"q": "How much is a one-page website?", "a": "A one-page website starts at $249 one-time. It's mobile-friendly, includes call, WhatsApp and contact buttons, and SEO basics. Optional hosting and care is $10/month.", "k": ["one", "page", "landing", "single", "price", "cost"], "link": "pricing"},
+    {"q": "How much is a static website?", "a": "A static website with up to 5 pages starts at $449 one-time. It's fast, secure and mobile-friendly with SEO basics included. Optional hosting and care is $10/month.", "k": ["static", "html", "five", "pages", "small", "price", "cost"], "link": "pricing"},
+    {"q": "How much is a WordPress website?", "a": "A WordPress website is $119/month plus a $349 setup fee, with a 12-month minimum. It includes up to 7 pages, hosting, SSL, backups, updates and 1 hour of edits every month.", "k": ["wordpress", "wp", "monthly", "price", "cost", "plan"], "link": "pricing"},
+    {"q": "How much is an online store?", "a": "A WooCommerce online store is $229/month plus a $699 setup fee, with a 12-month minimum. It includes up to 25 products, payments, shipping and tax setup, and 2 hours of edits every month. Shopify stores start from $1,490.", "k": ["store", "shop", "ecommerce", "e-commerce", "woocommerce", "online", "sell", "products", "price", "cost"], "link": "pricing"},
+    {"q": "Do you work with Shopify?", "a": "Yes. Shopify customization starts from $395 and a new Shopify store starts from $1,490. You always own your Shopify account.", "k": ["shopify", "theme", "store", "price", "cost"], "link": "pricing"},
+    {"q": "Do you set up Odoo?", "a": "Yes. Odoo Starter setup starts from $1,490 for the Odoo website and core business apps, scoped to your workflow. Larger Odoo projects get a clear fixed quote before we start.", "k": ["odoo", "erp", "inventory", "accounting", "crm"], "link": "pricing"},
+    {"q": "How much does SEO cost?", "a": "Local SEO Starter is $249/month (Google Business Profile optimisation, local citations, review strategy and a monthly report). Full SEO + AEO starts from $449/month and adds on-page SEO, FAQs, schema and AEO for ChatGPT, Gemini and AI Overviews. Both have a 3-month minimum.", "k": ["seo", "aeo", "price", "cost", "google", "ranking", "rank", "monthly", "local"], "link": "pricing"},
+    {"q": "What is your hourly rate?", "a": "Extra work outside a plan is $85/hour, or $300 for a prepaid block of 4 hours. We always give you an estimate before starting.", "k": ["hourly", "hour", "rate", "extra", "changes", "edits"], "link": "pricing"},
+    {"q": "Do I own my website?", "a": "Yes. Your domain is registered in your name and you own your content. On monthly WordPress plans you can buy the site outright for $490 after 12 months, or for free after 24 months.", "k": ["own", "ownership", "buyout", "buy", "cancel", "domain", "mine"], "link": "pricing"},
+    {"q": "Do you design logos?", "a": "Yes. Pixel and Brush designs logos and full brand identities. You can also sketch your idea with our free logo maker and send it to us.", "k": ["logo", "logos", "brand", "branding", "identity", "design"], "link": "logo-branding"},
+    {"q": "Do you create social media content?", "a": "Yes. We plan and produce Reels, carousels, posts and stories for Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts, with captions, hashtags and a monthly content calendar.", "k": ["social", "media", "instagram", "facebook", "tiktok", "reels", "posts", "content", "linkedin"], "link": "social-media-content"},
+    {"q": "What free tools do you have?", "a": "We have three free tools: a Website Planner that sketches your site and gives you a quote, a Website Editor to edit an HTML site without coding, and a Logo Maker to sketch a logo idea.", "k": ["free", "tools", "planner", "editor", "maker", "tool"], "link": "website-planner"},
+    {"q": "Do you have a blog?", "a": "Yes. Our blog has plain-English guides on web design, SEO, AEO, social media and branding for Ottawa small businesses.", "k": ["blog", "articles", "guides", "tips", "read"], "link": "blog"},
+    {"q": "Are taxes included in the price?", "a": "All prices are in Canadian dollars. Any applicable sales tax is shown separately on your invoice.", "k": ["tax", "taxes", "hst", "gst", "included"], "link": "pricing"},
 ]
 
 
+def link_for(path):
+    """Page link without .html: "pricing.html" -> "pricing", "index.html" -> ""."""
+    return "" if path == "index.html" else path[:-len(".html")]
+
+
 def page_url(path):
-    return SITE if path == "index.html" else SITE + path
+    return SITE + link_for(path)
 
 
 def faqs_from_pages():
@@ -71,7 +76,7 @@ def faqs_from_pages():
                     a = item.get("acceptedAnswer", {}).get("text", "").strip()
                     if q and a and q.lower() not in seen:
                         seen.add(q.lower())
-                        out.append({"q": q, "a": a, "k": [], "link": path})
+                        out.append({"q": q, "a": a, "k": [], "link": link_for(path)})
     return out
 
 
@@ -83,7 +88,7 @@ def blog_posts():
         desc = re.search(r'<meta name="description" content="([^"]*)"', html)
         if title:
             posts.append({"title": re.sub(r"<[^>]+>", "", title.group(1)).strip(),
-                          "summary": desc.group(1) if desc else "", "link": path})
+                          "summary": desc.group(1) if desc else "", "link": link_for(path)})
     return posts
 
 

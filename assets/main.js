@@ -1,4 +1,6 @@
 /* Pixel and Brush – shared site script */
+// Visitors arriving on an old ".html" address see the clean one ("/pricing.html" becomes "/pricing").
+if (/\.html$/.test(location.pathname) && location.protocol === "https:") history.replaceState(history.state, "", location.pathname.replace(/(index)?\.html$/, "") + location.search + location.hash);
 const PHONE = "+16135193706";               // Call now
 const PHONE_DISPLAY = "(613) 519-3706";
 const WHATSAPP_ID = "16135193706";        // WhatsApp number in international format, digits only (wa.me needs a phone number).
@@ -26,7 +28,7 @@ if (menuBtn && links) {
   // the menu ends in one clear action (shown only in the mobile menu)
   if (!links.querySelector(".menu-cta")) {
     const cta = document.createElement("a");
-    cta.className = "btn btn-grad menu-cta"; cta.href = "contact.html#quote"; cta.textContent = "Get a free quote";
+    cta.className = "btn btn-grad menu-cta"; cta.href = "/contact#quote"; cta.textContent = "Get a free quote";
     links.appendChild(cta);
   }
   menuBtn.addEventListener("click", e => setMenu(!links.classList.contains("open"), e.detail === 0));
@@ -165,7 +167,7 @@ if (blogItems.length) {
   document.body.classList.add("has-dock");
   dock.querySelector("[data-open-pixi]").addEventListener("click", e => {
     if (window.PixiOpen) window.PixiOpen(e.currentTarget);
-    else { const l = document.querySelector(".pixi-launch"); if (l) l.click(); else location.href = "contact.html"; }
+    else { const l = document.querySelector(".pixi-launch"); if (l) l.click(); else location.href = "/contact"; }
   });
   // a page without the #wa symbol still gets a WhatsApp glyph
   if (!document.getElementById("wa")) dock.querySelector(".wa-ic").outerHTML = "";

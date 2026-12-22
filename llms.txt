@@ -18,22 +18,22 @@ Key facts:
 
 ## Services
 
-- [Web Design](https://pixelandbrush.com/web-design.html): Custom, mobile-first websites, landing pages and e-commerce stores in Ottawa. Includes UI/UX design, speed and Core Web Vitals optimisation, SEO-ready structure (headings, meta tags, schema, sitemap), accessibility and easy self-editing. Landing page: 1 to 2 weeks; full business website: 3 to 5 weeks.
-- [Google SEO & AEO](https://pixelandbrush.com/seo-aeo.html): Ranking on Google and Google Maps plus getting recommended by ChatGPT, Gemini, Perplexity and Google AI Overviews. Includes keyword research, technical SEO, local SEO and Google Business Profile, schema markup, answer-first content and monthly plain-language reports. White-hat only; no ranking guarantees.
-- [Social Media Content](https://pixelandbrush.com/social-media-content.html): Reels, carousels, posts and stories for Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts, with captions, hashtags and a monthly content calendar. Ready to post, or scheduled for the client.
-- [Logo & Branding](https://pixelandbrush.com/logo-branding.html): Custom logo design, logo variations, colour palette and typography, brand guidelines, social media kit and stationery. Client owns the final logo and all rights. Logo: 1 to 2 weeks; full brand identity: 2 to 4 weeks.
+- [Web Design](https://pixelandbrush.com/web-design): Custom, mobile-first websites, landing pages and e-commerce stores in Ottawa. Includes UI/UX design, speed and Core Web Vitals optimisation, SEO-ready structure (headings, meta tags, schema, sitemap), accessibility and easy self-editing. Landing page: 1 to 2 weeks; full business website: 3 to 5 weeks.
+- [Google SEO & AEO](https://pixelandbrush.com/seo-aeo): Ranking on Google and Google Maps plus getting recommended by ChatGPT, Gemini, Perplexity and Google AI Overviews. Includes keyword research, technical SEO, local SEO and Google Business Profile, schema markup, answer-first content and monthly plain-language reports. White-hat only; no ranking guarantees.
+- [Social Media Content](https://pixelandbrush.com/social-media-content): Reels, carousels, posts and stories for Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts, with captions, hashtags and a monthly content calendar. Ready to post, or scheduled for the client.
+- [Logo & Branding](https://pixelandbrush.com/logo-branding): Custom logo design, logo variations, colour palette and typography, brand guidelines, social media kit and stationery. Client owns the final logo and all rights. Logo: 1 to 2 weeks; full brand identity: 2 to 4 weeks.
 
 ## Company
 
-- [About](https://pixelandbrush.com/about.html): Who Pixel and Brush is and how the studio works (easy to reach, transparent quotes, agreed deadlines, built for AI-era search).
-- [Contact](https://pixelandbrush.com/contact.html): Phone, WhatsApp, email, Instagram and service area.
+- [About](https://pixelandbrush.com/about): Who Pixel and Brush is and how the studio works (easy to reach, transparent quotes, agreed deadlines, built for AI-era search).
+- [Contact](https://pixelandbrush.com/contact): Phone, WhatsApp, email, Instagram and service area.
 - [Home](https://pixelandbrush.com/): Overview of all four services, the four-stage process (Discover, Design, Build & launch, Grow) and general FAQ.
 
 ## Free tools
 
-- [Website Planner](https://pixelandbrush.com/website-planner.html): Plan a new website in 5 steps with a live preview and send the plan for a free quote.
-- [Website Editor](https://pixelandbrush.com/website-editor.html): Upload website HTML, CSS and JavaScript, edit it visually without coding, then download the code.
-- [Logo Maker](https://pixelandbrush.com/logo-maker.html): Sketch a logo idea with a brush, shapes and text; download a PNG or send it to Pixel and Brush.
+- [Website Planner](https://pixelandbrush.com/website-planner): Plan a new website in 5 steps with a live preview and send the plan for a free quote.
+- [Website Editor](https://pixelandbrush.com/website-editor): Upload website HTML, CSS and JavaScript, edit it visually without coding, then download the code.
+- [Logo Maker](https://pixelandbrush.com/logo-maker): Sketch a logo idea with a brush, shapes and text; download a PNG or send it to Pixel and Brush.
 
 ## Optional
 
@@ -42,7 +42,7 @@ Key facts:
 
 ## Pricing
 
-Published at https://pixelandbrush.com/pricing.html. All prices in Canadian dollars; any applicable sales tax is shown separately on invoices.
+Published at https://pixelandbrush.com/pricing. All prices in Canadian dollars; any applicable sales tax is shown separately on invoices.
 
 - One-page website: $199 one-time, hand-coded in HTML, CSS and JavaScript (optional hosting and care $99/month)
 - Static website (up to 7 pages): $299 one-time, hand-coded in HTML, CSS and JavaScript (optional hosting and care $99/month)
@@ -60,12 +60,12 @@ Published at https://pixelandbrush.com/pricing.html. All prices in Canadian doll
 
 ## Blog
 
-- [Blog](https://pixelandbrush.com/blog.html): Plain-English guides on web design, SEO, AEO, social media and branding for Ottawa small businesses.
-- [How Much Does a Website Cost in Ottawa? (2026 Guide)](https://pixelandbrush.com/blog-website-cost-ottawa.html): What does a website cost in Ottawa in 2026? Real prices, what drives cost, one-time vs monthly plans, and hidden costs to watch for.
-- [How Much Does a Logo Cost? What Small Businesses Should Expect](https://pixelandbrush.com/blog-logo-design-cost.html): How much does a logo cost? What drives logo pricing, DIY vs freelancer vs studio, and the files every small business should receive.
-- [What Is AEO? How to Get Your Business Recommended by AI Search](https://pixelandbrush.com/blog-what-is-aeo.html): AEO (answer engine optimisation) helps ChatGPT, Gemini, Perplexity and Google AI Overviews recommend your business. Here is what it is and how to start.
-- [Local SEO Checklist for Ottawa Small Businesses](https://pixelandbrush.com/blog-ottawa-local-seo-checklist.html): A practical local SEO checklist for Ottawa businesses: Google Business Profile, reviews, citations and website fixes that help you show up on Google Maps.
-- [7 Signs Your Small Business Website Needs a Redesign](https://pixelandbrush.com/blog-signs-website-needs-redesign.html): Is your website costing you customers? Seven clear signs a small business website needs a redesign, from slow loading to a poor mobile layout.
-- [Reels, Carousels or Stories? What Local Businesses Should Post](https://pixelandbrush.com/blog-instagram-reels-carousels-stories.html): Reels, carousels, posts or stories? A simple guide for local businesses on which Instagram format to use, what each is best for, and how to plan content.
-- [How to Set Up Your Google Business Profile, Step by Step](https://pixelandbrush.com/blog-google-business-profile-setup.html): A step-by-step guide to setting up and optimising your Google Business Profile so your Ottawa business shows up on Google Search and Google Maps.
-- [What Makes a Good Logo? 6 Principles for Small Businesses](https://pixelandbrush.com/blog-what-makes-a-good-logo.html): What makes a good logo? Six practical principles for small businesses, from simplicity and legibility to colour and the files to get from your designer.
+- [Blog](https://pixelandbrush.com/blog): Plain-English guides on web design, SEO, AEO, social media and branding for Ottawa small businesses.
+- [How Much Does a Website Cost in Ottawa? (2026 Guide)](https://pixelandbrush.com/blog-website-cost-ottawa): What does a website cost in Ottawa in 2026? Real prices, what drives cost, one-time vs monthly plans, and hidden costs to watch for.
+- [How Much Does a Logo Cost? What Small Businesses Should Expect](https://pixelandbrush.com/blog-logo-design-cost): How much does a logo cost? What drives logo pricing, DIY vs freelancer vs studio, and the files every small business should receive.
+- [What Is AEO? How to Get Your Business Recommended by AI Search](https://pixelandbrush.com/blog-what-is-aeo): AEO (answer engine optimisation) helps ChatGPT, Gemini, Perplexity and Google AI Overviews recommend your business. Here is what it is and how to start.
+- [Local SEO Checklist for Ottawa Small Businesses](https://pixelandbrush.com/blog-ottawa-local-seo-checklist): A practical local SEO checklist for Ottawa businesses: Google Business Profile, reviews, citations and website fixes that help you show up on Google Maps.
+- [7 Signs Your Small Business Website Needs a Redesign](https://pixelandbrush.com/blog-signs-website-needs-redesign): Is your website costing you customers? Seven clear signs a small business website needs a redesign, from slow loading to a poor mobile layout.
+- [Reels, Carousels or Stories? What Local Businesses Should Post](https://pixelandbrush.com/blog-instagram-reels-carousels-stories): Reels, carousels, posts or stories? A simple guide for local businesses on which Instagram format to use, what each is best for, and how to plan content.
+- [How to Set Up Your Google Business Profile, Step by Step](https://pixelandbrush.com/blog-google-business-profile-setup): A step-by-step guide to setting up and optimising your Google Business Profile so your Ottawa business shows up on Google Search and Google Maps.
+- [What Makes a Good Logo? 6 Principles for Small Businesses](https://pixelandbrush.com/blog-what-makes-a-good-logo): What makes a good logo? Six practical principles for small businesses, from simplicity and legibility to colour and the files to get from your designer.

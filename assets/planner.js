@@ -6,7 +6,7 @@ const WA_ID = "16135193706";
 const EMAIL = "sm@pixelandbrush.com";
 const CC = "marufi.saad@gmail.com";           // also gets every plan
 const FORM_URL = "https://formsubmit.co/ajax/" + EMAIL; // free email service: formsubmit.co
-const PAGE_URL = "https://pixelandbrush.com/website-planner.html";
+const PAGE_URL = "https://pixelandbrush.com/website-planner";
 const STORE = "pb-website-plan-v1";
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
