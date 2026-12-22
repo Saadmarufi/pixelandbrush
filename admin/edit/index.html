@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edit website | Pixel and Brush</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="editor.css?v=1">
+</head><body>
+<section id="login"><form id="loginForm">
+  <h1>Edit website</h1><p class="muted">Pixel and Brush · private</p>
+  <label for="pw">Password</label>
+  <input id="pw" type="password" autocomplete="current-password" required>
+  <button class="btn" type="submit" id="loginBtn">Log in</button>
+  <p class="err" id="loginErr" role="alert"></p>
+</form></section>
+
+<div id="app" hidden>
+  <header class="bar">
+    <label class="pick"><span class="sr">Page</span><select id="page"></select></label>
+    <div class="grp" role="group" aria-label="Preview size">
+      <button type="button" id="desk" aria-pressed="true">Desktop</button><button type="button" id="phone" aria-pressed="false">Phone</button>
+    </div>
+    <div class="grp"><button type="button" id="undo" disabled>Undo</button><button type="button" id="redo" disabled>Redo</button></div>
+    <span id="state" class="muted" role="status"></span>
+    <span class="sp"></span>
+    <button type="button" class="btn ghost" id="histBtn">Older versions</button>
+    <a class="btn ghost" href="/admin/">Analytics</a>
+    <button type="button" class="btn ghost" id="logout">Log out</button>
+    <button type="button" class="btn" id="publish" disabled>Publish</button>
+  </header>
+  <div class="work">
+    <div class="stage" id="stage"><iframe id="view" title="Page preview" sandbox="allow-same-origin"></iframe></div>
+    <aside class="side" id="side" aria-label="Editing tools"></aside>
+  </div>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="file" accept="image/*" hidden multiple>
+<script src="editor.js?v=1"></script>
+</body></html>

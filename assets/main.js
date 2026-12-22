@@ -177,3 +177,39 @@ if (blogItems.length) {
     if (!es[0].isIntersecting) { dock.classList.add("show"); o.disconnect(); }
   }).observe(hero);
 })();
+
+// ---------- sliders and scrolling text added with the website editor (/admin/edit) ----------
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.querySelectorAll(".pbx-slider").forEach(s => {
+  const track = s.querySelector(".pbx-track"), n = track ? track.children.length : 0;
+  if (n < 2) return;
+  const ctl = document.createElement("div"); ctl.className = "pbx-ctl";
+  ctl.innerHTML = '<button type="button" aria-label="Previous slide">&#8592;</button><span></span><button type="button" aria-label="Next slide">&#8594;</button>';
+  const [prev, next] = ctl.querySelectorAll("button"), num = ctl.querySelector("span");
+  const at = () => Math.round(track.scrollLeft / track.clientWidth);
+  const show = () => { num.textContent = (at() + 1) + " / " + n; };
+  const go = i => track.scrollTo({left: ((i + n) % n) * track.clientWidth, behavior: calm ? "auto" : "smooth"});
+  prev.onclick = () => { stop(); go(at() - 1); }; next.onclick = () => { stop(); go(at() + 1); };
+  track.addEventListener("scroll", show, {passive: true}); show();
+  s.appendChild(ctl);
+  const secs = Number(s.dataset.autoplay) || 0;
+  let playing = secs > 0 && !calm, hold = false, pause;
+  const label = () => { pause.textContent = playing ? "Pause" : "Play"; };
+  function stop(){ playing = false; if (pause) label(); }
+  if (playing) {
+    pause = document.createElement("button"); pause.type = "button"; pause.style.padding = "0 16px";
+    pause.onclick = () => { playing = !playing; label(); }; label(); ctl.appendChild(pause);
+    s.addEventListener("mouseenter", () => hold = true); s.addEventListener("mouseleave", () => hold = false);
+    s.addEventListener("focusin", () => hold = true); s.addEventListener("focusout", () => hold = false);
+    track.addEventListener("touchstart", stop, {passive: true});
+    setInterval(() => { if (playing && !hold && !document.hidden) go(at() + 1); }, Math.max(3, secs) * 1000);
+  }
+});
+document.querySelectorAll(".pbx-marquee").forEach(m => {
+  const p = m.querySelector("p"); if (!p) return;
+  if (calm) { m.style.whiteSpace = "normal"; return; }
+  const w = p.offsetWidth; if (!w) return;
+  for (let i = 0; i < Math.ceil(m.clientWidth / w); i++) { const c = p.cloneNode(true); c.setAttribute("aria-hidden", "true"); m.appendChild(c); }
+  m.style.setProperty("--pbx-t", Math.max(8, w / 70) + "s"); m.classList.add("go");
+  m.addEventListener("click", () => m.classList.toggle("stop"));
+});
