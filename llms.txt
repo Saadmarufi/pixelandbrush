@@ -1,62 +1,74 @@
 # Pixel and Brush
 
-> Pixel and Brush is a digital studio based in Ottawa, Ontario, Canada, offering four services: custom web design, Google SEO and AEO (answer engine optimisation), social media content creation, and logo and branding. It serves businesses in Ottawa and the surrounding area (Kanata, Orléans, Nepean, Barrhaven, Gatineau), across Canada, and internationally. Phone: (613) 519-3706.
+> Pixel and Brush is a web design and illustration studio based in Ottawa, Ontario, Canada. It builds custom websites, draws vector illustrations, designs logos and maintains websites for businesses in Ottawa, Toronto, Montreal, the rest of Ontario and across Canada. Phone: (613) 519-3706.
 
 Key facts:
 
 - Name: Pixel and Brush (website: pixelandbrush.com)
-- Type: digital studio / web design and marketing agency
+- Type: web design and illustration studio
 - Location: Ottawa, Ontario, Canada (service-area business; no public street address listed)
-- Phone: (613) 519-3706 (+1 613 519 3706)
-- WhatsApp: (613) 519-3706 (https://wa.me/16135193706)
+- Service areas: Ottawa, Toronto, Montreal, Ontario, Canada (remote work by phone, WhatsApp and video call)
+- Phone and WhatsApp: (613) 519-3706 (+1 613 519 3706, https://wa.me/16135193706)
 - Email: sm@pixelandbrush.com
 - Hours: Monday to Friday, 8:00 am to 6:00 pm Eastern Time
 - Instagram: @pixel.andbrush (https://www.instagram.com/pixel.andbrush)
-- Language: English
+- Language: English (bilingual French and English websites can be built when the client supplies the French text)
 - Quotes: free and fixed; request by phone, WhatsApp or email. Typical reply within a few hours.
-- Positioning: web design, SEO/AEO, social content and branding planned as one system under one roof, so a business looks and sounds the same everywhere.
 
 ## Services
 
-- [Web Design](https://pixelandbrush.com/web-design): Custom, mobile-first websites, landing pages and e-commerce stores in Ottawa. Includes UI/UX design, speed and Core Web Vitals optimisation, SEO-ready structure (headings, meta tags, schema, sitemap), accessibility and easy self-editing. Landing page: 1 to 2 weeks; full business website: 3 to 5 weeks.
-- [Google SEO & AEO](https://pixelandbrush.com/seo-aeo): Ranking on Google and Google Maps plus getting recommended by ChatGPT, Gemini, Perplexity and Google AI Overviews. Includes keyword research, technical SEO, local SEO and Google Business Profile, schema markup, answer-first content and monthly plain-language reports. White-hat only; no ranking guarantees.
-- [Social Media Content](https://pixelandbrush.com/social-media-content): Reels, carousels, posts and stories for Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts, with captions, hashtags and a monthly content calendar. Ready to post, or scheduled for the client.
-- [Logo & Branding](https://pixelandbrush.com/logo-branding): Custom logo design, logo variations, colour palette and typography, brand guidelines, social media kit and stationery. Client owns the final logo and all rights. Logo: 1 to 2 weeks; full brand identity: 2 to 4 weeks.
+- [Web Design](https://pixelandbrush.com/web-design): Custom, mobile-first websites, landing pages and online stores with SEO basics included. Landing page: 1 to 2 weeks; full business website: 3 to 5 weeks.
+- [Illustration](https://pixelandbrush.com/illustration): Original mascots, characters, icon sets, scenes, diagrams, patterns and vector redraws. Delivered as AI, SVG, EPS and PDF vector files plus PNG and JPG. Priced by quote.
+- [Logo & Branding](https://pixelandbrush.com/logo-branding): Custom logos and brand identity. Logo design is free with any website package.
+- [Website Maintenance](https://pixelandbrush.com/website-maintenance): Monthly plans with hosting, SSL, daily backups, updates, monitoring and edits, from $79 a month.
 
-## Company
+## Service areas
 
-- [About](https://pixelandbrush.com/about): Who Pixel and Brush is and how the studio works (easy to reach, transparent quotes, agreed deadlines, built for AI-era search).
-- [Contact](https://pixelandbrush.com/contact): Phone, WhatsApp, email, Instagram and service area.
-- [Home](https://pixelandbrush.com/): Overview of all four services, the four-stage process (Discover, Design, Build & launch, Grow) and general FAQ.
-
-## Free tools
-
-- [Website Planner](https://pixelandbrush.com/website-planner): Plan a new website in 5 steps with a live preview and send the plan for a free quote.
-- [Website Editor](https://pixelandbrush.com/website-editor): Upload website HTML, CSS and JavaScript, edit it visually without coding, then download the code.
-- [Logo Maker](https://pixelandbrush.com/logo-maker): Sketch a logo idea with a brush, shapes and text; download a PNG or send it to Pixel and Brush.
-
-## Optional
-
-- [Full text for AI systems](https://pixelandbrush.com/llms-full.txt): All service details and FAQ answers in one Markdown file.
-- [Sitemap](https://pixelandbrush.com/sitemap.xml)
+- [Areas we serve](https://pixelandbrush.com/service-areas): Overview of all areas.
+- [Web design Ottawa](https://pixelandbrush.com/web-design): Home base, including Kanata, Orléans, Nepean, Barrhaven and Gatineau.
+- [Web design Toronto](https://pixelandbrush.com/web-design-toronto): Toronto and the GTA, served remotely from Ottawa.
+- [Web design Montreal](https://pixelandbrush.com/web-design-montreal): Websites planned for French and English.
+- [Web design Ontario](https://pixelandbrush.com/web-design-ontario): Small businesses in every Ontario city and town.
 
 ## Pricing
 
 Published at https://pixelandbrush.com/pricing. All prices in Canadian dollars; any applicable sales tax is shown separately on invoices.
 
-- One-page website: $199 one-time, hand-coded in HTML, CSS and JavaScript (optional hosting and care $99/month)
-- Static website (up to 7 pages): $299 one-time, hand-coded in HTML, CSS and JavaScript (optional hosting and care $99/month)
+- One-page website: $199 one-time
+- Static website (up to 7 pages): $299 one-time
 - WordPress website: $150/month, no setup fee, 12-month minimum; up to 7 pages, hosting, SSL, backups, updates, 1 hour of edits per month
-- WooCommerce store: $199/month, no setup fee, 12-month minimum; up to 25 products, payments, shipping and tax setup, 2 hours of edits per month
+- WooCommerce store: $199/month, no setup fee, 12-month minimum; up to 25 products, 2 hours of edits per month
 - Shopify: customization from $395; new store from $1,490
-- Odoo Starter: from $1,490; larger Odoo projects by quote
-- One-page and static websites are a one-time payment for the build; later changes and custom design are billed separately
-- Offer: free logo design with any website package (one-page, static, WordPress or WooCommerce); final logo files in PNG, SVG and PDF; full brand identity quoted separately
-- Logo design and branding: custom quote, contact us
-- Local SEO Starter: $99/month, 3-month minimum
-- SEO + AEO: from $149/month, 3-month minimum
+- Odoo Starter: from $1,490; larger projects by quote
+- Offer: free logo design with any one-page, static, WordPress or WooCommerce website
+- Illustration, and branding beyond a logo: custom quote
 - Extra work outside a plan: $85/hour, or $300 for a prepaid 4-hour block
 - Ownership: domain registered in the client's name; WordPress sites can be bought outright for $490 after 12 months, or free after 24 months
+
+Maintenance plans:
+
+- Essential: $79/month. Hosting and SSL certificate; Daily backups; Software and plugin updates; Security and uptime monitoring; Broken link and contact form checks; Monthly plain-language report; Support by phone, WhatsApp and email
+- Plus: $139/month. Everything in Essential; 1 hour of edits every month; Updates tested on a copy of your site first; Monthly speed check
+- Premium: $397/month. Everything in Plus; 4 hours of website edits or illustration every month; Priority replies; Quarterly review call with suggestions
+
+## Company
+
+- [Home](https://pixelandbrush.com/): Overview, package builder and general FAQ.
+- [About](https://pixelandbrush.com/about): Who Pixel and Brush is and how the studio works.
+- [Contact](https://pixelandbrush.com/contact): Phone, WhatsApp, email and Instagram.
+
+## Free tools
+
+- [Website Planner](https://pixelandbrush.com/website-planner): Plan a website in 5 steps with a live preview.
+- [Website Editor](https://pixelandbrush.com/website-editor): Edit website HTML visually, then download the code.
+- [Logo Maker](https://pixelandbrush.com/logo-maker): Sketch a logo idea and download a PNG.
+- [File Converter](https://pixelandbrush.com/file-converter) and [File Compressor](https://pixelandbrush.com/file-compressor)
+
+## Optional
+
+- [Full text for AI systems](https://pixelandbrush.com/llms-full.txt)
+- [Sitemap](https://pixelandbrush.com/sitemap.xml)
+- Also available: [Google SEO & AEO](https://pixelandbrush.com/seo-aeo) from $99/month and [Social Media Content](https://pixelandbrush.com/social-media-content) by quote.
 
 ## Blog
 

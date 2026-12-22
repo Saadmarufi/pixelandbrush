@@ -42,7 +42,7 @@
   },
   {
    "q": "Where are you located?",
-   "a": "Pixel and Brush is based in Ottawa, Ontario, and serves Ottawa, Kanata, Orléans, Nepean, Barrhaven and Gatineau. We also work remotely with clients across Canada.",
+   "a": "Pixel and Brush is based in Ottawa, Ontario, and serves Ottawa, Toronto, Montreal and the rest of Ontario. We also work remotely with clients across Canada.",
    "k": [
     "location",
     "located",
@@ -60,7 +60,7 @@
   },
   {
    "q": "What services do you offer?",
-   "a": "Pixel and Brush offers web design (static, WordPress, WooCommerce, Shopify and Odoo), Google SEO and AEO (getting found on Google and AI assistants), social media content, and logo and branding.",
+   "a": "Pixel and Brush focuses on web design (HTML, WordPress, WooCommerce, Shopify and Odoo) and custom illustration with vector files. We also design logos and offer monthly website maintenance.",
    "k": [
     "services",
     "offer",
@@ -72,7 +72,7 @@
   },
   {
    "q": "How much does a website cost?",
-   "a": "A one-page website starts at $249 one-time and a static website with up to 5 pages starts at $449. A WordPress website is $119/month plus $349 setup (12-month minimum), and a WooCommerce online store is $229/month plus $699 setup. All prices are in Canadian dollars.",
+   "a": "A one-page website is $199 one-time and a static website of up to 7 pages is $299 one-time. WordPress is $150/month and a WooCommerce store is $199/month, both with no setup fee and a 12-month minimum. All prices are in Canadian dollars.",
    "k": [
     "price",
     "prices",
@@ -91,7 +91,7 @@
   },
   {
    "q": "How much is a one-page website?",
-   "a": "A one-page website starts at $249 one-time. It's mobile-friendly, includes call, WhatsApp and contact buttons, and SEO basics. Optional hosting and care is $10/month.",
+   "a": "A one-page website is $199 one-time. It's mobile-friendly and includes call, WhatsApp and contact buttons, SEO basics and a free logo design. Optional maintenance starts at $79/month.",
    "k": [
     "one",
     "page",
@@ -104,7 +104,7 @@
   },
   {
    "q": "How much is a static website?",
-   "a": "A static website with up to 5 pages starts at $449 one-time. It's fast, secure and mobile-friendly with SEO basics included. Optional hosting and care is $10/month.",
+   "a": "A static website of up to 7 pages is $299 one-time. It's fast, secure and mobile-friendly, with SEO basics and a free logo design included. Optional maintenance starts at $79/month.",
    "k": [
     "static",
     "html",
@@ -118,7 +118,7 @@
   },
   {
    "q": "How much is a WordPress website?",
-   "a": "A WordPress website is $119/month plus a $349 setup fee, with a 12-month minimum. It includes up to 7 pages, hosting, SSL, backups, updates and 1 hour of edits every month.",
+   "a": "A WordPress website is $150/month with no setup fee and a 12-month minimum. It includes up to 7 pages, a free logo design, hosting, SSL, backups, updates and 1 hour of edits every month.",
    "k": [
     "wordpress",
     "wp",
@@ -131,7 +131,7 @@
   },
   {
    "q": "How much is an online store?",
-   "a": "A WooCommerce online store is $229/month plus a $699 setup fee, with a 12-month minimum. It includes up to 25 products, payments, shipping and tax setup, and 2 hours of edits every month. Shopify stores start from $1,490.",
+   "a": "A WooCommerce online store is $199/month with no setup fee and a 12-month minimum. It includes up to 25 products, payments, shipping and tax setup, and 2 hours of edits every month. Shopify stores start from $1,490.",
    "k": [
     "store",
     "shop",
@@ -172,7 +172,7 @@
   },
   {
    "q": "How much does SEO cost?",
-   "a": "Local SEO Starter is $249/month (Google Business Profile optimisation, local citations, review strategy and a monthly report). Full SEO + AEO starts from $449/month and adds on-page SEO, FAQs, schema and AEO for ChatGPT, Gemini and AI Overviews. Both have a 3-month minimum.",
+   "a": "SEO basics are included with every website. Local SEO Starter is $99/month and SEO + AEO starts from $149/month, both with a 3-month minimum.",
    "k": [
     "seo",
     "aeo",
@@ -185,6 +185,64 @@
     "local"
    ],
    "link": "pricing"
+  },
+  {
+   "q": "How much is website maintenance?",
+   "a": "Website maintenance from Pixel and Brush costs $79 a month for Essential, $139 a month for Plus and $397 a month for Premium, in Canadian dollars before tax. Essential covers hosting, backups, updates and monitoring. Plus adds 1 hour of edits a month and Premium includes 4 hours.",
+   "k": [
+    "maintenance",
+    "maintain",
+    "care",
+    "hosting",
+    "backup",
+    "backups",
+    "updates",
+    "plan",
+    "price",
+    "cost",
+    "monthly",
+    "security"
+   ],
+   "link": "website-maintenance"
+  },
+  {
+   "q": "Do you do illustration?",
+   "a": "Yes. We draw mascots, icons, scenes, diagrams, patterns and more in any style. You get AI, SVG, EPS and PDF vector files plus PNG and JPG. Every illustration gets a free, fixed quote.",
+   "k": [
+    "illustration",
+    "illustrations",
+    "illustrate",
+    "drawing",
+    "draw",
+    "mascot",
+    "character",
+    "icon",
+    "icons",
+    "vector",
+    "svg",
+    "eps",
+    "art",
+    "artwork",
+    "cartoon"
+   ],
+   "link": "illustration"
+  },
+  {
+   "q": "Do you work in Toronto, Montreal or elsewhere in Ontario?",
+   "a": "Yes. We work with businesses in Toronto, Montreal, across Ontario and anywhere in Canada by phone, WhatsApp and video call. Prices are the same in every city.",
+   "k": [
+    "toronto",
+    "montreal",
+    "ontario",
+    "canada",
+    "gta",
+    "city",
+    "area",
+    "areas",
+    "serve",
+    "remote"
+   ],
+   "link": "service-areas"
   },
   {
    "q": "What is your hourly rate?",
@@ -281,7 +339,7 @@
   },
   {
    "q": "What is Pixel and Brush?",
-   "a": "Pixel and Brush is a digital studio based in Ottawa, Ontario, Canada. It combines web design, Google SEO and AEO, social media content and logo and branding under one roof. The name reflects the approach: the precision of pixels and the creativity of a brush, combined to build brands that look great and perform.",
+   "a": "Pixel and Brush is a web design and illustration studio based in Ottawa, Ontario, Canada. It builds websites, draws vector illustrations, designs logos and maintains websites. The name reflects the approach: the precision of pixels and the creativity of a brush.",
    "k": [],
    "link": "about"
   },
@@ -293,7 +351,7 @@
   },
   {
    "q": "How does Pixel and Brush work with clients?",
-   "a": "Pixel and Brush gives clear quotes, clear timelines and plain-language reports. Deadlines are agreed up front and kept. Every project follows four stages: discover your goals, design, build and launch, then grow with ongoing content and improvements. All work is measured by results such as calls, leads and sales.",
+   "a": "Pixel and Brush gives clear quotes, clear timelines and plain-language updates. Deadlines are agreed up front and kept. Every project follows the same stages: discover your goals, design, build and launch, then maintenance if you want it.",
    "k": [],
    "link": "about"
   },
@@ -352,6 +410,24 @@
    "link": "blog-ottawa-local-seo-checklist"
   },
   {
+   "q": "How much does local SEO cost in Ottawa?",
+   "a": "It depends on how much is already in place. A one-time Google Business Profile setup and website clean-up costs far less than ongoing monthly work on reviews, content and citations. Pixel and Brush gives every Ottawa business a fixed quote before starting.",
+   "k": [],
+   "link": "blog-ottawa-local-seo-checklist"
+  },
+  {
+   "q": "Can I do local SEO myself?",
+   "a": "Yes. Most of this checklist, especially the Google Business Profile, reviews and consistent business details, can be done by the owner in a few hours a month. Many businesses handle the basics themselves and get help with the website, schema and content.",
+   "k": [],
+   "link": "blog-ottawa-local-seo-checklist"
+  },
+  {
+   "q": "Does local SEO help with AI search like ChatGPT?",
+   "a": "Yes. AI assistants lean on the same signals: accurate listings, reviews, and clear pages that answer questions. Strong local SEO is the foundation for answer engine optimisation (AEO).",
+   "k": [],
+   "link": "blog-ottawa-local-seo-checklist"
+  },
+  {
    "q": "How do I know if my website needs a redesign?",
    "a": "Common signs include a poor mobile layout, slow loading, unclear messaging, no obvious way to contact you, low visibility on Google, a dated look, and being unable to make simple updates yourself.",
    "k": [],
@@ -365,7 +441,7 @@
   },
   {
    "q": "How much does a small business website cost in Ottawa?",
-   "a": "At Pixel and Brush, a one-page website starts at $249 one-time and a static website of up to 5 pages starts at $449, with optional hosting and care at $10 a month. A managed WordPress website is $119 a month plus a $349 setup fee, with a 12-month minimum. Prices are in CAD, before tax.",
+   "a": "At Pixel and Brush, a one-page website is $199 one-time and a static website of up to 7 pages is $299 one-time, with optional maintenance from $79 a month. A managed WordPress website is $150 a month with no setup fee, with a 12-month minimum. Prices are in CAD, before tax.",
    "k": [],
    "link": "blog-website-cost-ottawa"
   },
@@ -377,7 +453,7 @@
   },
   {
    "q": "How much does an online store cost?",
-   "a": "A WooCommerce store with Pixel and Brush is $229 a month plus $699 setup, with a 12-month minimum, for up to 25 products including payments, shipping and tax setup. A new Shopify store starts at $1,490, and customizing an existing Shopify store starts at $395. Shopify's own subscription is extra.",
+   "a": "A WooCommerce store with Pixel and Brush is $199 a month with no setup fee, with a 12-month minimum, for up to 25 products including payments, shipping and tax setup. A new Shopify store starts at $1,490, and customizing an existing Shopify store starts at $395. Shopify's own subscription is extra.",
    "k": [],
    "link": "blog-website-cost-ottawa"
   },
@@ -407,7 +483,7 @@
   },
   {
    "q": "How do I contact Pixel and Brush?",
-   "a": "Call Pixel and Brush at (613) 519-3706, send a WhatsApp message to (613) 519-3706, or email sm@pixelandbrush.com. You can also see recent work on Instagram at @pixel.andbrush. Phone and WhatsApp are the fastest ways to get a quote for web design, SEO, social media content or branding.",
+   "a": "Call Pixel and Brush at (613) 519-3706, send a WhatsApp message to (613) 519-3706, or email sm@pixelandbrush.com. You can also see recent work on Instagram at @pixel.andbrush. Phone and WhatsApp are the fastest ways to get a quote for web design, illustration, logos or maintenance.",
    "k": [],
    "link": "contact"
   },
@@ -419,25 +495,121 @@
   },
   {
    "q": "What areas does Pixel and Brush serve?",
-   "a": "Pixel and Brush is based in Ottawa and serves local businesses across Ottawa, Kanata, Orléans, Nepean, Barrhaven and Gatineau. The studio also works remotely with clients from coast to coast across Canada and takes on international projects, using WhatsApp and video calls to keep everything moving smoothly.",
+   "a": "Pixel and Brush is based in Ottawa and serves Ottawa, Toronto, Montreal and the rest of Ontario. The studio also works remotely with clients across Canada and internationally by phone, WhatsApp and video call.",
    "k": [],
    "link": "contact"
   },
   {
+   "q": "Is this file compressor really free?",
+   "a": "Yes. It is free with no sign-up, no watermark and no daily limit. It is made by Pixel and Brush, an Ottawa web design studio.",
+   "k": [],
+   "link": "file-compressor"
+  },
+  {
+   "q": "Are my files uploaded anywhere?",
+   "a": "No. Compression happens inside your own browser, on your device. Your PDFs and images are never uploaded to Pixel and Brush or anyone else, so private documents stay private.",
+   "k": [],
+   "link": "file-compressor"
+  },
+  {
+   "q": "How much smaller will my files get?",
+   "a": "Photos usually shrink by 40 to 80 percent, PNG screenshots and graphics by 50 to 70 percent, and scanned PDFs by 50 to 90 percent. Files that are already compressed may barely change, and the tool tells you when that happens.",
+   "k": [],
+   "link": "file-compressor"
+  },
+  {
+   "q": "Which compression level should I pick?",
+   "a": "Balanced suits most files, including email attachments and website images. Light keeps the most detail. Strong gives the smallest files and works well for online forms with a size limit.",
+   "k": [],
+   "link": "file-compressor"
+  },
+  {
+   "q": "How do I make a PDF small enough to email or upload?",
+   "a": "Open the PDF tab, choose your PDF, pick Balanced or Strong and press Compress. If the result is still too big, try Strong. Each page is turned into a compressed image, so the text in the new PDF can no longer be selected or searched.",
+   "k": [],
+   "link": "file-compressor"
+  },
+  {
+   "q": "Does compressing a PNG keep the transparent background?",
+   "a": "Yes. Transparent areas stay transparent. Balanced and Strong reduce the number of colours, which is hard to notice in logos, icons and screenshots. Light keeps every colour.",
+   "k": [],
+   "link": "file-compressor"
+  },
+  {
+   "q": "Can I make my photos smaller in pixels too?",
+   "a": "Yes. Use the Maximum size option to shrink large phone photos to 2560, 1920, 1280 or 800 pixels on the longest side. This is the best way to make images load fast on a website.",
+   "k": [],
+   "link": "file-compressor"
+  },
+  {
+   "q": "Is this file converter really free?",
+   "a": "Yes. All three tools are free with no sign-up, no watermark and no daily limit. They are made by Pixel and Brush, an Ottawa web design studio.",
+   "k": [],
+   "link": "file-converter"
+  },
+  {
+   "q": "How do I convert a PDF to JPG?",
+   "a": "Open the PDF to JPG tab, choose your PDF, pick the image quality and press Convert. Every page becomes its own JPG, which you can download one at a time or all at once.",
+   "k": [],
+   "link": "file-converter"
+  },
+  {
+   "q": "Can I combine several images into one PDF?",
+   "a": "Yes. In the JPG to PDF tab, add as many JPG, PNG or WebP images as you like, put them in order with the arrows, and they are saved as one PDF with one image per page.",
+   "k": [],
+   "link": "file-converter"
+  },
+  {
+   "q": "How do I make an animated GIF from photos?",
+   "a": "In the JPG to GIF tab, add two or more images, choose the size and how long each frame shows, and press Make GIF. One image gives you a still GIF.",
+   "k": [],
+   "link": "file-converter"
+  },
+  {
+   "q": "How much does an illustration cost?",
+   "a": "Every illustration is quoted individually, because a single icon and a full scene are very different amounts of work. Send Pixel and Brush a short description by phone, WhatsApp or email and you get a fixed quote before any work begins. Quotes are free.",
+   "k": [],
+   "link": "illustration"
+  },
+  {
+   "q": "Which files will I receive?",
+   "a": "You receive vector files in AI, SVG, EPS and PDF, plus PNG and JPG copies for everyday use. Vector files stay sharp at any size, from a favicon to a building sign, and any designer or print shop can open them.",
+   "k": [],
+   "link": "illustration"
+  },
+  {
+   "q": "Can you turn my sketch, photo or old logo into a vector file?",
+   "a": "Yes. Pixel and Brush can redraw a sketch, a photo of a drawing or a low-quality logo as clean vector artwork. You need to own the artwork or have permission to use it.",
+   "k": [],
+   "link": "illustration"
+  },
+  {
+   "q": "What styles of illustration do you do?",
+   "a": "Flat and geometric, line art, hand-drawn cartoon, detailed scenes, icons, patterns and labelled diagrams. If you have a style in mind, send two or three examples and we will create something original in that direction.",
+   "k": [],
+   "link": "illustration"
+  },
+  {
+   "q": "Can you draw illustrations for a website you are building?",
+   "a": "Yes, and it works well. When the same studio designs your website and draws the artwork, colours, line weights and layout match from the start. The illustration is quoted separately from the website package.",
+   "k": [],
+   "link": "illustration"
+  },
+  {
    "q": "What services does Pixel and Brush offer?",
-   "a": "Pixel and Brush is an Ottawa digital studio offering four services: custom web design, Google SEO and AEO (answer engine optimisation), social media content creation, and logo and branding. Most clients combine two or more, so their website, search presence, social feeds and brand identity look and sound like the same business everywhere.",
+   "a": "Pixel and Brush is an Ottawa studio focused on web design and illustration. It builds custom websites, draws vector illustrations such as mascots, icons, scenes and diagrams, designs logos, and looks after websites on monthly maintenance plans.",
    "k": [],
    "link": ""
   },
   {
    "q": "Where is Pixel and Brush located?",
-   "a": "Pixel and Brush is based in Ottawa, Ontario, Canada. The studio serves local businesses across Ottawa, Kanata, Orléans, Nepean, Barrhaven and Gatineau, works remotely with clients across Canada, and takes on international projects over WhatsApp and video calls. Call (613) 519-3706 to talk about your project.",
+   "a": "Pixel and Brush is based in Ottawa, Ontario, Canada. The studio serves Ottawa, Toronto, Montreal and the rest of Ontario, and works remotely with clients across Canada and internationally. Call (613) 519-3706 to talk about your project.",
    "k": [],
    "link": ""
   },
   {
    "q": "Do you work with businesses outside Ottawa?",
-   "a": "Yes. Pixel and Brush is based in Ottawa, Ontario, but works with clients across Canada and internationally. Projects run smoothly over phone, WhatsApp and video calls, with updates shared on WhatsApp at every stage, so you do not need to be local to get a website, SEO, social content or a new brand.",
+   "a": "Yes. Pixel and Brush works with businesses in Toronto, Montreal, across Ontario and anywhere in Canada. Projects run over phone, WhatsApp and video calls, with updates at every stage, and prices are the same in every city.",
    "k": [],
    "link": ""
   },
@@ -448,14 +620,14 @@
    "link": ""
   },
   {
-   "q": "What is the difference between SEO and AEO?",
-   "a": "SEO (search engine optimisation) helps your website rank in Google search results and Google Maps. AEO (answer engine optimisation) structures your content so AI tools like ChatGPT, Gemini, Perplexity and Google AI Overviews understand it and recommend your business in their answers. Pixel and Brush does both together, because customers now search in both places.",
+   "q": "Which illustration files will I get?",
+   "a": "You receive vector files in AI, SVG, EPS and PDF, plus PNG and JPG copies for everyday use. Vector files stay sharp at any size, from a favicon to a building sign, and any designer or print shop can open them.",
    "k": [],
    "link": ""
   },
   {
-   "q": "Why use one studio for web design, SEO, social media and branding?",
-   "a": "Using separate freelancers for your website, SEO, social media and logo often leaves a brand that looks different everywhere. Pixel and Brush plans all four as one system, so every touchpoint feels like the same business and each piece of work supports the others. You also deal with one team instead of four.",
+   "q": "How much does website maintenance cost?",
+   "a": "Website maintenance from Pixel and Brush costs $79 a month for Essential, $139 a month for Plus and $397 a month for Premium, in Canadian dollars before tax. Essential covers hosting, backups, updates and monitoring. Plus adds 1 hour of edits a month and Premium includes 4 hours.",
    "k": [],
    "link": ""
   },
@@ -494,6 +666,12 @@
    "a": "A brand identity from Pixel and Brush can include a custom logo with variations, a colour palette and font pairing, short brand guidelines, a social media kit with profile images, cover banners and post templates, and stationery such as business cards, letterheads and email signatures. You see several concept directions before refining one.",
    "k": [],
    "link": "logo-branding"
+  },
+  {
+   "q": "Is the logo really free with a website?",
+   "a": "Yes. When you book any website package (one-page, static, WordPress or WooCommerce), Pixel and Brush designs an original logo for your business at no extra cost. You get your final logo files in PNG, SVG and PDF, and you own them. A full brand identity, such as brand guidelines, a social media kit and stationery, is quoted separately.",
+   "k": [],
+   "link": "pricing"
   },
   {
    "q": "Do I own my website?",
@@ -568,6 +746,18 @@
    "link": "seo-aeo"
   },
   {
+   "q": "Do prices change by city?",
+   "a": "No. Website, maintenance and hourly prices are the same everywhere in Canada. Any applicable sales tax is shown separately on your invoice.",
+   "k": [],
+   "link": "service-areas"
+  },
+  {
+   "q": "Can I visit your office?",
+   "a": "Pixel and Brush is a service-area business and does not have a public office. Meetings happen by phone, WhatsApp or video call.",
+   "k": [],
+   "link": "service-areas"
+  },
+  {
    "q": "Which social media platforms do you create content for?",
    "a": "Pixel and Brush creates content for Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts. Each post, reel and story is sized and adapted for the platform it is going to, and all files are delivered in one folder, ready to publish. Your fonts, colours and tone stay consistent across every platform.",
    "k": [],
@@ -598,8 +788,56 @@
    "link": "social-media-content"
   },
   {
+   "q": "Can you build a bilingual French and English website?",
+   "a": "Yes. Pixel and Brush builds separate French and English pages with a language switcher and the correct language tags for search engines. You supply the French text or have it translated, and we place it in the design.",
+   "k": [],
+   "link": "web-design-montreal"
+  },
+  {
+   "q": "Do you write or translate French content?",
+   "a": "No. Pixel and Brush works in English. We recommend a professional translator for French text, and we build the pages so translated content fits the design.",
+   "k": [],
+   "link": "web-design-montreal"
+  },
+  {
+   "q": "How much does a website cost for a Montreal business?",
+   "a": "One-page websites are $199 one-time, static websites of up to 7 pages are $299 one-time, WordPress is $150 a month and WooCommerce stores are $199 a month, both with no setup fee and a 12-month minimum. Extra pages for a second language are quoted before work begins.",
+   "k": [],
+   "link": "web-design-montreal"
+  },
+  {
+   "q": "How much does a small business website cost in Ontario?",
+   "a": "One-page websites are $199 one-time, static websites of up to 7 pages are $299 one-time, WordPress is $150 a month and WooCommerce stores are $199 a month, both with no setup fee and a 12-month minimum.",
+   "k": [],
+   "link": "web-design-ontario"
+  },
+  {
+   "q": "Can you help my business show up in several towns?",
+   "a": "Yes. We can plan a page for each main area you serve, with real information about your work there. Copying one page and changing the town name does not help customers or search engines, so we avoid it.",
+   "k": [],
+   "link": "web-design-ontario"
+  },
+  {
+   "q": "Does Pixel and Brush have an office in Toronto?",
+   "a": "No. Pixel and Brush is based in Ottawa and works with Toronto businesses remotely by phone, WhatsApp and video call. Toronto is in the same time zone, so calls and replies happen during your normal business day.",
+   "k": [],
+   "link": "web-design-toronto"
+  },
+  {
+   "q": "How much does a website cost for a Toronto business?",
+   "a": "The price is the same wherever you are in Canada. One-page websites are $199 one-time, static websites of up to 7 pages are $299 one-time, WordPress is $150 a month and WooCommerce stores are $199 a month, both with no setup fee and a 12-month minimum.",
+   "k": [],
+   "link": "web-design-toronto"
+  },
+  {
+   "q": "Which parts of the GTA do you work with?",
+   "a": "All of them, including downtown Toronto, Scarborough, Etobicoke, North York, Mississauga, Brampton, Markham and Vaughan. The work is done remotely, so distance does not change the price or the timeline.",
+   "k": [],
+   "link": "web-design-toronto"
+  },
+  {
    "q": "How much does a website cost in Ottawa?",
-   "a": "A website from Pixel and Brush starts at $249 for a one-page site or $449 for a static site of up to 5 pages. WordPress websites are $119/month plus $349 setup, and WooCommerce stores are $229/month plus $699 setup. These starting prices are published on the pricing page, and every project gets a fixed quote before work begins.",
+   "a": "A website from Pixel and Brush starts at $199 one-time for a one-page site or $299 one-time for a static site of up to 7 pages. WordPress websites are $150/month with no setup fee, and WooCommerce stores are $199/month with no setup fee. These starting prices are published on the pricing page, and every project gets a fixed quote before work begins.",
    "k": [],
    "link": "web-design"
   },
@@ -638,6 +876,30 @@
    "a": "Yes. Websites are built so you can edit your own text, photos and blog posts without calling a developer. At launch, Pixel and Brush connects analytics and shows you how to make changes. For HTML sites, the free Pixel and Brush Website Editor also lets you edit pages visually without coding.",
    "k": [],
    "link": "web-design"
+  },
+  {
+   "q": "Can you maintain a website that someone else built?",
+   "a": "Yes. We check the website first, tell you about anything that needs fixing, and then move it onto a plan. If repairs are needed before the plan can start, you get an estimate first.",
+   "k": [],
+   "link": "website-maintenance"
+  },
+  {
+   "q": "What counts as an edit?",
+   "a": "Changing text, swapping photos, adding a page section, updating hours or prices and posting an article you have written all count as edits. New features and larger redesigns are estimated separately at $85 an hour.",
+   "k": [],
+   "link": "website-maintenance"
+  },
+  {
+   "q": "Do I need maintenance if my website is a simple HTML site?",
+   "a": "It is optional. A static website has no plugins to update, so it needs less care than WordPress, but it still needs hosting, a security certificate and someone to make changes. You can also host it yourself.",
+   "k": [],
+   "link": "website-maintenance"
+  },
+  {
+   "q": "Is maintenance included with a WordPress website from Pixel and Brush?",
+   "a": "Yes. The $150 a month WordPress package already includes hosting, SSL, backups, updates and 1 hour of edits every month, so you do not pay for a separate maintenance plan.",
+   "k": [],
+   "link": "website-maintenance"
   }
  ],
  "posts": [
@@ -673,7 +935,7 @@
   },
   {
    "title": "What Is AEO? How to Get Your Business Recommended by AI Search",
-   "summary": "AEO (answer engine optimisation) helps ChatGPT, Gemini, Perplexity and Google AI Overviews recommend your business. Here is what it is and how to start.",
+   "summary": "What is AEO? A plain-English guide to answer engine optimisation: how ChatGPT, Gemini and Google AI Overviews pick businesses, and how to start.",
    "link": "blog-what-is-aeo"
   },
   {
