@@ -91,7 +91,7 @@
   },
   {
    "q": "How much is a one-page website?",
-   "a": "A one-page website is $199 one-time. It's mobile-friendly and includes call, WhatsApp and contact buttons, SEO basics and a free logo design. Optional maintenance starts at $79/month.",
+   "a": "A one-page website is $199 one-time. It's mobile-friendly and includes call, WhatsApp and contact buttons, SEO basics and a free logo design. Optional hosting and care is $99/month.",
    "k": [
     "one",
     "page",
@@ -104,7 +104,7 @@
   },
   {
    "q": "How much is a static website?",
-   "a": "A static website of up to 7 pages is $299 one-time. It's fast, secure and mobile-friendly, with SEO basics and a free logo design included. Optional maintenance starts at $79/month.",
+   "a": "A static website of up to 7 pages is $299 one-time. It's fast, secure and mobile-friendly, with SEO basics and a free logo design included. Optional hosting and care is $99/month.",
    "k": [
     "static",
     "html",
@@ -188,7 +188,7 @@
   },
   {
    "q": "How much is website maintenance?",
-   "a": "Website maintenance from Pixel and Brush costs $79 a month for Essential, $139 a month for Plus and $397 a month for Premium, in Canadian dollars before tax. Essential covers hosting, backups, updates and monitoring. Plus adds 1 hour of edits a month and Premium includes 4 hours.",
+   "a": "Hosting and care for a one-page or static website built by Pixel and Brush is $99 a month. Maintenance for an existing website is quoted after we look at it. WordPress and WooCommerce packages already include hosting, backups, updates and monthly edits.",
    "k": [
     "maintenance",
     "maintain",
@@ -441,7 +441,7 @@
   },
   {
    "q": "How much does a small business website cost in Ottawa?",
-   "a": "At Pixel and Brush, a one-page website is $199 one-time and a static website of up to 7 pages is $299 one-time, with optional maintenance from $79 a month. A managed WordPress website is $150 a month with no setup fee, with a 12-month minimum. Prices are in CAD, before tax.",
+   "a": "At Pixel and Brush, a one-page website is $199 one-time and a static website of up to 7 pages is $299 one-time, with optional hosting and care at $99 a month. A managed WordPress website is $150 a month with no setup fee, with a 12-month minimum. Prices are in CAD, before tax.",
    "k": [],
    "link": "blog-website-cost-ottawa"
   },
@@ -597,7 +597,7 @@
   },
   {
    "q": "What services does Pixel and Brush offer?",
-   "a": "Pixel and Brush is an Ottawa studio focused on web design and illustration. It builds custom websites, draws vector illustrations such as mascots, icons, scenes and diagrams, designs logos, and looks after websites on monthly maintenance plans.",
+   "a": "Pixel and Brush is an Ottawa studio focused on web design and illustration. It builds custom websites, draws vector illustrations such as mascots, icons, scenes and diagrams, designs logos, and maintains websites after launch.",
    "k": [],
    "link": ""
   },
@@ -627,7 +627,7 @@
   },
   {
    "q": "How much does website maintenance cost?",
-   "a": "Website maintenance from Pixel and Brush costs $79 a month for Essential, $139 a month for Plus and $397 a month for Premium, in Canadian dollars before tax. Essential covers hosting, backups, updates and monitoring. Plus adds 1 hour of edits a month and Premium includes 4 hours.",
+   "a": "Hosting and care for a one-page or static website built by Pixel and Brush is $99 a month. Maintenance for an existing website is quoted after we look at it. WordPress and WooCommerce packages already include hosting, backups, updates and monthly edits.",
    "k": [],
    "link": ""
   },
@@ -879,7 +879,7 @@
   },
   {
    "q": "Can you maintain a website that someone else built?",
-   "a": "Yes. We check the website first, tell you about anything that needs fixing, and then move it onto a plan. If repairs are needed before the plan can start, you get an estimate first.",
+   "a": "Yes. We check the website first, tell you about anything that needs fixing, and give you a fixed monthly quote. If repairs are needed first, you get an estimate before any work begins.",
    "k": [],
    "link": "website-maintenance"
   },
@@ -897,7 +897,7 @@
   },
   {
    "q": "Is maintenance included with a WordPress website from Pixel and Brush?",
-   "a": "Yes. The $150 a month WordPress package already includes hosting, SSL, backups, updates and 1 hour of edits every month, so you do not pay for a separate maintenance plan.",
+   "a": "Yes. The $150 a month WordPress package already includes hosting, SSL, backups, updates and 1 hour of edits every month, so you do not pay for maintenance separately.",
    "k": [],
    "link": "website-maintenance"
   }

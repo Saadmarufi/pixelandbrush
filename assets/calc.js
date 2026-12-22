@@ -23,10 +23,9 @@ const OPT = {
     woo:    {label:"WooCommerce store", once:0, month:199, pts:60, note:"no setup fee, 12-month minimum"}
   },
   care: {
-    none:      {label:"No maintenance for now", once:0, month:0, pts:0},
-    essential: {label:"Essential maintenance", once:0, month:79, pts:25},
-    plus:      {label:"Plus maintenance", once:0, month:139, pts:30},
-    premium:   {label:"Premium maintenance", once:0, month:397, pts:35}
+    none:  {label:"No maintenance for now", once:0, month:0, pts:0},
+    care:  {label:"Hosting & care", once:0, month:99, pts:25},
+    quote: {label:"Maintenance for my current website", once:0, month:0, pts:25}
   },
   extra: {
     mascot: {label:"Mascot or character", pts:10},
@@ -46,8 +45,9 @@ const LEVELS = [
 function state(){
   const site = ($('input[name="pcSite"]:checked') || {}).value || "none";
   const managed = site === "wp" || site === "woo";
-  if(managed) $('input[name="pcCare"][value="none"]').checked = true;
-  $$('input[name="pcCare"]').forEach(i => { i.disabled = managed; });
+  const off = {none: managed, care: managed || site === "none", quote: site !== "none"};
+  $$('input[name="pcCare"]').forEach(i => { i.disabled = off[i.value]; });
+  if($('input[name="pcCare"]:checked').disabled || managed) $('input[name="pcCare"][value="none"]').checked = true;
   $("#pcCareNote").hidden = !managed;
   const care = ($('input[name="pcCare"]:checked') || {}).value || "none";
   const extras = $$('input[name="pcExtra"]:checked').map(i => i.value);
@@ -65,7 +65,7 @@ function lines(s, t){
   const out = [];
   const site = OPT.site[s.site];
   if(s.site !== "none") out.push(`${site.label}: ${site.once ? money(site.once) + " one-time" : money(site.month) + "/month"}${site.note ? " (" + site.note + ")" : ""}`);
-  if(s.care !== "none") out.push(`${OPT.care[s.care].label}: ${money(OPT.care[s.care].month)}/month`);
+  if(s.care !== "none") out.push(`${OPT.care[s.care].label}: ${s.care === "quote" ? "custom quote" : money(OPT.care[s.care].month) + "/month"}`);
   s.extras.forEach(e => out.push(`${OPT.extra[e].label}: ${e === "logo" && s.site !== "none" ? "logo free with your website" : "custom quote"}`));
   return out;
 }
