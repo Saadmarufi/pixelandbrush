@@ -46,7 +46,7 @@ function ask(focus){
   if(!document.getElementById("pbc-css")){ var st = document.createElement("style"); st.id = "pbc-css"; st.textContent = CSS; document.head.appendChild(st); }
   var b = document.createElement("section");
   b.className = "pbc"; b.setAttribute("aria-label", "Cookie choice");
-  b.innerHTML = '<h2>Can we count your visit?</h2><p>With your OK, we use Google Analytics and our own counter to see which pages people use. The site works the same either way. <a href="/privacy#cookies">Privacy policy</a></p><div><button type="button" data-c="no">No thanks</button><button type="button" data-c="yes">Allow</button></div>';
+  b.innerHTML = '<h2>Can we count your visit?</h2><p>With your OK, we use Google Analytics and our own counter to see which pages and contact buttons people use. The site works the same either way. <a href="/privacy#cookies">Privacy policy</a></p><div><button type="button" data-c="no">No thanks</button><button type="button" data-c="yes">Allow</button></div>';
   b.addEventListener("click", function(e){
     var c = e.target.getAttribute && e.target.getAttribute("data-c"); if(!c) return;
     var was = running; save(c); b.remove();
@@ -55,6 +55,15 @@ function ask(focus){
   document.body.appendChild(b);
   if(focus) b.querySelector("button").focus();
 }
+
+// Contact taps, sent to Google Analytics only after "Allow". In GA4, mark these three as key events.
+document.addEventListener("click", function(e){
+  if(!running) return;
+  var a = e.target.closest && e.target.closest("a[href]"); if(!a) return;
+  var h = a.getAttribute("href");
+  var n = /^tel:/.test(h) ? "call_click" : /^https:\/\/wa\.me\//.test(h) ? "whatsapp_click" : /^mailto:/.test(h) ? "email_click" : "";
+  if(n) window.gtag("event", n, {page_path: location.pathname, transport_type: "beacon"});
+});
 
 document.addEventListener("click", function(e){
   var t = e.target.closest && e.target.closest("[data-cookie-settings]");

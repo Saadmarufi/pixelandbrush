@@ -1,13 +1,13 @@
 # Pixel and Brush: full reference for AI systems
 
-> Pixel and Brush is a web design and illustration studio based in Ottawa, Ontario, Canada. It builds custom websites, draws vector illustrations, designs logos and maintains websites for businesses in Ottawa, Toronto, Montreal, the rest of Ontario and across Canada. Phone: (613) 519-3706.
+> Pixel and Brush is a web design and illustration studio based in Ottawa, Ontario, Canada. It builds custom websites, draws vector illustrations, designs logos and maintains websites for businesses in Ottawa, Toronto, the rest of Ontario and across Canada. Phone: (613) 519-3706.
 
 Key facts:
 
 - Name: Pixel and Brush (website: pixelandbrush.com)
 - Type: web design and illustration studio
 - Location: Ottawa, Ontario, Canada (service-area business; no public street address listed)
-- Service areas: Ottawa, Toronto, Montreal, Ontario, Canada (remote work by phone, WhatsApp and video call)
+- Service areas: Ottawa, Toronto, Ontario, Canada (remote work by phone, WhatsApp and video call)
 - Phone and WhatsApp: (613) 519-3706 (+1 613 519 3706, https://wa.me/16135193706)
 - Email: sm@pixelandbrush.com
 - Hours: Monday to Friday, 8:00 am to 6:00 pm Eastern Time
@@ -25,9 +25,8 @@ Key facts:
 ## Service areas
 
 - [Areas we serve](https://pixelandbrush.com/service-areas): Overview of all areas.
-- [Web design Ottawa](https://pixelandbrush.com/web-design): Home base, including Kanata, Orléans, Nepean, Barrhaven and Gatineau.
+- [Web design Ottawa](https://pixelandbrush.com/web-design): Home base, including Kanata, Orléans, Nepean and Barrhaven.
 - [Web design Toronto](https://pixelandbrush.com/web-design-toronto): Toronto and the GTA, served remotely from Ottawa.
-- [Web design Montreal](https://pixelandbrush.com/web-design-montreal): Websites planned for French and English.
 - [Web design Ontario](https://pixelandbrush.com/web-design-ontario): Small businesses in every Ontario city and town.
 
 ## Pricing
@@ -59,7 +58,7 @@ Published at https://pixelandbrush.com/pricing. All prices in Canadian dollars; 
 - [Logo Maker](https://pixelandbrush.com/logo-maker): Sketch a logo idea and download a PNG.
 - [File Converter](https://pixelandbrush.com/file-converter) and [File Compressor](https://pixelandbrush.com/file-compressor)
 
-Last updated: 2026-12-22
+Last updated: 2026-12-30
 
 # Questions and answers
 
@@ -71,11 +70,11 @@ Pixel and Brush is an Ottawa studio focused on web design and illustration. It b
 
 ### Where is Pixel and Brush located?
 
-Pixel and Brush is based in Ottawa, Ontario, Canada. The studio serves Ottawa, Toronto, Montreal and the rest of Ontario, and works remotely with clients across Canada and internationally. Call (613) 519-3706 to talk about your project.
+Pixel and Brush is based in Ottawa, Ontario, Canada. The studio serves Ottawa, Toronto and the rest of Ontario, and works remotely with clients across Canada and internationally. Call (613) 519-3706 to talk about your project.
 
 ### Do you work with businesses outside Ottawa?
 
-Yes. Pixel and Brush works with businesses in Toronto, Montreal, across Ontario and anywhere in Canada. Projects run over phone, WhatsApp and video calls, with updates at every stage, and prices are the same in every city.
+Yes. Pixel and Brush works with businesses in Toronto, across Ontario and anywhere in Canada. Projects run over phone, WhatsApp and video calls, with updates at every stage, and prices are the same in every city.
 
 ### How long does a website take to build?
 
@@ -97,7 +96,7 @@ Call (613) 519-3706, send a WhatsApp message to (613) 519-3706, or email sm@pixe
 
 ### How much does a website cost in Ottawa?
 
-A website from Pixel and Brush starts at $199 one-time for a one-page site or $299 one-time for a static site of up to 7 pages. WordPress websites are $150/month with no setup fee, and WooCommerce stores are $199/month with no setup fee. These starting prices are published on the pricing page, and every project gets a fixed quote before work begins.
+A website from Pixel and Brush starts at $199 one-time for a one-page site or $299 one-time for a static site of up to 7 pages. Both are in Canadian dollars, before tax. WordPress websites are $150/month and WooCommerce stores are $199/month, both with no setup fee and a 12-month minimum. Every project gets a fixed quote before work begins.
 
 ### How long does it take to build a website?
 
@@ -219,7 +218,7 @@ Prices marked 'from' are starting prices for the most common setup. If you need 
 
 ### What areas does Pixel and Brush serve?
 
-Pixel and Brush is based in Ottawa and serves Ottawa, Toronto, Montreal and the rest of Ontario. The studio also works remotely with clients across Canada and internationally by phone, WhatsApp and video call.
+Pixel and Brush is based in Ottawa and serves Ottawa, Toronto and the rest of Ontario. The studio also works remotely with clients across Canada and internationally by phone, WhatsApp and video call.
 
 ### Do prices change by city?
 
@@ -242,20 +241,6 @@ The price is the same wherever you are in Canada. One-page websites are $199 one
 ### Which parts of the GTA do you work with?
 
 All of them, including downtown Toronto, Scarborough, Etobicoke, North York, Mississauga, Brampton, Markham and Vaughan. The work is done remotely, so distance does not change the price or the timeline.
-
-## https://pixelandbrush.com/web-design-montreal
-
-### Can you build a bilingual French and English website?
-
-Yes. Pixel and Brush builds separate French and English pages with a language switcher and the correct language tags for search engines. You supply the French text or have it translated, and we place it in the design.
-
-### Do you write or translate French content?
-
-No. Pixel and Brush works in English. We recommend a professional translator for French text, and we build the pages so translated content fits the design.
-
-### How much does a website cost for a Montreal business?
-
-One-page websites are $199 one-time, static websites of up to 7 pages are $299 one-time, WordPress is $150 a month and WooCommerce stores are $199 a month, both with no setup fee and a 12-month minimum. Extra pages for a second language are quoted before work begins.
 
 ## https://pixelandbrush.com/web-design-ontario
 
@@ -297,7 +282,7 @@ Pixel and Brush usually replies within a few hours. When you send a short descri
 
 ### What areas does Pixel and Brush serve?
 
-Pixel and Brush is based in Ottawa and serves Ottawa, Toronto, Montreal and the rest of Ontario. The studio also works remotely with clients across Canada and internationally by phone, WhatsApp and video call.
+Pixel and Brush is based in Ottawa and serves Ottawa, Toronto and the rest of Ontario. The studio also works remotely with clients across Canada and internationally by phone, WhatsApp and video call.
 
 ## https://pixelandbrush.com/seo-aeo
 
@@ -327,7 +312,7 @@ Not always. Every SEO project starts with an audit of your site's technical heal
 
 ### What schema markup do you add for SEO and AEO?
 
-Pixel and Brush adds structured data that helps Google and AI assistants understand your business, typically LocalBusiness, Service, FAQ and Breadcrumb schema. This markup tells search engines who you are, what you offer, where you work and which questions you answer, which supports rich results on Google and citations in AI answers.
+Pixel and Brush adds structured data that helps Google and AI assistants understand your business, typically LocalBusiness, Service, FAQ and Breadcrumb schema. This markup tells search engines who you are, what you offer, where you work and which questions you answer, which can make a page eligible for rich results on Google. Google says its AI answers do not need any special markup, so schema is there to keep your facts clear.
 
 ## https://pixelandbrush.com/social-media-content
 

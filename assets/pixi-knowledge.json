@@ -42,7 +42,7 @@
   },
   {
    "q": "Where are you located?",
-   "a": "Pixel and Brush is based in Ottawa, Ontario, and serves Ottawa, Toronto, Montreal and the rest of Ontario. We also work remotely with clients across Canada.",
+   "a": "Pixel and Brush is based in Ottawa, Ontario, and serves Ottawa, Toronto and the rest of Ontario. We also work remotely with clients across Canada.",
    "k": [
     "location",
     "located",
@@ -53,8 +53,7 @@
     "kanata",
     "orleans",
     "nepean",
-    "barrhaven",
-    "gatineau"
+    "barrhaven"
    ],
    "link": "about"
   },
@@ -228,11 +227,10 @@
    "link": "illustration"
   },
   {
-   "q": "Do you work in Toronto, Montreal or elsewhere in Ontario?",
-   "a": "Yes. We work with businesses in Toronto, Montreal, across Ontario and anywhere in Canada by phone, WhatsApp and video call. Prices are the same in every city.",
+   "q": "Do you work in Toronto or elsewhere in Ontario?",
+   "a": "Yes. We work with businesses in Toronto, across Ontario and anywhere in Canada by phone, WhatsApp and video call. Prices are the same in every city.",
    "k": [
     "toronto",
-    "montreal",
     "ontario",
     "canada",
     "gta",
@@ -368,6 +366,24 @@
    "link": "blog-google-business-profile-setup"
   },
   {
+   "q": "How long does a one-page website take?",
+   "a": "A landing page usually takes 1 to 2 weeks at Pixel and Brush. Having your text, photos and logo ready before the first call is the best way to stay at the short end of that range.",
+   "k": [],
+   "link": "blog-how-long-to-build-a-website"
+  },
+  {
+   "q": "How long does a full business website take?",
+   "a": "A full multi-page business website takes 3 to 5 weeks at Pixel and Brush, depending on how much content and how many features it needs. The timeline is agreed with you before work starts.",
+   "k": [],
+   "link": "blog-how-long-to-build-a-website"
+  },
+  {
+   "q": "Can I speed up my website project?",
+   "a": "Yes. Send your text and photos early, choose one person to approve the work, and give your feedback in one message instead of many. Fewer rounds of changes means an earlier launch.",
+   "k": [],
+   "link": "blog-how-long-to-build-a-website"
+  },
+  {
    "q": "Which Instagram format is best for reaching new customers?",
    "a": "Reels are usually the best format for reaching people who don't follow you yet, because Instagram shows them widely to non-followers. Carousels and stories are better for teaching and for staying in touch with existing followers.",
    "k": [],
@@ -495,7 +511,7 @@
   },
   {
    "q": "What areas does Pixel and Brush serve?",
-   "a": "Pixel and Brush is based in Ottawa and serves Ottawa, Toronto, Montreal and the rest of Ontario. The studio also works remotely with clients across Canada and internationally by phone, WhatsApp and video call.",
+   "a": "Pixel and Brush is based in Ottawa and serves Ottawa, Toronto and the rest of Ontario. The studio also works remotely with clients across Canada and internationally by phone, WhatsApp and video call.",
    "k": [],
    "link": "contact"
   },
@@ -603,13 +619,13 @@
   },
   {
    "q": "Where is Pixel and Brush located?",
-   "a": "Pixel and Brush is based in Ottawa, Ontario, Canada. The studio serves Ottawa, Toronto, Montreal and the rest of Ontario, and works remotely with clients across Canada and internationally. Call (613) 519-3706 to talk about your project.",
+   "a": "Pixel and Brush is based in Ottawa, Ontario, Canada. The studio serves Ottawa, Toronto and the rest of Ontario, and works remotely with clients across Canada and internationally. Call (613) 519-3706 to talk about your project.",
    "k": [],
    "link": ""
   },
   {
    "q": "Do you work with businesses outside Ottawa?",
-   "a": "Yes. Pixel and Brush works with businesses in Toronto, Montreal, across Ontario and anywhere in Canada. Projects run over phone, WhatsApp and video calls, with updates at every stage, and prices are the same in every city.",
+   "a": "Yes. Pixel and Brush works with businesses in Toronto, across Ontario and anywhere in Canada. Projects run over phone, WhatsApp and video calls, with updates at every stage, and prices are the same in every city.",
    "k": [],
    "link": ""
   },
@@ -741,7 +757,7 @@
   },
   {
    "q": "What schema markup do you add for SEO and AEO?",
-   "a": "Pixel and Brush adds structured data that helps Google and AI assistants understand your business, typically LocalBusiness, Service, FAQ and Breadcrumb schema. This markup tells search engines who you are, what you offer, where you work and which questions you answer, which supports rich results on Google and citations in AI answers.",
+   "a": "Pixel and Brush adds structured data that helps Google and AI assistants understand your business, typically LocalBusiness, Service, FAQ and Breadcrumb schema. This markup tells search engines who you are, what you offer, where you work and which questions you answer, which can make a page eligible for rich results on Google. Google says its AI answers do not need any special markup, so schema is there to keep your facts clear.",
    "k": [],
    "link": "seo-aeo"
   },
@@ -788,24 +804,6 @@
    "link": "social-media-content"
   },
   {
-   "q": "Can you build a bilingual French and English website?",
-   "a": "Yes. Pixel and Brush builds separate French and English pages with a language switcher and the correct language tags for search engines. You supply the French text or have it translated, and we place it in the design.",
-   "k": [],
-   "link": "web-design-montreal"
-  },
-  {
-   "q": "Do you write or translate French content?",
-   "a": "No. Pixel and Brush works in English. We recommend a professional translator for French text, and we build the pages so translated content fits the design.",
-   "k": [],
-   "link": "web-design-montreal"
-  },
-  {
-   "q": "How much does a website cost for a Montreal business?",
-   "a": "One-page websites are $199 one-time, static websites of up to 7 pages are $299 one-time, WordPress is $150 a month and WooCommerce stores are $199 a month, both with no setup fee and a 12-month minimum. Extra pages for a second language are quoted before work begins.",
-   "k": [],
-   "link": "web-design-montreal"
-  },
-  {
    "q": "How much does a small business website cost in Ontario?",
    "a": "One-page websites are $199 one-time, static websites of up to 7 pages are $299 one-time, WordPress is $150 a month and WooCommerce stores are $199 a month, both with no setup fee and a 12-month minimum.",
    "k": [],
@@ -837,7 +835,7 @@
   },
   {
    "q": "How much does a website cost in Ottawa?",
-   "a": "A website from Pixel and Brush starts at $199 one-time for a one-page site or $299 one-time for a static site of up to 7 pages. WordPress websites are $150/month with no setup fee, and WooCommerce stores are $199/month with no setup fee. These starting prices are published on the pricing page, and every project gets a fixed quote before work begins.",
+   "a": "A website from Pixel and Brush starts at $199 one-time for a one-page site or $299 one-time for a static site of up to 7 pages. Both are in Canadian dollars, before tax. WordPress websites are $150/month and WooCommerce stores are $199/month, both with no setup fee and a 12-month minimum. Every project gets a fixed quote before work begins.",
    "k": [],
    "link": "web-design"
   },
@@ -907,6 +905,11 @@
    "title": "How to Set Up Your Google Business Profile, Step by Step",
    "summary": "A step-by-step guide to setting up and optimising your Google Business Profile so your Ottawa business shows up on Google Search and Google Maps.",
    "link": "blog-google-business-profile-setup"
+  },
+  {
+   "title": "How Long Does It Take to Build a Website?",
+   "summary": "A landing page takes 1 to 2 weeks and a full business website 3 to 5 weeks at our Ottawa studio. See what slows a project down and how to finish sooner.",
+   "link": "blog-how-long-to-build-a-website"
   },
   {
    "title": "Reels, Carousels or Stories? What Local Businesses Should Post",
