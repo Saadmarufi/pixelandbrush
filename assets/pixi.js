@@ -9,7 +9,7 @@
 // Leave empty to answer from the website knowledge base only.
 const PIXI_AI_ENDPOINT = "";
 
-const KB_URL = "assets/pixi-knowledge.json?v=20261130";
+const KB_URL = "assets/pixi-knowledge.json?v=20261230";
 const WA = "https://wa.me/16135193706";
 const MAX_HISTORY = 12;
 
