@@ -9,7 +9,7 @@
 // Leave empty to answer from the website knowledge base only.
 const PIXI_AI_ENDPOINT = "";
 
-const KB_URL = "assets/pixi-knowledge.json?v=20261130";
+const KB_URL = "assets/pixi-knowledge.json?v=20261230";
 const WA = "https://wa.me/16135193706";
 const MAX_HISTORY = 12;
 
@@ -124,7 +124,7 @@ const HUMAN = /\b(human|person|agent|real|someone|talk to|speak to|representativ
 
 function linkFor(e){
   if(!e || !e.link) return null;
-  const labels = {"pricing":"See pricing","contact":"Contact us","web-design":"Web design","seo-aeo":"SEO & AEO","social-media-content":"Social media content","logo-branding":"Logo & branding","illustration":"Illustration","website-maintenance":"Website maintenance","service-areas":"Areas we serve","web-design-toronto":"Web design Toronto","web-design-montreal":"Web design Montreal","web-design-ontario":"Web design Ontario","about":"About us","blog":"Read the blog","website-planner":"Plan your website","#services":"Our services"};
+  const labels = {"pricing":"See pricing","contact":"Contact us","web-design":"Web design","seo-aeo":"SEO & AEO","social-media-content":"Social media content","logo-branding":"Logo & branding","illustration":"Illustration","website-maintenance":"Website maintenance","service-areas":"Areas we serve","web-design-toronto":"Web design Toronto","web-design-ontario":"Web design Ontario","about":"About us","blog":"Read the blog","website-planner":"Plan your website","#services":"Our services"};
   // Links in the knowledge base are page names without ".html" ("pricing", "#services").
   const href = "/" + e.link;
   return {href, label: labels[e.link] || "Learn more"};

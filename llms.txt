@@ -1,13 +1,13 @@
 # Pixel and Brush
 
-> Pixel and Brush is a web design and illustration studio based in Ottawa, Ontario, Canada. It builds custom websites, draws vector illustrations, designs logos and maintains websites for businesses in Ottawa, Toronto, Montreal, the rest of Ontario and across Canada. Phone: (613) 519-3706.
+> Pixel and Brush is a web design and illustration studio based in Ottawa, Ontario, Canada. It builds custom websites, draws vector illustrations, designs logos and maintains websites for businesses in Ottawa, Toronto, the rest of Ontario and across Canada. Phone: (613) 519-3706.
 
 Key facts:
 
 - Name: Pixel and Brush (website: pixelandbrush.com)
 - Type: web design and illustration studio
 - Location: Ottawa, Ontario, Canada (service-area business; no public street address listed)
-- Service areas: Ottawa, Toronto, Montreal, Ontario, Canada (remote work by phone, WhatsApp and video call)
+- Service areas: Ottawa, Toronto, Ontario, Canada (remote work by phone, WhatsApp and video call)
 - Phone and WhatsApp: (613) 519-3706 (+1 613 519 3706, https://wa.me/16135193706)
 - Email: sm@pixelandbrush.com
 - Hours: Monday to Friday, 8:00 am to 6:00 pm Eastern Time
@@ -25,9 +25,8 @@ Key facts:
 ## Service areas
 
 - [Areas we serve](https://pixelandbrush.com/service-areas): Overview of all areas.
-- [Web design Ottawa](https://pixelandbrush.com/web-design): Home base, including Kanata, Orléans, Nepean, Barrhaven and Gatineau.
+- [Web design Ottawa](https://pixelandbrush.com/web-design): Home base, including Kanata, Orléans, Nepean and Barrhaven.
 - [Web design Toronto](https://pixelandbrush.com/web-design-toronto): Toronto and the GTA, served remotely from Ottawa.
-- [Web design Montreal](https://pixelandbrush.com/web-design-montreal): Websites planned for French and English.
 - [Web design Ontario](https://pixelandbrush.com/web-design-ontario): Small businesses in every Ontario city and town.
 
 ## Pricing
@@ -69,6 +68,7 @@ Published at https://pixelandbrush.com/pricing. All prices in Canadian dollars; 
 ## Blog
 
 - [Blog](https://pixelandbrush.com/blog): Plain-English guides on web design, SEO, AEO, social media and branding for Ottawa small businesses.
+- [How Long Does It Take to Build a Website?](https://pixelandbrush.com/blog-how-long-to-build-a-website): A landing page takes 1 to 2 weeks and a full business website 3 to 5 weeks at our Ottawa studio. See what slows a project down and how to finish sooner.
 - [How Much Does a Website Cost in Ottawa? (2026 Guide)](https://pixelandbrush.com/blog-website-cost-ottawa): What does a website cost in Ottawa in 2026? Real prices, what drives cost, one-time vs monthly plans, and hidden costs to watch for.
 - [How Much Does a Logo Cost? What Small Businesses Should Expect](https://pixelandbrush.com/blog-logo-design-cost): How much does a logo cost? What drives logo pricing, DIY vs freelancer vs studio, and the files every small business should receive.
 - [What Is AEO? How to Get Your Business Recommended by AI Search](https://pixelandbrush.com/blog-what-is-aeo): AEO (answer engine optimisation) helps ChatGPT, Gemini, Perplexity and Google AI Overviews recommend your business. Here is what it is and how to start.
